@@ -1,0 +1,3 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+web-BerkStan,native,prism,C,388145880,3,0.9159,0.8882,0.8884,0.8884,0,0,0,18.0
+web-BerkStan,native,prism,S,388145880,3,0.9160,0.8881,0.8882,0.8882,0,0,0,18.0

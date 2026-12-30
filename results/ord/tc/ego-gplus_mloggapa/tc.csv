@@ -1,0 +1,3 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+ego-gplus,mloggapa,sib_fixed,,6442066452,3,19.1027,19.0529,19.0654,19.0654,0,0,0,19.6
+ego-gplus,mloggapa,sib,,6442066452,3,19.0541,19.0584,19.0690,19.0690,0,0,0,22.4

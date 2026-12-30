@@ -1,0 +1,691 @@
+diff --git a/src/Makefile b/src/Makefile
+index e3f4e6f..64971d3 100644
+--- a/src/Makefile
++++ b/src/Makefile
+@@ -7,7 +7,7 @@ SOURCES = $(shell find . | grep -e ".hpp")
+ OBJECTS = $(SOURCES:%.hpp=%.o)
+ OBJECTS := $(OBJECTS) roaring.o
+ 
+-all: tc mc sm reorder test_intersection_algos
++all: tc mc sm reorder test_intersection_algos dominance subgraph_match
+ 
+ tc: $(OBJECTS) tc.cpp
+ 	$(CXX) $^ $(CXXFLAGS) -o $@
+@@ -18,12 +18,18 @@ mc: $(OBJECTS) mc.cpp
+ sm: $(OBJECTS) sm.cpp
+ 	$(CXX) $^ $(CXXFLAGS) -o $@
+ 
++subgraph_match: $(OBJECTS) subgraph_match.cpp
++	$(CXX) $^ $(CXXFLAGS) -o $@
++
+ reorder: $(OBJECTS) reorder.cpp
+ 	$(CXX) $^ $(CXXFLAGS) -o $@
+ 
+ test_intersection_algos: $(OBJECTS) exp/test_intersection_algos.cpp
+ 	$(CXX) $^ $(CXXFLAGS) -o $@
+ 
++dominance: $(OBJECTS) dominance_graph.cpp
++	$(CXX) $^ $(CXXFLAGS) -o $@
++
+ %.o: %.cpp %.hpp util.hpp
+ 	$(CXX) $(CXXFLAGS) -c $< -o $@
+ 
+@@ -31,4 +37,4 @@ roaring.o: roaring/roaring.c roaring/roaring.h roaring/roaring.hh
+ 	$(CXX) $(CXXFLAGS) -c $< -o $@
+ 
+ clean:
+-	rm -rf tc mc sm reorder test_intersection_algos $(OBJECTS)
+\ No newline at end of file
++	rm -rf tc mc sm reorder test_intersection_algos dominance $(OBJECTS)
+\ No newline at end of file
+diff --git a/src/bitpack_maximal_clique.cpp b/src/bitpack_maximal_clique.cpp
+index e1512fa..a01b5ba 100644
+--- a/src/bitpack_maximal_clique.cpp
++++ b/src/bitpack_maximal_clique.cpp
+@@ -140,43 +140,43 @@ void BPMaximalClique::Tomita(std::vector<int>& R, UVertex P, UVertex X)
+     }
+ 
+     // heuristic 2: choose a pivot u from P or X to maximize |N(u)|.
+-    // int u = -1, max_deg = -1;
+-    // for (int i = 0; i < P.deg; ++i) {
+-    //     int cu_high = (sets_base[P.start + i] << PACK_SHIFT);
+-    //     int cu_state = sets_state[P.start + i];
+-    //     while (cu_state) {
+-    //         int cu = (cu_high | __builtin_ctz(cu_state));
+-    //         cu_state &= (cu_state - 1);
+-    //         // if (max_deg < graph[cu].deg) {
+-    //         //     max_deg = graph[cu].deg;
+-    //         //     u = cu;
+-    //         // }
+-    //         if (max_deg < org_deg[cu]) {
+-    //             max_deg = org_deg[cu];
+-    //             u = cu;
+-    //         }
+-    //     }
+-    // }
+-    // for (int i = 0; i < X.deg; ++i) {
+-    //     int cu_high = (sets_base[X.start + i] << PACK_SHIFT);
+-    //     int cu_state = sets_state[X.start + i];
+-    //     while (cu_state) {
+-    //         int cu = (cu_high | __builtin_ctz(cu_state));
+-    //         cu_state &= (cu_state - 1);
+-    //         // if (max_deg < graph[cu].deg) {
+-    //         //     max_deg = graph[cu].deg;
+-    //         //     u = cu;
+-    //         // }
+-    //         if (max_deg < org_deg[cu]) {
+-    //             max_deg = org_deg[cu];
+-    //             u = cu;
+-    //         }
+-    //     }        
+-    // }
++    int u = -1, max_deg = -1;
++    for (int i = 0; i < P.deg; ++i) {
++        int cu_high = (sets_base[P.start + i] << PACK_SHIFT);
++        int cu_state = sets_state[P.start + i];
++        while (cu_state) {
++            int cu = (cu_high | __builtin_ctz(cu_state));
++            cu_state &= (cu_state - 1);
++            // if (max_deg < graph[cu].deg) {
++            //     max_deg = graph[cu].deg;
++            //     u = cu;
++            // }
++            if (max_deg < org_deg[cu]) {
++                max_deg = org_deg[cu];
++                u = cu;
++            }
++        }
++    }
++    for (int i = 0; i < X.deg; ++i) {
++        int cu_high = (sets_base[X.start + i] << PACK_SHIFT);
++        int cu_state = sets_state[X.start + i];
++        while (cu_state) {
++            int cu = (cu_high | __builtin_ctz(cu_state));
++            cu_state &= (cu_state - 1);
++            // if (max_deg < graph[cu].deg) {
++            //     max_deg = graph[cu].deg;
++            //     u = cu;
++            // }
++            if (max_deg < org_deg[cu]) {
++                max_deg = org_deg[cu];
++                u = cu;
++            }
++        }        
++    }
+     // heuristic 3: choose the first vertex from P as the pivot.
+-    int u;
+-    if (X.deg > 0) u = (sets_base[X.start] << PACK_SHIFT) | __builtin_ctz(sets_state[X.start]);
+-    else u = (sets_base[P.start] << PACK_SHIFT) | __builtin_ctz(sets_state[P.start]);
++    // int u;
++    // if (X.deg > 0) u = (sets_base[X.start] << PACK_SHIFT) | __builtin_ctz(sets_state[X.start]);
++    // else u = (sets_base[P.start] << PACK_SHIFT) | __builtin_ctz(sets_state[P.start]);
+ 
+     int N_u_idx = graph[u].start, N_u_end = graph[u].start + graph[u].deg;
+ 
+diff --git a/src/bitpack_subgraph_match.cpp b/src/bitpack_subgraph_match.cpp
+index 3f9b70e..fc94ad8 100644
+--- a/src/bitpack_subgraph_match.cpp
++++ b/src/bitpack_subgraph_match.cpp
+@@ -1 +1,230 @@
+-#include "bitpack_subgraph_match.hpp"
+\ No newline at end of file
++#include "bitpack_subgraph_match.hpp"
++
++BPSubGraphMatch::BPSubGraphMatch() {
++    v_num = 0;
++    e_num = 0; 
++    match_num = 0;
++    align_malloc((void**)&pool_base, 32, sizeof(int) * PACK_NODE_POOL_SIZE);
++    align_malloc((void**)&pool_state, 32, sizeof(PackState) * PACK_NODE_POOL_SIZE);
++    align_malloc((void**)&candidate_pool_base, 32, sizeof(int) * PACK_NODE_POOL_SIZE);
++    align_malloc((void**)&candidate_pool_state, 32, sizeof(PackState) * PACK_NODE_POOL_SIZE);
++    align_malloc((void**)&set_pool_base, 32, sizeof(int) * PACK_NODE_POOL_SIZE);
++    align_malloc((void**)&set_pool_state, 32, sizeof(PackState) * PACK_NODE_POOL_SIZE);
++}
++
++BPSubGraphMatch::~BPSubGraphMatch() {
++    free(pool_base);
++    free(pool_state);
++    free(candidate_pool_base);
++    free(candidate_pool_state);
++    free(set_pool_base);
++    free(set_pool_state);
++}
++
++void BPSubGraphMatch::build(const EdgeVector& _e_v)
++{
++    edge_vec.reserve(_e_v.size());
++    for (auto& e : _e_v) if (e.first != e.second) edge_vec.push_back(e);
++
++    std::sort(edge_vec.begin(), edge_vec.end(), edge_idpair_cmp);
++    edge_vec.erase(std::unique(edge_vec.begin(), edge_vec.end()), edge_vec.end());
++
++    for (auto& e : edge_vec) {
++        v_num = std::max(v_num, e.first);
++        v_num = std::max(v_num, e.second);
++    }
++    v_num++;
++    e_num = (long long)edge_vec.size();
++
++    graph.resize(v_num);
++    degs.resize(v_num, 0);
++
++    int cur_packnode_idx = -1;
++    int prev_u = -1;
++    for (auto& e : edge_vec) {
++        degs[e.first]++;
++        int v_base = (e.second >> PACK_SHIFT);
++        PackState v_bit = ((PackState)1 << (e.second & PACK_MASK));
++        if (e.first != prev_u) {
++            prev_u = e.first;            
++            graph[e.first].start = ++cur_packnode_idx;
++            graph[e.first].deg++;
++            pool_base[cur_packnode_idx] = v_base;
++            pool_state[cur_packnode_idx] = v_bit;
++        } else {            
++            if (pool_base[cur_packnode_idx] == v_base) {
++                pool_state[cur_packnode_idx] |= v_bit;
++            } else {
++                graph[e.first].deg++;
++                pool_base[++cur_packnode_idx] = v_base;
++                pool_state[cur_packnode_idx] = v_bit;
++            }
++        }
++    }
++    cur_packnode_idx++;
++
++    double comp_ratio = (double)cur_packnode_idx / e_num;
++    printf("comp_ratio=%d/%lld, %.4f\n", cur_packnode_idx, e_num, comp_ratio);
++}
++
++void BPSubGraphMatch::gen_join_order(int u, std::vector<std::vector<int>>& q_edge_list, std::vector<int>& visited, std::vector<int>& join_order)
++{
++    visited[u] = 1;
++    join_order.push_back(u);
++    auto& nbrs = q_edge_list[u];
++    for (auto v : nbrs)
++        if (visited[v] == 0)
++            gen_join_order(v, q_edge_list, visited, join_order);           
++}
++
++void BPSubGraphMatch::match_helper(std::vector<std::vector<int>>& q_edge_list, std::vector<int> &partial_matching, std::vector<bool> &partial_matching_flag, std::vector<std::vector<int>> &join_idx_sequences) 
++{
++    std::vector<int> neis;
++    std::vector<int> join_idx_sequence = join_idx_sequences[partial_matching.size()];
++    if (join_idx_sequence.empty()) return;
++
++	for (auto join_idx : join_idx_sequence) {
++		neis.emplace_back(partial_matching[join_idx]);
++	}
++    
++
++    UVertex curr_candidates;
++    if (join_idx_sequence.size() == 1) {
++        UVertex uu = graph[neis[0]];
++        curr_candidates.start = candidates.back().start + candidates.back().deg;
++        curr_candidates.deg = uu.deg;
++        memcpy(candidate_pool_base + curr_candidates.start, pool_base + uu.start, uu.deg * sizeof(int));
++        memcpy(candidate_pool_state + curr_candidates.start, pool_state + uu.start, uu.deg * sizeof(PackState));
++    }
++    else {
++        if (partial_matching.size() == q_edge_list.size() - 1) {
++            UVertex curr_set, next_set;
++            for (int u : neis) {
++                UVertex uu = graph[u];
++                if (u == neis[0]) {
++                    memcpy(set_pool_base, pool_base + uu.start, uu.deg * sizeof(int));
++                    memcpy(set_pool_state, pool_state + uu.start, uu.deg * sizeof(PackState));
++                    next_set = UVertex(0, uu.deg);
++                }
++                else {
++                    next_set.start = curr_set.start + curr_set.deg;
++                    next_set.deg = bp_intersect_filter_simd4x(set_pool_base + curr_set.start, set_pool_state + curr_set.start, curr_set.deg,
++                                                pool_base + uu.start, pool_state + uu.start, uu.deg,
++                                                set_pool_base + next_set.start, set_pool_state + next_set.start);
++                }
++                std::swap(curr_set, next_set);
++            }
++			for (int i = 0; i < curr_set.deg; i++) {
++                int v_high = set_pool_base[curr_set.start + i] << PACK_SHIFT;
++                PackState v_state = set_pool_state[curr_set.start + i];
++                match_num += __builtin_popcount(v_state);
++                while (v_state) {
++                    int v = v_high | __builtin_ctz(v_state);
++                    v_state &= (v_state - 1);
++                    if (partial_matching_flag[v]) match_num --;
++                }
++            }
++			return;
++        }
++        else {
++            UVertex curr_set, next_set;
++            for (int u : neis) {
++                UVertex uu = graph[u];
++                if (u == neis[0]) {
++                    memcpy(set_pool_base, pool_base + uu.start, uu.deg * sizeof(int));
++                    memcpy(set_pool_state, pool_state + uu.start, uu.deg * sizeof(PackState));
++                    next_set = UVertex(0, uu.deg);
++                }
++                else {
++                    next_set.start = curr_set.start + curr_set.deg;
++                    next_set.deg = bp_intersect_filter_simd4x(set_pool_base + curr_set.start, set_pool_state + curr_set.start, curr_set.deg,
++                                                pool_base + uu.start, pool_state + uu.start, uu.deg,
++                                                set_pool_base + next_set.start, set_pool_state + next_set.start);
++                }
++                std::swap(curr_set, next_set);
++            }
++            curr_candidates.deg = curr_set.deg;
++            curr_candidates.start = candidates.back().start + candidates.back().deg;
++            memcpy(candidate_pool_base + curr_candidates.start, set_pool_base + curr_set.start, curr_set.deg * sizeof(int));
++            memcpy(candidate_pool_state + curr_candidates.start, set_pool_state + curr_set.start, curr_set.deg * sizeof(PackState));
++        }
++    }
++
++    candidates.emplace_back(curr_candidates);
++    for (int i = 0; i < curr_candidates.deg; i++) {
++        int u_high = candidate_pool_base[curr_candidates.start + i] << PACK_SHIFT;
++        PackState u_state = candidate_pool_state[curr_candidates.start + i];
++        while (u_state) {
++            if (match_num > SM_RES_SIZE) return;
++            int u = u_high | __builtin_ctz(u_state);
++            u_state &= (u_state - 1);
++            if (partial_matching_flag[u]) continue; 
++            partial_matching.push_back(u);
++            partial_matching_flag[u] = true;
++            match_helper(q_edge_list, partial_matching, partial_matching_flag, join_idx_sequences);
++            partial_matching_flag[u] = false;
++            partial_matching.pop_back();
++        }
++    }
++    candidates.pop_back();
++    return;
++}
++
++long long BPSubGraphMatch::match(std::vector<std::vector<int>> &q_edge_list) {
++    std::vector<int> join_order;
++    size_t n = q_edge_list.size();
++    join_order.reserve(n);
++    int first_join_node = 0;
++    int q_max_deg = q_edge_list[0].size();
++    for (int i = 1; i < n; i++) {
++        if (q_edge_list[i].size() < q_max_deg) {
++            q_max_deg = q_edge_list[i].size();
++            first_join_node = i;
++        }
++    }
++
++    std::vector<int> visited(n, 0);
++    gen_join_order(first_join_node, q_edge_list, visited, join_order);
++    if (join_order.size() < n) {
++        printf("query graph is not connected!\n");
++        return match_num;
++    }
++	std::vector<int> inverted_join_order(join_order.size());
++	for (int i = 0; i < n; i++) {
++		inverted_join_order[join_order[i]] = i;
++	}
++
++	std::vector<std::vector<int>> join_idx_sequences(n);
++	for (int i = 1; i < n; i++) {
++		int curr_join_idx = join_order[i];
++		join_idx_sequences[i].reserve(q_edge_list[curr_join_idx].size());
++		for (int v : q_edge_list[curr_join_idx]) {
++			if (inverted_join_order[v] < inverted_join_order[curr_join_idx]) join_idx_sequences[i].emplace_back(inverted_join_order[v]);
++		}
++		join_idx_sequences[i].shrink_to_fit();
++	}
++
++	printf("Join length: ");
++	for (int i = 1; i < n; i++) {
++		printf("%lu ", join_idx_sequences[i].size());
++	}
++	printf("\n");
++
++
++    std::vector<int> partial_matching;
++    partial_matching.reserve(n);
++	std::vector<bool> partial_matching_flag(v_num, false);
++    for (int u = 0; u < v_num; u++) {
++		if (match_num > SM_RES_SIZE) break;
++        // if (degs[u] < q_max_deg) continue;
++        partial_matching.push_back(u);
++		partial_matching_flag[u] = true;
++        candidates.push_back(UVertex(0, 0));
++        match_helper(q_edge_list, partial_matching, partial_matching_flag, join_idx_sequences);
++        candidates.pop_back();
++		partial_matching_flag[u] = false;
++        partial_matching.pop_back();
++        partial_matching.clear();
++    }
++    return match_num;
++}
+\ No newline at end of file
+diff --git a/src/bitpack_subgraph_match.hpp b/src/bitpack_subgraph_match.hpp
+index fe61c25..308dfc6 100644
+--- a/src/bitpack_subgraph_match.hpp
++++ b/src/bitpack_subgraph_match.hpp
+@@ -8,21 +8,33 @@
+ class BPSubGraphMatch
+ {
+ public:
+-    int v_num, l_num;
++    int v_num;
+     long long e_num;
+ 
+     BPSubGraphMatch();
+     ~BPSubGraphMatch();
+ 
+-    void build(const EdgeVector& _e_v, const std::vector<int> _v_l);
+-    std::vector<std::vector<int>> subgraph_matching(const LabelSubgraph& q);
++    // void build(const EdgeVector& _e_v, const std::vector<int> _v_l);
++    // std::vector<std::vector<int>> subgraph_matching(const LabelSubgraph& q);
++    void build(const EdgeVector& _e_v);
++    long long match(std::vector<std::vector<int>> &q_edge_list);
++    void match_helper(std::vector<std::vector<int>>& q_edge_list, std::vector<int> &partial_matching, std::vector<bool> &partial_matching_flag, std::vector<std::vector<int>> &join_idx_sequences);
++    void gen_join_order(int u, std::vector<std::vector<int>>& q_edge_list, std::vector<int>& visited, std::vector<int>& join_order);
+ 
+ private:
++    long long match_num;
+     EdgeVector edge_vec;
+-    std::vector<UVertex> graph, labels;
+-    std::vector<int> vertex2label;
+-    int *pool_base = NULL, *label_base = NULL;
+-    PackState *pool_state = NULL, *label_state = NULL;
++    std::vector<UVertex> graph;
++    std::vector<int> degs;
++    int *pool_base = NULL;
++    PackState *pool_state = NULL;
++
++    std::vector<UVertex> candidates;
++    int *candidate_pool_base = NULL;
++    PackState *candidate_pool_state = NULL;
++
++    int *set_pool_base = NULL;
++    PackState *set_pool_state = NULL;
+ };
+ 
+ #endif
+\ No newline at end of file
+diff --git a/src/bitpack_triangle_count.cpp b/src/bitpack_triangle_count.cpp
+index 57853f6..250b99e 100644
+--- a/src/bitpack_triangle_count.cpp
++++ b/src/bitpack_triangle_count.cpp
+@@ -24,8 +24,11 @@ void BPTriangleCount::build(const EdgeVector& _e_v)
+     for (const auto& e : _e_v) {
+         if (e.first < e.second) {
+             v_num = std::max(v_num, e.second);
+-            edge_vec.push_back(e);            
++            edge_vec.push_back(e);
++            rev_edge_vec.push_back(e);        
+         } else if (e.first > e.second) {
++            v_num = std::max(v_num, e.first);
++            edge_vec.push_back(e);
+             rev_edge_vec.push_back(e);
+         }
+     }
+@@ -67,9 +70,9 @@ void BPTriangleCount::build(const EdgeVector& _e_v)
+     printf("comp_ratio=%d/%lld, %.4f\n", cur_packnode_idx, e_num, comp_ratio);
+ }
+ 
+-int BPTriangleCount::triangle_count()
++unsigned long long BPTriangleCount::triangle_count()
+ {
+-    int res = 0;
++    unsigned long long res = 0;
+     // int total_len = 0, long_len = 0;
+     for (const auto& e : edge_vec) {
+         const UVertex& u = graph[e.first];
+diff --git a/src/bitpack_triangle_count.hpp b/src/bitpack_triangle_count.hpp
+index 5a0997b..401f896 100644
+--- a/src/bitpack_triangle_count.hpp
++++ b/src/bitpack_triangle_count.hpp
+@@ -13,7 +13,7 @@ public:
+     BPTriangleCount();
+     ~BPTriangleCount();
+     void build(const EdgeVector& _e_v);
+-    int triangle_count();
++    unsigned long long triangle_count();
+     int triangle_count_mt(int thread_num); // multi-threading using Intel TBB.
+     // void calc_triangle_on_edge(long long e_idx_l, long long e_idx_r, int& res);
+ 
+diff --git a/src/mc.cpp b/src/mc.cpp
+index a6ac7b7..6473c82 100644
+--- a/src/mc.cpp
++++ b/src/mc.cpp
+@@ -22,7 +22,8 @@ int main(int argc, char* argv[])
+ {
+     if (argc > 1) graph_file_path = std::string(argv[1]);
+     
+-    auto edge_vec = load_graph(graph_file_path);
++    // auto edge_vec = load_graph(graph_file_path);
++    auto edge_vec = load_graph_from_csr_binfile(graph_file_path + "/origin/csr_vlist.bin", graph_file_path + "/origin/csr_elist.bin");
+ 
+     printf("load_graph done.\n");
+ 
+diff --git a/src/reorder.cpp b/src/reorder.cpp
+index 83b3093..1971727 100644
+--- a/src/reorder.cpp
++++ b/src/reorder.cpp
+@@ -3,6 +3,14 @@
+ 
+ POrder porder;
+ 
++void save_vector(std::string path, const std::vector<int> &V) {
++    std::ofstream f(path);
++    for (auto v : V) {
++        f << v << std::endl;
++    }
++    f.close();
++}
++
+ int main(int argc, char* argv[])
+ {
+     if (argc == 1) {
+@@ -29,7 +37,7 @@ int main(int argc, char* argv[])
+     struct timeval time_end;
+ 
+     gettimeofday(&time_start, NULL);
+-    EdgeVector edge_vec = load_graph(graph_file_path);
++    EdgeVector edge_vec = load_graph_from_csr_binfile(graph_file_path + "/origin/csr_vlist.bin", graph_file_path + "/origin/csr_elist.bin");
+     gettimeofday(&time_end, NULL);
+     double read_time = (time_end.tv_sec - time_start.tv_sec) * 1000.0 + (time_end.tv_usec - time_start.tv_usec) / 1000.0;
+     printf("read_time=%.3fms\n", read_time);
+@@ -82,14 +90,16 @@ int main(int argc, char* argv[])
+     if (reorder_time > 10000.0) printf("reorder_time=%.3fs\n", reorder_time / 1000.0);
+     else printf("reorder_time=%.3fms\n", reorder_time);
+ 
+-    porder.comp_ratio();
++    std::string output_path = graph_file_path + "/" + order_option + "/origin2new.txt";
++    save_vector(output_path, porder.org2newid);
++    // porder.comp_ratio();
+ 
+-    gettimeofday(&time_start, NULL);
+-    save_graph(reordered_graph_file_path, new_edge_vec);
+-    save_newid(reordered_newid_file_path, porder.org2newid);
+-    gettimeofday(&time_end, NULL);
+-    double write_time = (time_end.tv_sec - time_start.tv_sec) * 1000.0 + (time_end.tv_usec - time_start.tv_usec) / 1000.0;
+-    printf("write_time=%.3fms\n", write_time);
++    // gettimeofday(&time_start, NULL);
++    // save_graph(reordered_graph_file_path, new_edge_vec);
++    // save_newid(reordered_newid_file_path, porder.org2newid);
++    // gettimeofday(&time_end, NULL);
++    // double write_time = (time_end.tv_sec - time_start.tv_sec) * 1000.0 + (time_end.tv_usec - time_start.tv_usec) / 1000.0;
++    // printf("write_time=%.3fms\n", write_time);
+ 
+     return 0;
+ }
+diff --git a/src/roaring_triangle_count.cpp b/src/roaring_triangle_count.cpp
+index 626c84f..b9f6e9d 100644
+--- a/src/roaring_triangle_count.cpp
++++ b/src/roaring_triangle_count.cpp
+@@ -15,7 +15,10 @@ void RoaringTriangleCount::build(const EdgeVector& _e_v)
+         if (e.first < e.second) {
+             v_num = std::max(v_num, e.second);
+             edge_vec.push_back(e);
++            rev_edge_vec.push_back(e);        
+         } else if (e.first > e.second) {
++            v_num = std::max(v_num, e.first);
++            edge_vec.push_back(e);
+             rev_edge_vec.push_back(e);
+         }
+     }
+@@ -35,14 +38,28 @@ void RoaringTriangleCount::build(const EdgeVector& _e_v)
+     printf("v_num=%d e_num=%lld\n", v_num, e_num);
+ }
+ 
+-int RoaringTriangleCount::triangle_count()
++// unsigned long long RoaringTriangleCount::triangle_count()
++// {
++//     unsigned long long res = 0;
++//     for (const auto& e : edge_vec) {
++//         const Roaring& Nu = graph[e.first];
++//         const Roaring& Nv = graph[e.second];
++//         res += Nu.and_cardinality(Nv);
++//     }   
++
++//     return res;
++// }
++
++unsigned long long RoaringTriangleCount::triangle_count()
+ {
+-    int res = 0;
+-    for (const auto& e : edge_vec) {
+-        const Roaring& Nu = graph[e.first];
+-        const Roaring& Nv = graph[e.second];
+-        res += Nu.and_cardinality(Nv);
++    unsigned long long res = 0;
++    for (auto u = 0; u < v_num; u++) {
++        for (auto iter = graph[u].begin(); iter != graph[u].end(); iter++) {
++            auto v = *iter;
++            const Roaring& Nu = graph[u];
++            const Roaring& Nv = graph[v];
++            res += Nu.and_cardinality(Nv);
++        }
+     }   
+-
+     return res;
+-}
++}
+\ No newline at end of file
+diff --git a/src/roaring_triangle_count.hpp b/src/roaring_triangle_count.hpp
+index 26ef715..ab63aba 100644
+--- a/src/roaring_triangle_count.hpp
++++ b/src/roaring_triangle_count.hpp
+@@ -12,7 +12,7 @@ public:
+    
+     RoaringTriangleCount();
+     void build(const EdgeVector& _e_v);
+-    int triangle_count();
++    unsigned long long triangle_count();
+     
+ private:
+     EdgeVector edge_vec;
+diff --git a/src/tc.cpp b/src/tc.cpp
+index e8e3e75..093e255 100644
+--- a/src/tc.cpp
++++ b/src/tc.cpp
+@@ -11,15 +11,16 @@ struct timeval time_end;
+ 
+ string graph_file_path = "../data/youtube_cont_GRO.txt";
+ 
+-BPTriangleCount tc;
+-// RoaringTriangleCount tc;
++// BPTriangleCount tc;
++RoaringTriangleCount tc;
+ // OrgTriangleCount tc;
+ 
+ int main(int argc, char* argv[])
+ {
+     if (argc > 1) graph_file_path = std::string(argv[1]);
+ 
+-    auto edge_vec = load_graph(graph_file_path);
++    // auto edge_vec = load_graph(graph_file_path);
++    auto edge_vec = load_graph_from_csr_binfile(graph_file_path + "/origin/csr_vlist.bin", graph_file_path + "/origin/csr_elist.bin");
+     printf("load_graph done.\n");
+ 
+     gettimeofday(&time_start, NULL);
+diff --git a/src/util.cpp b/src/util.cpp
+index f98df80..62041c5 100644
+--- a/src/util.cpp
++++ b/src/util.cpp
+@@ -54,12 +54,50 @@ EdgeVector load_graph(const std::string path)
+         while (isdigit(*c))
+             v = (v << 1) + (v << 3) + (*c++ - 48);
+         edge_vec.push_back(std::make_pair(u, v));
++        edge_vec.push_back(std::make_pair(v, u));
+     }    
+     fclose(fp);
+     
+     return edge_vec;
+ }
+ 
++EdgeVector load_graph_from_csr_binfile(const std::string csr_vlist_binfile, const std::string csr_elist_binfile) {
++    EdgeVector edge_vec;
++    std::vector<int> csr_vlist, csr_elist;
++
++    std::ifstream input_csr_vlist(csr_vlist_binfile, std::ios::binary);
++    if (!input_csr_vlist.is_open()) {
++        std::cerr << "Unable to open csr vlist binfile from " << csr_vlist_binfile << std::endl;
++        return edge_vec;
++    }
++    input_csr_vlist.seekg(0, std::ios::end);
++    std::streamsize size = input_csr_vlist.tellg();
++    input_csr_vlist.seekg(0, std::ios::beg);
++    csr_vlist.resize(size / sizeof(int));
++    input_csr_vlist.read(reinterpret_cast<char*>(csr_vlist.data()), size);
++    input_csr_vlist.close();
++    const int n = csr_vlist.size() - 1;
++
++    std::ifstream input_csr_elist(csr_elist_binfile, std::ios::binary);
++    if (!input_csr_elist.is_open()) {
++        std::cerr << "Unable to open csr elist binfile from " << csr_elist_binfile << std::endl;
++        return edge_vec;
++    }
++    input_csr_elist.seekg(0, std::ios::end);
++    size = input_csr_elist.tellg();
++    input_csr_elist.seekg(0, std::ios::beg);
++    csr_elist.resize(size / sizeof(int));
++    input_csr_elist.read(reinterpret_cast<char*>(csr_elist.data()), size);
++    input_csr_elist.close();
++    
++    for (int i = 0; i < n; i++) {
++        for (int j = csr_vlist[i]; j < csr_vlist[i + 1]; j++) {
++            edge_vec.push_back({i, csr_elist[j]});
++        }
++    }
++    return edge_vec;
++}
++
+ std::vector<int> load_vertex_order(const std::string path)
+ {    
+     FILE *fp = fopen(path.c_str(), "r");
+diff --git a/src/util.hpp b/src/util.hpp
+index 96ca56b..525e708 100644
+--- a/src/util.hpp
++++ b/src/util.hpp
+@@ -3,6 +3,7 @@
+ 
+ #include <cstdio>
+ #include <iostream>
++#include <fstream>
+ #include <cerrno>
+ #include <cassert>
+ #include <cstdlib>
+@@ -28,6 +29,9 @@ const int PACK_WIDTH = sizeof(PackState) * 8;
+ const int PACK_SHIFT = __builtin_ctzll(PACK_WIDTH);
+ const int PACK_MASK = PACK_WIDTH - 1;
+ 
++
++#define SM_RES_SIZE 1e7
++
+ const size_t PARA_DEG_M128 = sizeof(__m128i) / sizeof(PackState);
+ const size_t PARA_DEG_M256 = sizeof(__m256i) / sizeof(PackState);
+ 
+@@ -66,6 +70,7 @@ std::string extract_filename(const std::string full_filename);
+ int arg_pos(char *str, int argc, char **argv);
+ void align_malloc(void **memptr, size_t alignment, size_t size);
+ EdgeVector load_graph(const std::string path);
++EdgeVector load_graph_from_csr_binfile(const std::string csr_vlist_binfile, const std::string csr_elist_binfile);
+ void save_graph(const std::string path, const EdgeVector& edge_vec);
+ std::vector<int> load_vertex_order(const std::string path);
+ void save_newid(const std::string path, std::vector<int> org2newid);

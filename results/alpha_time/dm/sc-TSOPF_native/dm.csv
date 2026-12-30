@@ -1,0 +1,13 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+sc-TSOPF,native,sib_multijoin,,0,1,0.225,38242,38120,16353,0,0,ok,1.2,580
+sc-TSOPF,native,sib_multijoin,,0,2,0.224,38242,38120,16353,0,0,ok,1.2,580
+sc-TSOPF,Greedy2_a0.1,sib_multijoin,,0,1,0.232,38242,38120,16353,0,0,ok,1.5,580
+sc-TSOPF,Greedy2_a0.1,sib_multijoin,,0,2,0.233,38242,38120,16353,0,0,ok,1.7,581
+sc-TSOPF,Greedy2_a0.25,sib_multijoin,,0,1,0.232,38242,38120,16353,0,0,ok,1.8,581
+sc-TSOPF,Greedy2_a0.25,sib_multijoin,,0,2,0.232,38242,38120,16353,0,0,ok,1.8,581
+sc-TSOPF,Greedy2_a0.5,sib_multijoin,,0,1,0.212,38242,38120,16353,0,0,ok,1.9,584
+sc-TSOPF,Greedy2_a0.5,sib_multijoin,,0,2,0.213,38242,38120,16353,0,0,ok,2.0,583
+sc-TSOPF,Greedy2_a1,sib_multijoin,,0,1,0.204,38242,38120,16353,0,0,ok,2.0,581
+sc-TSOPF,Greedy2_a1,sib_multijoin,,0,2,0.205,38242,38120,16353,0,0,ok,2.0,582
+sc-TSOPF,Greedy2_a2,sib_multijoin,,0,1,0.429,38242,38120,16353,0,0,ok,2.4,581
+sc-TSOPF,Greedy2_a2,sib_multijoin,,0,2,0.430,38242,38120,16353,0,0,ok,2.4,582

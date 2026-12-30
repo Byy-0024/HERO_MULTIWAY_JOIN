@@ -1,0 +1,10 @@
+graph=soc-pokec ordering=native n=1632804 adjacency_entries=44603928
+methods=prism
+sib_build_s=0.000 rss_mb graph=198 after_sib=198
+prism_build_s=2.725 prism_bytes=2539941632 rss_mb after_prism=2970
+authors_build_s roaring=0.000 qfilter=0.000 rss_mb after_authors=198
+roaring_build_s=0.000 roaring_bytes=0 qfilter_build_s=0.000 qfilter_bytes_uint=0 qfilter_bytes_bsr=0 rss_mb after_bitmaps=2970
+prism_mode[C] set=1 read_back=3
+prism_mode[S] set=1 read_back=0
+timeout_s_per_pass=7200
+reference=prism[C] count=195344748

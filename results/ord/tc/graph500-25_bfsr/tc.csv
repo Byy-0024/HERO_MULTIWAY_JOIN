@@ -1,0 +1,3 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+graph500-25,bfsr,sib_fixed,,135165169836,1,6555.0022,6555.0022,6555.0022,6555.0022,0,0,0,17.1
+graph500-25,bfsr,sib,,135165169836,1,6484.3235,6484.3235,6484.3235,6484.3235,0,0,0,21.1

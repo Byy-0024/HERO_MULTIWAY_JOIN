@@ -1,0 +1,4 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+com-youtube,bfsr,sib_multijoin,,0,1,2.320,390307300,1134890,28754,0,0,ok,20.8,393589
+com-youtube,bfsr,sib_multijoin,,0,2,2.323,390307300,1134890,28754,0,0,ok,20.8,393591
+com-youtube,bfsr,sib_pipeline,,0,1,2.928,390307300,1134890,28754,0,0,ok,20.9,411267

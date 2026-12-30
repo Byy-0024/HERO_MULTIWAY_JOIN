@@ -1,0 +1,14 @@
+Has read graph! #Vertices: 1632804, #Edges: 44603928.
+soc-pokec: n = 1632804, largest degree 14854, sample 1
+dm: 1468832 calls, mean d 30.26, final empty 0.000, first empty 0.000, 7.588 s
+tc: 44603928 calls, final empty 0.330, mean final 4.380, 28.264 s
+Has read graph! #Vertices: 5, #Edges: 12.
+sm q3: 10000016 matches, 2122847 calls, mean d 2.00, final empty 0.000, first empty 0.000, one-set calls 8189, 1.225 s
+Has read graph! #Vertices: 6, #Edges: 18.
+sm q4: 10000004 matches, 5740495 calls, mean d 2.83, final empty 0.000, first empty 0.000, one-set calls 4414, 2.458 s
+Has read graph! #Vertices: 5, #Edges: 20.
+sm q5: 10000012 matches, 2684718 calls, mean d 3.75, final empty 0.108, first empty 0.010, one-set calls 1326, 1.520 s
+Has read graph! #Vertices: 6, #Edges: 30.
+sm q6: 10000005 matches, 3398758 calls, mean d 4.68, final empty 0.084, first empty 0.003, one-set calls 575, 1.947 s
+degeneracy=47
+mc: 19376874 cliques, pivot counts 73247478 (mean result 2.494), branch intersections 86954368 (final empty 0.618), 32.937 s

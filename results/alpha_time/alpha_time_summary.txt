@@ -1,0 +1,30 @@
+== the alpha timing of 12-13: 4 TC tables, 4 DM tables
+   the first table: tc/as-skitter/tc.csv: graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+
+== TC (sib_fixed): seconds, best over the repetitions; relative to the native ordering in brackets; 12-07 in parentheses
+sc-TSOPF     native     0.766   window: load_max 2, others_max 0
+      0.819 [ 1.07] ( 2.15)   0.817 [ 1.07] ( 1.06)   0.744 [ 0.97] ( 0.97)   0.770 [ 1.01] ( 1.00)   8.432 [11.01] (11.15)
+ego-gplus    native    30.042   window: load_max 3, others_max 0
+     25.146 [ 0.84] ( 0.84)  21.907 [ 0.73] ( 0.73)  18.933 [ 0.63] ( 0.63)  19.054 [ 0.63] ( 0.64)  32.526 [ 1.08] ( 1.08)
+web-Google   native     0.955   window: load_max 2, others_max 0
+      0.335 [ 0.35] ( 0.35)   0.304 [ 0.32] ( 0.32)   0.284 [ 0.30] ( 0.30)   0.286 [ 0.30] ( 0.30)   0.360 [ 0.38] ( 0.38)
+as-skitter   native     4.741   window: load_max 2, others_max 0
+      3.105 [ 0.65] ( 0.66)   2.753 [ 0.58] ( 0.59)   2.468 [ 0.52] ( 0.52)   2.743 [ 0.58] ( 0.58)   3.623 [ 0.76] ( 0.77)
+geometric mean of the relative time over the 4 graphs: a=0.1 0.674  a=0.25 0.616  a=0.5 0.555  a=1 0.577  a=2 1.362
+the same for 12-07 (load 18 to 25):                       a=0.1 0.804  a=0.25 0.618  a=0.5 0.556  a=1 0.578  a=2 1.370
+the size of the index relative to the native ordering (geometric mean over the graphs): a=0.1 0.804  a=0.25 0.757  a=0.5 0.706  a=1 0.707  a=2 1.443
+windows that were not quiet: none
+
+== DM (sib_multijoin): seconds, best over the repetitions; relative to the native ordering in brackets; 12-07 in parentheses
+sc-TSOPF     native     0.224   window: load_max 2, others_max 0
+      0.232 [ 1.04] ( 1.02)   0.232 [ 1.04] ( 1.02)   0.212 [ 0.95] ( 0.93)   0.204 [ 0.91] ( 0.90)   0.429 [ 1.92] ( 1.88)
+ego-gplus    native     0.793   window: load_max 3, others_max 0
+      0.892 [ 1.12] ( 1.14)   0.838 [ 1.06] ( 1.07)   0.757 [ 0.95] ( 0.96)   0.642 [ 0.81] ( 0.83)   0.705 [ 0.89] ( 0.90)
+web-Google   native     0.685   window: load_max 2, others_max 0
+      0.318 [ 0.46] ( 0.45)   0.308 [ 0.45] ( 0.44)   0.297 [ 0.43] ( 0.42)   0.295 [ 0.43] ( 0.42)   0.316 [ 0.46] ( 0.45)
+as-skitter   native     1.290   window: load_max 2, others_max 0
+      1.197 [ 0.93] ( 0.91)   1.159 [ 0.90] ( 0.88)   1.088 [ 0.84] ( 0.83)   1.118 [ 0.87] ( 0.85)   1.208 [ 0.94] ( 0.93)
+geometric mean of the relative time over the 4 graphs: a=0.1 0.842  a=0.25 0.815  a=0.5 0.758  a=1 0.724  a=2 0.926
+the same for 12-07 (load 18 to 25):                       a=0.1 0.831  a=0.25 0.806  a=0.5 0.747  a=1 0.719  a=2 0.917
+the size of the index relative to the native ordering (geometric mean over the graphs): a=0.1 0.804  a=0.25 0.757  a=0.5 0.706  a=1 0.707  a=2 1.443
+windows that were not quiet: none

@@ -1,0 +1,2 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+soc-pokec,native,merge_native_copy:qf2,,19376874,3,44.0269,44.0254,44.0384,44.0384,0,0,0,1.6

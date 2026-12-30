@@ -1,0 +1,28 @@
+graph=as-skitter ordering=native n=1696415 adjacency_entries=22190596
+hero_build_s=0.538 hero_nodes=26765000 hero_node_bytes=428240000 rss_mb graph=199 after_hero=620
+prism_build_s=0.907 prism_bytes=726448032 rss_mb after_prism=1467
+roaring_build_s=0.780 roaring_bytes=105141282 qfilter_build_s=0.191 qfilter_bytes_uint=88762448 qfilter_bytes_bsr=103948112 rss_mb after_bitmaps=815
+prism_mode[C] set=1 read_back=3
+prism_mode[S] set=1 read_back=0
+mode codes: 0=Scalar 1=SSE 2=AVX2 3=AVX512 4=Dynamic512 5=Dynamic256
+list methods: on, threads=16 cpus=216-231
+queries=global d=2 avg_set_size=1451.8 total_result=226364 empty=9207 first_pair=226364 sizes=9207/628/110/26/29 load=22.4
+queries=global d=4 avg_set_size=1449.4 total_result=7 empty=9996 first_pair=287896 sizes=9996/4/0/0/0 load=22.4
+queries=global d=6 avg_set_size=1456.7 total_result=0 empty=10000 first_pair=282645 sizes=10000/0/0/0/0 load=22.2
+queries=global d=8 avg_set_size=1456.5 total_result=0 empty=10000 first_pair=266935 sizes=10000/0/0/0/0 load=21.6
+queries=global d=10 avg_set_size=1463.6 total_result=0 empty=10000 first_pair=228822 sizes=10000/0/0/0/0 load=21.6
+queries=global d=12 avg_set_size=1456.8 total_result=0 empty=10000 first_pair=227158 sizes=10000/0/0/0/0 load=21.1
+queries=global d=14 avg_set_size=1447.9 total_result=0 empty=10000 first_pair=135560 sizes=10000/0/0/0/0 load=20.7
+queries=global d=16 avg_set_size=1453.4 total_result=0 empty=10000 first_pair=299898 sizes=10000/0/0/0/0 load=21.7
+queries=global d=18 avg_set_size=1452.9 total_result=0 empty=10000 first_pair=133290 sizes=10000/0/0/0/0 load=21.7
+queries=global d=20 avg_set_size=1455.2 total_result=0 empty=10000 first_pair=231706 sizes=10000/0/0/0/0 load=22.4
+queries=local d=2 avg_set_size=1467.3 total_result=4170768 empty=0 first_pair=4170768 sizes=0/6151/2497/747/605 load=22.0
+queries=local d=4 avg_set_size=1488.5 total_result=1059285 empty=0 first_pair=3935922 sizes=0/8193/1185/363/259 load=21.1
+queries=local d=6 avg_set_size=1505.0 total_result=513841 empty=0 first_pair=4526771 sizes=0/8851/727/284/138 load=21.1
+queries=local d=8 avg_set_size=1526.7 total_result=302672 empty=0 first_pair=4519401 sizes=0/9246/474/199/81 load=21.6
+queries=local d=10 avg_set_size=1468.9 total_result=155530 empty=0 first_pair=4126622 sizes=0/9439/378/152/31 load=20.9
+queries=local d=12 avg_set_size=1540.4 total_result=102567 empty=0 first_pair=4646876 sizes=0/9569/287/128/16 load=23.0
+queries=local d=14 avg_set_size=1511.9 total_result=41341 empty=0 first_pair=4636373 sizes=0/9740/196/63/1 load=22.4
+queries=local d=16 avg_set_size=1541.3 total_result=32190 empty=0 first_pair=4710794 sizes=0/9823/138/37/2 load=22.6
+queries=local d=18 avg_set_size=1472.4 total_result=20906 empty=0 first_pair=4749656 sizes=0/9903/77/20/0 load=21.4
+queries=local d=20 avg_set_size=1462.2 total_result=16697 empty=0 first_pair=4356907 sizes=0/9929/63/8/0 load=22.1

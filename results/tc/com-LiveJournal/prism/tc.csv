@@ -1,0 +1,2 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+com-LiveJournal,native,prism,S,1066920780,3,49.5869,49.4681,49.4702,49.4702,0,0,0,2.5

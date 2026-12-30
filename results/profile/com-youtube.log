@@ -1,0 +1,14 @@
+Has read graph! #Vertices: 1134891, #Edges: 5975248.
+com-youtube: n = 1134891, largest degree 28754, sample 1
+dm: 532351 calls, mean d 10.09, final empty 0.000, first empty 0.000, 1.948 s
+tc: 5975248 calls, final empty 0.532, mean final 3.069, 4.462 s
+Has read graph! #Vertices: 5, #Edges: 12.
+sm q3: 10000346 matches, 43136 calls, mean d 2.00, final empty 0.000, first empty 0.000, one-set calls 35, 0.153 s
+Has read graph! #Vertices: 6, #Edges: 18.
+sm q4: 10000003 matches, 3686534 calls, mean d 2.99, final empty 0.000, first empty 0.000, one-set calls 35, 1.466 s
+Has read graph! #Vertices: 5, #Edges: 20.
+sm q5: 10000015 matches, 1021417 calls, mean d 3.91, final empty 0.041, first empty 0.003, one-set calls 20, 6.464 s
+Has read graph! #Vertices: 6, #Edges: 30.
+sm q6: 10000012 matches, 1112041 calls, mean d 4.91, final empty 0.013, first empty 0.000, one-set calls 4, 3.424 s
+degeneracy=51
+mc: 3265957 cliques, pivot counts 9119687 (mean result 2.415), branch intersections 11191974 (final empty 0.725), 6.145 s

@@ -1,0 +1,3 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+as-skitter,native,prism,C,172619208,3,6.4423,6.4086,6.4140,6.4140,0,0,0,18.5
+as-skitter,native,prism,S,172619208,3,6.4492,6.3717,6.3812,6.3812,0,0,0,19.6

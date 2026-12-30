@@ -1,0 +1,7 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+sc-TSOPF,native,sib_fixed,,95980032,3,0.7680,0.7661,0.7664,0.7664,0,0,0,1.1
+sc-TSOPF,Greedy2_a0.1,sib_fixed,,95980032,3,0.8198,0.8190,0.8192,0.8192,0,0,0,1.5
+sc-TSOPF,Greedy2_a0.25,sib_fixed,,95980032,3,0.8195,0.8172,0.8176,0.8176,0,0,0,1.7
+sc-TSOPF,Greedy2_a0.5,sib_fixed,,95980032,3,0.7450,0.7441,0.7449,0.7449,0,0,0,1.9
+sc-TSOPF,Greedy2_a1,sib_fixed,,95980032,3,0.7704,0.7700,0.7711,0.7711,0,0,0,2.0
+sc-TSOPF,Greedy2_a2,sib_fixed,,95980032,3,8.4365,8.4325,8.4329,8.4329,0,0,0,2.1

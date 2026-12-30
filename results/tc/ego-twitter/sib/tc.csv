@@ -1,0 +1,2 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+ego-twitter,native,sib,,78495036,3,0.3950,0.3915,0.3917,0.3917,0,0,0,2.7

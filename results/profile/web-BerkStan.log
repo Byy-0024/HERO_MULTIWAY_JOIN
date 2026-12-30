@@ -1,0 +1,14 @@
+Has read graph! #Vertices: 685231, #Edges: 13298940.
+web-BerkStan: n = 685231, largest degree 84230, sample 1
+dm: 645108 calls, mean d 20.55, final empty 0.000, first empty 0.000, 29.809 s
+tc: 13298940 calls, final empty 0.036, mean final 29.186, 48.303 s
+Has read graph! #Vertices: 5, #Edges: 12.
+sm q3: 10000001 matches, 201787 calls, mean d 2.00, final empty 0.000, first empty 0.000, one-set calls 50, 1.219 s
+Has read graph! #Vertices: 6, #Edges: 18.
+sm q4: 10000326 matches, 50689 calls, mean d 2.85, final empty 0.000, first empty 0.000, one-set calls 9, 0.523 s
+Has read graph! #Vertices: 5, #Edges: 20.
+sm q5: 10000014 matches, 372548 calls, mean d 3.96, final empty 0.038, first empty 0.000, one-set calls 9, 7.630 s
+Has read graph! #Vertices: 6, #Edges: 30.
+sm q6: 10000011 matches, 324484 calls, mean d 4.83, final empty 0.060, first empty 0.000, one-set calls 9, 17.314 s
+degeneracy=201
+mc: 3405813 cliques, pivot counts 73626354 (mean result 30.881), branch intersections 18517732 (final empty 0.561), 116.603 s

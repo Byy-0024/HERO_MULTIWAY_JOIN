@@ -1,0 +1,10 @@
+graph=datagen-7_5-fb ordering=native n=633432 adjacency_entries=68371494
+methods=prism
+sib_build_s=0.000 rss_mb graph=274 after_sib=274
+prism_build_s=2.625 prism_bytes=2184424352 rss_mb after_prism=2608
+authors_build_s roaring=0.000 qfilter=0.000 rss_mb after_authors=274
+roaring_build_s=0.000 roaring_bytes=0 qfilter_build_s=0.000 qfilter_bytes_uint=0 qfilter_bytes_bsr=0 rss_mb after_bitmaps=2608
+prism_mode[C] set=1 read_back=3
+prism_mode[S] set=1 read_back=0
+timeout_s_per_pass=7200
+reference=prism[C] count=748392228

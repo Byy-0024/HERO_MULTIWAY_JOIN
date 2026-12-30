@@ -1,0 +1,5 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+graph500-25,Greedy2,sib_multijoin,,0,1,411.765,55185036390,17062472,639143,0,0,ok,6.7,54088302
+graph500-25,Greedy2,prism_kway64_idx,S,64,1,800.198,55185036390,17062472,639143,1807784,0,ok,9.1,54085917
+graph500-25,Greedy2,roaring_pipeline,,0,1,0.000,0,0,0,0,-1,crashed,6.0,0
+graph500-25,Greedy2,qfilter_pipeline,,0,1,0.000,0,0,0,0,-1,crashed,17.9,0

@@ -1,0 +1,3 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+com-LiveJournal,HBGP,sib_fixed,,1066920780,3,21.1774,21.0510,21.0655,21.0655,0,0,0,28.8
+com-LiveJournal,HBGP,sib,,1066920780,3,21.0643,20.9867,20.9892,20.9892,0,0,0,29.3

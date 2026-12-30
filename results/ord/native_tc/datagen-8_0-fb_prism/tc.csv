@@ -1,0 +1,3 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+datagen-8_0-fb,native,prism,C,2666342982,3,441.9017,442.8789,443.0369,443.0369,0,0,0,22.8
+datagen-8_0-fb,native,prism,S,2666342982,3,442.4091,440.9521,441.5005,441.5005,0,0,0,18.6

@@ -1,0 +1,10 @@
+graph=com-LiveJournal ordering=native n=3997963 adjacency_entries=69362378
+methods=roaring
+sib_build_s=0.000 rss_mb graph=3175 after_sib=3175
+prism_build_s=0.000 prism_bytes=0 rss_mb after_prism=3175
+authors_build_s roaring=13.582 qfilter=0.000 rss_mb after_authors=3175
+roaring_build_s=0.000 roaring_bytes=0 qfilter_build_s=0.000 qfilter_bytes_uint=0 qfilter_bytes_bsr=0 rss_mb after_bitmaps=3175
+prism_mode[C] set=1 read_back=3
+prism_mode[S] set=1 read_back=0
+timeout_s_per_pass=7200
+reference=roaring count=1066920780

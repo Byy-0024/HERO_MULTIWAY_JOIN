@@ -1,0 +1,7 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+datagen-8_5-fb,native,merge,,0,1,301.106,193183714,4599739,3848,0,0,ok,11.8,246622
+datagen-8_5-fb,native,sib_multijoin,,0,2,47.728,193183714,4599739,3848,0,0,ok,13.5,246989
+datagen-8_5-fb,native,qfilter_pipeline,,0,1,265.783,193183714,4599739,3848,0,4460522,ok,106.5,246689
+datagen-8_5-fb,native,roaring_pipeline,,0,1,368.676,193183714,4599739,3848,0,0,ok,11.2,374527
+datagen-8_5-fb,native,prism_kway64_idx,S,64,2,103.937,193183714,4599739,3848,2563160,0,ok,29.4,246780
+datagen-8_5-fb,native,sib_pipeline,,0,1,378.063,193183714,4599739,3848,0,0,ok,27.9,314041

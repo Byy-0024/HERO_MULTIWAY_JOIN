@@ -1,0 +1,4 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+sc-TSOPF,Greedy,sib_multijoin,,0,1,0.225,38242,38120,16353,0,0,ok,19.9,583
+sc-TSOPF,Greedy,sib_multijoin,,0,2,0.225,38242,38120,16353,0,0,ok,19.9,584
+sc-TSOPF,Greedy,sib_pipeline,,0,1,2.041,38242,38120,16353,0,0,ok,20.1,541

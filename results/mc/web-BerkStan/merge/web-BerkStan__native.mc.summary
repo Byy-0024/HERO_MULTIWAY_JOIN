@@ -1,0 +1,9 @@
+graph=web-BerkStan ordering=native n=685231 adjacency_entries=13298940 pivot=qf2
+methods=merge_native_copy:qf2
+sib_build_s=0.000 sib_nodes=0 rss_mb graph_and_classes=65 after_sib=65
+prism_build_s=0.000 prism_bytes=0 rss_mb after_prism=65
+pivot_copies_build_s qfilter_p1=0.000 p2=0.000 p3=0.000 roaring_p1=0.000 p2=0.000 p3=0.000
+roaring_build_s=0.000 roaring_bytes=0 qfilter_build_s=0.000 qfilter_bytes_uint=0 qfilter_bytes_bsr=0 rss_mb after_bitmaps=65
+prism_mode[S] set=1 read_back=0
+timeout_s_per_pass=7200
+reference=merge_native_copy:qf2 count=3405813

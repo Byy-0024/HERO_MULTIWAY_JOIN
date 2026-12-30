@@ -1,0 +1,14 @@
+Has read graph! #Vertices: 81307, #Edges: 2684592.
+ego-twitter: n = 81307, largest degree 3383, sample 1
+dm: 76310 calls, mean d 35.11, final empty 0.000, first empty 0.000, 0.472 s
+tc: 2684592 calls, final empty 0.004, mean final 29.239, 1.571 s
+Has read graph! #Vertices: 5, #Edges: 12.
+sm q3: 10001277 matches, 25469 calls, mean d 2.00, final empty 0.000, first empty 0.000, one-set calls 2, 0.083 s
+Has read graph! #Vertices: 6, #Edges: 18.
+sm q4: 10000057 matches, 236326 calls, mean d 3.00, final empty 0.000, first empty 0.000, one-set calls 2, 0.343 s
+Has read graph! #Vertices: 5, #Edges: 20.
+sm q5: 10000122 matches, 155108 calls, mean d 3.99, final empty 0.000, first empty 0.000, one-set calls 1, 0.406 s
+Has read graph! #Vertices: 6, #Edges: 30.
+sm q6: 10000018 matches, 160077 calls, mean d 4.99, final empty 0.000, first empty 0.000, one-set calls 1, 0.758 s
+degeneracy=96
+mc: 28820873 cliques, pivot counts 278956165 (mean result 6.859), branch intersections 180340872 (final empty 0.580), 69.475 s

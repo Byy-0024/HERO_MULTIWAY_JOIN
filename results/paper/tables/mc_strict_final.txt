@@ -1,0 +1,83 @@
+== the cells of Fig. 8 (b): the two strict passes together (a cell: the best clean run of the second pass, else of the first)
+   seconds, the best pass; 'final/fig' = the final strict seconds over those of the figure as it is now.
+    graph           method          figure   first pass        final  final/fig       speedup figure      speedup final
+AS  as-skitter      Merge-P       1200.153     1197.338     1197.338      0.998                1.00x              1.00x
+AS  as-skitter      SIB-tree       223.213      223.330      223.330      1.001                5.38x              5.36x
+AS  as-skitter      QFilter        215.445      214.419      214.419      0.995                5.57x              5.58x
+AS  as-skitter      Roaring        547.912      544.474      544.474      0.994                2.19x              2.20x
+AS  as-skitter      PRISM-S        409.413      404.869      404.869      0.989                2.93x              2.96x
+CY  com-youtube     Merge-P          9.987        9.901        9.901      0.991                1.00x              1.00x
+CY  com-youtube     SIB-tree         3.177        3.065        3.065      0.965                3.14x              3.23x
+CY  com-youtube     QFilter          2.927        2.809        2.809      0.960                3.41x              3.52x
+CY  com-youtube     Roaring          6.554        6.347        6.347      0.968                1.52x              1.56x
+CY  com-youtube     PRISM-S          4.467        4.132        4.132      0.925                2.24x              2.40x
+TW  ego-twitter     Merge-P        318.810      318.495      318.495      0.999                1.00x              1.00x
+TW  ego-twitter     SIB-tree        64.988       64.790       64.853      0.998                4.91x              4.91x
+TW  ego-twitter     QFilter         61.377       59.637       59.610      0.971                5.19x              5.34x
+TW  ego-twitter     Roaring        241.334      231.132      231.132      0.958                1.32x              1.38x
+TW  ego-twitter     PRISM-S        212.120      213.400      213.400      1.006                1.50x              1.49x
+ST  sc-TSOPF        Merge-P        138.257      137.717      137.717      0.996                1.00x              1.00x
+ST  sc-TSOPF        SIB-tree         2.771        2.789        2.790      1.007               49.89x             49.36x
+ST  sc-TSOPF        QFilter          4.734        4.733        4.710      0.995               29.21x             29.24x
+ST  sc-TSOPF        Roaring         27.904       28.649       28.821      1.033                4.95x              4.78x
+ST  sc-TSOPF        PRISM-S         22.231       22.389       22.389      1.007                6.22x              6.15x
+SP  soc-pokec       Merge-P         44.192       44.025       44.025      0.996                1.00x              1.00x
+SP  soc-pokec       SIB-tree        36.030       34.658       34.658      0.962                1.23x              1.27x
+SP  soc-pokec       QFilter         30.080       28.154       28.154      0.936                1.47x              1.56x
+SP  soc-pokec       Roaring        102.233       85.580       85.580      0.837                0.43x              0.51x
+SP  soc-pokec       PRISM-S         72.174       69.567       69.567      0.964                0.61x              0.63x
+WB  web-BerkStan    Merge-P        159.257      159.523      159.523      1.002                1.00x              1.00x
+WB  web-BerkStan    SIB-tree         2.998        2.995        2.995      0.999               53.12x             53.26x
+WB  web-BerkStan    QFilter          3.700        3.685        3.685      0.996               43.04x             43.29x
+WB  web-BerkStan    Roaring          9.403        9.348        9.348      0.994               16.94x             17.06x
+WB  web-BerkStan    PRISM-S          8.608        8.500        8.500      0.987               18.50x             18.77x
+WG  web-Google      Merge-P          3.925        3.841        3.838      0.978                1.00x              1.00x
+WG  web-Google      SIB-tree         1.771        1.493        1.480      0.836                2.22x              2.59x
+WG  web-Google      QFilter          1.469        1.225        1.219      0.830                2.67x              3.15x
+WG  web-Google      Roaring          5.855        5.418        5.399      0.922                0.67x              0.71x
+WG  web-Google      PRISM-S          4.328        3.937        3.829      0.885                0.91x              1.00x
+DS  datagen-7_5-fb  Merge-P        259.160      256.971      256.971      0.992                1.00x              1.00x
+DS  datagen-7_5-fb  SIB-tree       171.314      169.194      169.194      0.988                1.51x              1.52x
+DS  datagen-7_5-fb  QFilter        142.623      138.911      138.911      0.974                1.82x              1.85x
+DS  datagen-7_5-fb  Roaring        290.324      285.087      285.087      0.982                0.89x              0.90x
+DS  datagen-7_5-fb  PRISM-S        207.852      209.254      209.254      1.007                1.25x              1.23x
+DM  datagen-8_0-fb  Merge-P       1086.714     1095.524     1106.474      1.018                1.00x              1.00x
+DM  datagen-8_0-fb  SIB-tree       697.243      690.399      690.399      0.990                1.56x              1.60x
+DM  datagen-8_0-fb  Roaring       1181.906     1158.944     1158.944      0.981                0.92x              0.95x
+DM  datagen-8_0-fb  PRISM-S        894.493      915.030      915.030      1.023                1.21x              1.21x
+DL  datagen-8_5-fb  Merge-P       4342.413     4416.189     4416.189      1.017                1.00x              1.00x
+DL  datagen-8_5-fb  SIB-tree      2611.764     2613.557     2613.970      1.001                1.66x              1.69x
+DL  datagen-8_5-fb  Roaring       4944.378     4958.207     4952.204      1.002                0.88x              0.89x
+DL  datagen-8_5-fb  PRISM-S       3434.987     3492.411     3483.690      1.014                1.26x              1.27x
+graphs with Merge-Pipeline in the final strict cells: 10 (AS CY TW ST SP WB WG DS DM DL)
+runs: 64; clean: 48; not clean: 16
+   not clean: datagen-8_0-fb   Merge-P            pass 1 try 1: load_max 6, others_max 10
+   not clean: datagen-8_0-fb   QFilter            pass 1 try 1: failed or timed out
+   not clean: datagen-8_5-fb   PRISM-S            pass 1 try 1: load_max 4, others_max 7
+   not clean: datagen-8_5-fb   QFilter            pass 1 try 1: failed or timed out
+   not clean: datagen-8_5-fb   Roaring            pass 1 try 1: load_max 4, others_max 8
+   not clean: datagen-8_5-fb   SIB-tree           pass 1 try 1: load_max 7, others_max 13
+   not clean: ego-twitter      QFilter            pass 1 try 1: load_max 6, others_max 5
+   not clean: ego-twitter      SIB-tree           pass 1 try 1: load_max 5, others_max 4
+   not clean: sc-TSOPF         QFilter            pass 1 try 1: load_max 8, others_max 0
+   not clean: sc-TSOPF         Roaring            pass 1 try 1: load_max 6, others_max 0
+   not clean: sc-TSOPF         SIB-tree           pass 1 try 1: too short for a sample, and the load at the end was 9.69
+   not clean: web-Google       Merge-P            pass 1 try 1: too short for a sample, and the load at the end was 8.41
+   not clean: web-Google       PRISM-S            pass 1 try 1: load_max 8, others_max 3
+   not clean: web-Google       QFilter            pass 1 try 1: load_max 10, others_max 4
+   not clean: web-Google       Roaring            pass 1 try 1: too short for a sample, and the load at the end was 8.76
+   not clean: web-Google       SIB-tree           pass 1 try 1: too short for a sample, and the load at the end was 11.52
+graphs where the counts of the methods differ: {'com-youtube': ['3265956', '3265957'], 'ego-twitter': ['28820872', '28820873'], 'soc-pokec': ['19376873', '19376874'], 'web-BerkStan': ['3405812', '3405813'], 'web-Google': ['1417580', '1417581'], 'datagen-8_5-fb': ['922270498', '922270499']}
+   (the classes of QFilter and Roaring may be one below the others on a graph with an isolated vertex, as before)
+
+== speedups over Merge-Pipeline, the figure as it is now
+  SIB-tree n=10  min 1.23 (SP)  max 53.12 (WB)  geometric mean 4.33; faster than SIB-tree by more than 5% on 0, slower on 0 (of 10)
+  QFilter  n=8  min 1.47 (SP)  max 43.04 (WB)  geometric mean 5.54; faster than SIB-tree by more than 5% on 5, slower on 2 (of 8)
+  Roaring  n=10  min 0.43 (SP)  max 16.94 (WB)  geometric mean 1.54; faster than SIB-tree by more than 5% on 0, slower on 10 (of 10)
+  PRISM-S  n=10  min 0.61 (SP)  max 18.50 (WB)  geometric mean 2.03; faster than SIB-tree by more than 5% on 0, slower on 10 (of 10)
+
+== speedups over Merge-Pipeline, the final strict cells
+  SIB-tree n=10  min 1.27 (SP)  max 53.26 (WB)  geometric mean 4.45; faster than SIB-tree by more than 5% on 0, slower on 0 (of 10)
+  QFilter  n=8  min 1.56 (SP)  max 43.29 (WB)  geometric mean 5.76; faster than SIB-tree by more than 5% on 5, slower on 2 (of 8)
+  Roaring  n=10  min 0.51 (SP)  max 17.06 (WB)  geometric mean 1.60; faster than SIB-tree by more than 5% on 0, slower on 10 (of 10)
+  PRISM-S  n=10  min 0.63 (SP)  max 18.77 (WB)  geometric mean 2.07; faster than SIB-tree by more than 5% on 0, slower on 10 (of 10)

@@ -1,0 +1,10 @@
+graph=graph500-25 ordering=native n=17062473 adjacency_entries=1047205662
+methods=qfilter
+sib_build_s=0.000 rss_mb graph=19817 after_sib=19817
+prism_build_s=0.000 prism_bytes=0 rss_mb after_prism=19817
+authors_build_s roaring=0.000 qfilter=174.673 rss_mb after_authors=19817
+roaring_build_s=0.000 roaring_bytes=0 qfilter_build_s=0.000 qfilter_bytes_uint=0 qfilter_bytes_bsr=0 rss_mb after_bitmaps=19817
+prism_mode[C] set=1 read_back=3
+prism_mode[S] set=1 read_back=0
+timeout_s_per_pass=43200
+reference=qfilter count=135165169836

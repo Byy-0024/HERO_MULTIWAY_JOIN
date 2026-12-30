@@ -1,0 +1,3 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+graph500-23,Greedy,sib_fixed,,28021395084,1,919.9372,919.9372,919.9372,919.9372,0,0,0,22.9
+graph500-23,Greedy,sib,,28021395084,1,915.0163,915.0163,915.0163,915.0163,0,0,0,25.1

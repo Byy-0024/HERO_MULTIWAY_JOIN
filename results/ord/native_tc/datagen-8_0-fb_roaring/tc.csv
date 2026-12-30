@@ -1,0 +1,2 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+datagen-8_0-fb,native,roaring,,2666342982,3,331.8339,332.0434,332.6284,332.6284,0,0,0,25.0

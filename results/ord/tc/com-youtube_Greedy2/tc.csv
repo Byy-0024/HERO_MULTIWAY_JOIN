@@ -1,0 +1,9 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+com-youtube,Greedy2,merge,,18338316,3,4.6614,4.4472,4.4518,4.4518,0,0,0,21.1
+com-youtube,Greedy2,sib,,18338316,3,0.7992,0.7935,0.7945,0.7945,0,0,0,21.8
+com-youtube,Greedy2,sib_fixed,,18338316,3,0.8229,0.8180,0.8194,0.8194,0,0,0,21.8
+com-youtube,Greedy2,roaring,,18338316,3,1.6820,1.6742,1.6745,1.6745,0,0,0,21.9
+com-youtube,Greedy2,qfilter,,18338316,3,3.6416,3.6645,3.6646,3.6646,0,0,0,22.1
+com-youtube,Greedy2,qfilter_bsr,,18338316,3,1.6742,1.6779,1.6805,1.6805,0,0,0,22.1
+com-youtube,Greedy2,prism,C,18338316,3,1.2667,1.2571,1.2578,1.2578,0,0,0,21.9
+com-youtube,Greedy2,prism,S,18338316,3,1.2656,1.2504,1.2519,1.2519,0,0,0,22.1

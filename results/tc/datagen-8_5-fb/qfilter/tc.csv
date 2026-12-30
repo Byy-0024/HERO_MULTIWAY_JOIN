@@ -1,0 +1,2 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+datagen-8_5-fb,native,qfilter,,9229110582,2,794.1407,789.3618,789.3618,789.3618,0,0,0,3.8

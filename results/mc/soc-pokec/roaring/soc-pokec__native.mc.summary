@@ -1,0 +1,9 @@
+graph=soc-pokec ordering=native n=1632804 adjacency_entries=44603928 pivot=hero
+methods=roaring_p2
+sib_build_s=0.000 sib_nodes=0 rss_mb graph_and_classes=1830 after_sib=1830
+prism_build_s=0.000 prism_bytes=0 rss_mb after_prism=1830
+pivot_copies_build_s qfilter_p1=0.000 p2=0.000 p3=0.000 roaring_p1=0.000 p2=5.218 p3=0.000
+roaring_build_s=0.000 roaring_bytes=0 qfilter_build_s=0.000 qfilter_bytes_uint=0 qfilter_bytes_bsr=0 rss_mb after_bitmaps=1830
+prism_mode[S] set=1 read_back=0
+timeout_s_per_pass=7200
+reference=roaring_p2 count=19376873

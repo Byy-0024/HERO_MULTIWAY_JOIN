@@ -1,0 +1,106 @@
+graph	order	seconds	note
+as-skitter	bfsr	0.791	same_as_file 1, 0 positions differ
+as-skitter	dfs	0.383	same_as_file 1, 0 positions differ
+as-skitter	hybrid	0.343	same_as_file 1, 0 positions differ
+as-skitter	slashburn	14.902	same_as_file 1, 0 positions differ
+as-skitter	mloggapa	731.577	same_as_file 0, 1255509 positions differ
+as-skitter	hbgp	522.5	levels done 3; nodes 26765000 -> 19300109; the same ordering as the file on disk
+as-skitter	greedy	9.369	nodes 26765000 -> 16048117; the same ordering as the Greedy2 file on disk
+com-LiveJournal	bfsr	5.234	same_as_file 1, 0 positions differ
+com-LiveJournal	dfs	1.481	same_as_file 1, 0 positions differ
+com-LiveJournal	hybrid	1.670	same_as_file 1, 0 positions differ
+com-LiveJournal	slashburn	530.870	same_as_file 1, 0 positions differ
+com-LiveJournal	mloggapa	4175.865	same_as_file 0, 3942472 positions differ
+com-LiveJournal	hbgp	283.7	levels done 3; nodes 108576070 -> 80403895; the same ordering as the file on disk
+com-LiveJournal	greedy	47.130	nodes 108576070 -> 88031660; differs from the Greedy2 file on disk in 916108 positions
+com-youtube	bfsr	0.284	same_as_file 1, 0 positions differ
+com-youtube	dfs	0.323	same_as_file 1, 0 positions differ
+com-youtube	hybrid	0.189	same_as_file 1, 0 positions differ
+com-youtube	slashburn	2.152	same_as_file 1, 0 positions differ
+com-youtube	mloggapa	245.761	same_as_file 0, 1130256 positions differ
+com-youtube	hbgp	68.7	levels done 3; nodes 10498872 -> 9177446; the same ordering as the file on disk
+com-youtube	greedy	3.615	nodes 10498872 -> 8773009; the same ordering as the Greedy2 file on disk
+ego-gplus	bfsr	0.411	same_as_file 1, 0 positions differ
+ego-gplus	dfs	0.196	same_as_file 1, 0 positions differ
+ego-gplus	hybrid	0.176	same_as_file 1, 0 positions differ
+ego-gplus	slashburn	8.493	same_as_file 1, 0 positions differ
+ego-gplus	mloggapa	140.946	same_as_file 0, 32020 positions differ
+ego-gplus	hbgp	377.5	levels done 2; nodes 9299592 -> 5816265; the same ordering as the file on disk
+ego-gplus	greedy	3.837	nodes 9299592 -> 6473770; the same ordering as the Greedy2 file on disk
+ego-twitter	bfsr	0.054	same_as_file 1, 0 positions differ
+ego-twitter	dfs	0.021	same_as_file 1, 0 positions differ
+ego-twitter	hybrid	0.025	same_as_file 1, 0 positions differ
+ego-twitter	slashburn	1.710	same_as_file 1, 0 positions differ
+ego-twitter	mloggapa	25.009	same_as_file 0, 18487 positions differ
+ego-twitter	hbgp	5.3	levels done 2; nodes 1343166 -> 1060504; the same ordering as the file on disk
+ego-twitter	greedy	0.386	nodes 1343166 -> 994230; the same ordering as the Greedy2 file on disk
+sc-TSOPF	bfsr	0.341	same_as_file 1, 0 positions differ
+sc-TSOPF	dfs	0.198	same_as_file 1, 0 positions differ
+sc-TSOPF	hybrid	0.191	same_as_file 1, 0 positions differ
+sc-TSOPF	slashburn	8.040	same_as_file 1, 0 positions differ
+sc-TSOPF	mloggapa	24.883	same_as_file 0, 33629 positions differ
+sc-TSOPF	hbgp	447.7	levels done 2; nodes 812786 -> 843607
+sc-TSOPF	greedy	1.465	nodes 812786 -> 880447; the same ordering as the Greedy2 file on disk
+soc-pokec	bfsr	2.797	same_as_file 1, 0 positions differ
+soc-pokec	dfs	0.739	same_as_file 1, 0 positions differ
+soc-pokec	hybrid	0.772	same_as_file 1, 0 positions differ
+soc-pokec	slashburn	163.367	same_as_file 1, 0 positions differ
+soc-pokec	mloggapa	2513.349	same_as_file 0, 1187860 positions differ
+soc-pokec	hbgp	168.2	levels done 3; nodes 78761502 -> 54337086; the same ordering as the file on disk
+soc-pokec	greedy	28.151	nodes 78761502 -> 63336677; differs from the Greedy2 file on disk in 1065 positions
+web-BerkStan	bfsr	0.268	same_as_file 1, 0 positions differ
+web-BerkStan	dfs	0.335	same_as_file 1, 0 positions differ
+web-BerkStan	hybrid	0.148	same_as_file 1, 0 positions differ
+web-BerkStan	slashburn	1.190	same_as_file 1, 0 positions differ
+web-BerkStan	mloggapa	123.760	same_as_file 0, 597782 positions differ
+web-BerkStan	hbgp	588.9	levels done 3; nodes 6085173 -> 4890407; the same ordering as the file on disk
+web-BerkStan	greedy	2.264	nodes 6085173 -> 5131194; the same ordering as the Greedy2 file on disk
+web-Google	bfsr	0.424	same_as_file 1, 0 positions differ
+web-Google	dfs	0.139	same_as_file 1, 0 positions differ
+web-Google	hybrid	0.200	same_as_file 1, 0 positions differ
+web-Google	slashburn	5.648	same_as_file 1, 0 positions differ
+web-Google	mloggapa	252.312	same_as_file 0, 843822 positions differ
+web-Google	hbgp	26.4	levels done 3; nodes 9535592 -> 6431086; the same ordering as the file on disk
+web-Google	greedy	2.773	nodes 9535592 -> 5228980; the same ordering as the Greedy2 file on disk
+datagen-7_5-fb	bfsr	2.205	same_as_file 1, 0 positions differ
+datagen-7_5-fb	dfs	0.761	same_as_file 1, 0 positions differ
+datagen-7_5-fb	hybrid	0.696	same_as_file 1, 0 positions differ
+datagen-7_5-fb	slashburn	69.787	same_as_file 1, 0 positions differ
+datagen-7_5-fb	mloggapa	2712.250	same_as_file 0, 73583 positions differ
+datagen-7_5-fb	hbgp	763.0	levels done 3; nodes 84637510 -> 57182209; the same ordering as the file on disk
+datagen-7_5-fb	greedy	41.580	nodes 84637510 -> 69195572; the same ordering as the Greedy2 file on disk
+datagen-8_0-fb	bfsr	8.083	same_as_file 1, 0 positions differ
+datagen-8_0-fb	dfs	2.532	same_as_file 1, 0 positions differ
+datagen-8_0-fb	hybrid	2.310	same_as_file 1, 0 positions differ
+datagen-8_0-fb	slashburn	385.742	same_as_file 1, 0 positions differ
+datagen-8_0-fb	mloggapa	11903.474	same_as_file 0, 398631 positions differ
+datagen-8_0-fb	hbgp	3125.1	levels done 3; nodes 301171252 -> 198831402; no file on disk
+datagen-8_0-fb	greedy	147.448	nodes 301171252 -> 243971091; the same ordering as the Greedy2 file on disk
+datagen-8_5-fb	bfsr	31.765	same_as_file 1, 0 positions differ
+datagen-8_5-fb	dfs	8.746	same_as_file 1, 0 positions differ
+datagen-8_5-fb	hybrid	8.416	same_as_file 1, 0 positions differ
+datagen-8_5-fb	slashburn	3995.426	same_as_file 1, 0 positions differ
+datagen-8_5-fb	mloggapa	-	not finished within two hours: reported as TO on the decision of the author of 12-16 (a reordering that takes more than two hours is TO); the run started at 15:57:10 was stopped at 23:20 after 7 h 23 min (written 2026-12-16 23:21:27)
+datagen-8_5-fb	hbgp	10840.5	levels done 3; nodes 978524969 -> 661943567
+datagen-8_5-fb	greedy	611.403	nodes 978524969 -> 873664244; differs from the Greedy2 file on disk in 189 positions
+graph500-22	bfsr	4.675	same_as_file 1, 0 positions differ
+graph500-22	dfs	4.951	same_as_file 1, 0 positions differ
+graph500-22	hybrid	1.598	same_as_file 1, 0 positions differ
+graph500-22	slashburn	114.187	same_as_file 1, 0 positions differ
+graph500-22	mloggapa	4528.989	same_as_file 0, 1861970 positions differ
+graph500-22	hbgp	17503.2	levels done 3; nodes 160411769 -> 130989476; the same ordering as the file on disk
+graph500-22	greedy	72.067	nodes 160411769 -> 128909743; differs from the Greedy2 file on disk in 1564295 positions
+graph500-23	bfsr	10.643	same_as_file 1, 0 positions differ
+graph500-23	dfs	12.184	same_as_file 1, 0 positions differ
+graph500-23	hybrid	3.466	same_as_file 1, 0 positions differ
+graph500-23	slashburn	431.165	same_as_file 1, 0 positions differ
+graph500-23	mloggapa	11262.627	same_as_file 0, 3699941 positions differ
+graph500-23	hbgp	-	not finished in 43200 s; levels done 1; nodes 345876132
+graph500-23	greedy	169.924	nodes 345876132 -> 280802463; differs from the Greedy2 file on disk in 4008080 positions
+graph500-25	bfsr	67.391	same_as_file 1, 0 positions differ
+graph500-25	dfs	81.983	same_as_file 1, 0 positions differ
+graph500-25	hybrid	17.053	same_as_file 1, 0 positions differ
+graph500-25	slashburn	6122.673	same_as_file 1, 0 positions differ
+graph500-25	mloggapa	-	not finished within two hours: reported as TO on the decision of the author of 12-16 (a reordering that takes more than two hours is TO); the run started at 15:42:52 was stopped at 23:20 after 7 h 37 min; the run of 12-14 (started 08:49) was cut by the reboot of the server (written 2026-12-16 23:21:27)
+graph500-25	hbgp	-	not finished within twelve hours: reported as TO on the decision of the author of 12-08 (no more attempts on graph500-25), restated on 12-16 at 16:52, when the run started at 15:41 was stopped after 71 minutes (0 levels done). Earlier attempts: 12-07, 4 h limit under a load of 17-24; 12-14 08:32-19:18, 10 h 46 min, cut by the reboot of the server (0 levels done)
+graph500-25	greedy	1147.773	nodes 1597920296 -> 1324462222; differs from the Greedy2 file on disk in 12880968 positions

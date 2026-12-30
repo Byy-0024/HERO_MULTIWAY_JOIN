@@ -1,0 +1,3 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+graph500-22,native,prism,C,12675079038,1,639.4562,639.4562,639.4562,639.4562,0,0,0,24.5
+graph500-22,native,prism,S,12675079038,1,633.7811,633.7811,633.7811,633.7811,0,0,0,24.7

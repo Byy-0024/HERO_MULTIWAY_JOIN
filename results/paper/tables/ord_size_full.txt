@@ -1,0 +1,47 @@
+== the size of the SIB-tree index under each ordering, relative to the native ordering; the full index that the DM and
+   MC programs build (hero_nodes), against the cells of the figure of 12-12 (the tree of the TC program over the full native count)
+graph        BFSR       DFS    Hybrid SlashBurn  MLOGGAPA      HBGP    Greedy   | the figure of 12-12       | TC tree / TC tree
+AS          0.971     0.771     1.106     0.933     0.980     0.721     0.600   |     0.964     0.768     1.095     0.930     0.971     0.714     0.595   |     0.971     0.774     1.103     0.937     0.979     0.720     0.600
+LJ          0.967     1.001     1.265     1.210     1.057     0.741     0.811   |     0.957     0.994     1.250     1.203     1.043     0.733     0.805   |     0.965     1.002     1.260     1.213     1.052     0.739     0.812
+CY          0.977     0.945     0.990     0.934     0.979     0.874     0.836   |     0.937     0.926     0.932     0.919     0.932     0.841     0.801   |     0.972     0.961     0.966     0.953     0.967     0.872     0.831
+GP          0.899     1.048     1.166     1.184     0.748     0.625     0.696   |     0.899     1.048     1.166     1.184     0.748     0.625     0.696   |     0.899     1.048     1.166     1.184     0.748     0.625     0.696
+TW          1.086     1.044     1.973     1.779     1.262     0.790     0.740   |     1.085     1.044     1.971     1.779     1.262     0.789     0.739   |     1.086     1.045     1.974     1.781     1.263     0.790     0.740
+ST          6.163    11.543     1.021     5.155     1.288     1.038     1.083   |     6.163    11.543     1.021     5.155     1.288         -     1.083   |     6.163    11.543     1.021     5.155     1.288     1.038     1.083
+SP          0.967     1.010     1.082     1.074     0.930     0.690     0.804   |     0.964     1.008     1.078     1.072     0.927     0.687     0.801   |     0.966     1.011     1.081     1.075     0.929     0.689     0.803
+WB          1.059     1.003     1.374     1.210     1.234     0.804     0.843   |     1.057     1.002     1.370     1.208     1.232     0.802     0.840   |     1.058     1.004     1.372     1.210     1.233     0.803     0.841
+WG          0.836     0.769     1.215     1.145     1.092     0.674     0.548   |     0.825     0.765     1.198     1.140     1.079     0.665     0.537   |     0.836     0.775     1.214     1.155     1.093     0.674     0.545
+DS          1.037     1.045     1.059     1.063     0.923     0.676     0.818   |     1.037     1.045     1.059     1.063     0.923     0.676     0.818   |     1.037     1.045     1.059     1.064     0.923     0.676     0.818
+DM          1.047     1.069     1.094     1.099     0.929     0.660     0.810   |     1.046     1.069     1.094     1.099     0.929     0.660     0.810   |     1.047     1.069     1.094     1.099     0.929     0.660     0.810
+DL          1.098     1.128     1.189     1.190     0.961     0.676     0.893   |     1.098     1.128     1.189     1.190     0.961     0.676     0.893   |     1.098     1.128     1.189     1.190     0.961     0.676     0.893
+GS          0.857     0.946     0.818     0.818     0.840     0.817     0.804   |     0.853     0.945     0.814     0.818     0.836     0.814     0.803   |     0.856     0.948     0.817     0.820     0.839     0.816     0.805
+GM          0.867     0.949     0.826     0.827     0.839         -     0.812   |     0.864     0.948     0.823     0.826     0.835         -     0.810   |     0.867     0.950     0.825     0.829     0.838         -     0.812
+GL          0.879     0.957     0.843     0.844         -         -     0.829   |     0.877     0.956     0.841     0.844         -         -     0.829   |     0.879     0.959     0.843     0.846         -         -     0.830
+
+== the full index and the tree of TC under the native ordering (the neighbours of degree one are left out of the latter)
+   AS   full      26765000   TC      26555756,      26555757
+   LJ   full     108576070   TC     107703863
+   CY   full      10498872   TC      10119605,      10119666
+   GP   full       9299592   TC       9299323
+   TW   full       1343166   TC       1341650
+   ST   full        812786   TC        812786
+   SP   full      78761502   TC      78554427
+   WB   full       6085173   TC       6077601,       6077646
+   WG   full       9535592   TC       9410373,       9414284
+   DS   full      84637510   TC      84631278
+   DM   full     301171252   TC     301153543,     301153544
+   DL   full     978524969   TC     978477638,     978477640
+   GS   full     160411769   TC     159933813,     159933951
+   GM   full     345876132   TC     344893815,     344893999
+   GL   full    1597920296   TC    1593829375
+== cells that change by at least 0.05%: 66 of 101; the largest: CY Hybrid 0.990 (was 0.932); CY MLOGGAPA 0.979 (was 0.932); CY Greedy 0.836 (was 0.801); CY BFSR 0.977 (was 0.937); CY HBGP 0.874 (was 0.841); WG Greedy 0.548 (was 0.537); CY DFS 0.945 (was 0.926); CY SlashBurn 0.934 (was 0.919); WG HBGP 0.674 (was 0.665); WG Hybrid 1.215 (was 1.198); LJ MLOGGAPA 1.057 (was 1.043); WG BFSR 0.836 (was 0.825)
+== the Greedy bar against the alpha sweep at alpha = 0.5 (the reorder program's count of the full index): 
+== the numbers the text quotes, on the full index
+   Greedy: smaller than the native index on 14 of 15 graphs, from 0.548 (WG) to 1.083 (ST); geometric mean 0.786
+   Greedy is the smallest of the general-purpose orderings on 14 of 15 graphs
+   Hybrid    below the native index on  4 of 15 graphs; from 0.818 (GS) to 1.973 (TW)
+   SlashBurn below the native index on  5 of 15 graphs; from 0.818 (GS) to 5.155 (ST)
+   BFSR      below the native index on  9 of 15 graphs; from 0.836 (WG) to 6.163 (ST)
+   DFS       below the native index on  6 of 15 graphs; from 0.769 (WG) to 11.543 (ST)
+   MLOGGAPA  below the native index on  9 of 14 graphs; from 0.748 (GP) to 1.288 (ST)
+   HBGP: below the native index on 12 of 12 graphs, from 0.625 (GP) to 0.874 (CY); HBGP / Greedy from 0.758 (DL) to 1.230 (WG); smaller than Greedy on 7
+   sc-TSOPF: BFSR 6.16x, DFS 11.54x, SlashBurn 5.16x

@@ -1,0 +1,9 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+web-BerkStan,Greedy2,merge,,388145880,3,51.4286,51.4159,51.4604,51.4604,0,0,0,21.6
+web-BerkStan,Greedy2,sib,,388145880,3,0.4624,0.4513,0.4514,0.4514,0,0,0,21.9
+web-BerkStan,Greedy2,sib_fixed,,388145880,3,0.4682,0.4583,0.4586,0.4586,0,0,0,21.9
+web-BerkStan,Greedy2,roaring,,388145880,3,1.2490,1.2286,1.2367,1.2367,0,0,0,21.9
+web-BerkStan,Greedy2,qfilter,,388145880,3,38.9041,39.0517,39.2551,39.2551,0,0,0,22.0
+web-BerkStan,Greedy2,qfilter_bsr,,388145880,3,1.9411,1.9447,1.9459,1.9459,0,0,0,17.6
+web-BerkStan,Greedy2,prism,C,388145880,3,0.8156,0.7916,0.7918,0.7918,0,0,0,17.5
+web-BerkStan,Greedy2,prism,S,388145880,3,0.8173,0.7924,0.7927,0.7927,0,0,0,17.5

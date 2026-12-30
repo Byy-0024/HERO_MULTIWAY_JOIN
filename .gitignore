@@ -1,0 +1,20 @@
+# built files
+build/
+out/
+analysis/out/
+third_party/PRISM/
+# graphs, when HERO_DATA points into the repository (data/HERO/<graph>/, data/ldbc/<graph>/);
+# the query graphs of the subgraph matching in data/sg_queries are part of the repository
+data/HERO/
+data/ldbc/
+data/graphs/
+*.e
+*.v
+*.properties
+*.txt.gz
+# editors, python
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+*.swp

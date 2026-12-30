@@ -1,0 +1,2 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+sc-TSOPF,native,roaring,,95980032,3,0.5244,0.5239,0.5247,0.5247,0,0,0,18.6

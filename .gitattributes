@@ -1,0 +1,4 @@
+# The scripts run on Linux: line endings are LF in the repository and in every checkout, whatever
+# the setting of core.autocrlf on the machine that commits.
+* text=auto eol=lf
+*.bin binary

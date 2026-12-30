@@ -1,0 +1,2 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+web-BerkStan,native,prism:qf2,S,3405813,3,8.4745,8.5001,8.5008,8.5008,0,0,0,1.5

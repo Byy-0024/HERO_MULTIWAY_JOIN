@@ -1,0 +1,12 @@
+Has read graph! #Vertices: 17062473, #Edges: 1047205662.
+graph500-25: n = 17062473, largest degree 639143, sample 50
+dm: 256331 calls, mean d 77.96, final empty 0.000, first empty 0.000, 134.939 s
+tc: 20069098 calls, final empty 0.205, mean final 110.244, 427.978 s
+Has read graph! #Vertices: 5, #Edges: 12.
+sm q3: 10000612 matches, 26641 calls, mean d 2.00, final empty 0.000, first empty 0.000, one-set calls 6, 0.630 s
+Has read graph! #Vertices: 6, #Edges: 18.
+sm q4: 10000060 matches, 110414 calls, mean d 2.99, final empty 0.000, first empty 0.000, one-set calls 3, 4.150 s
+Has read graph! #Vertices: 5, #Edges: 20.
+sm q5: 10000396 matches, 22898 calls, mean d 4.00, final empty 0.000, first empty 0.000, one-set calls 1, 4.163 s
+Has read graph! #Vertices: 6, #Edges: 30.
+sm q6: 10000306 matches, 26753 calls, mean d 5.00, final empty 0.000, first empty 0.000, one-set calls 1, 5.931 s

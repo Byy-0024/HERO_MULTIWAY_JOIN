@@ -1,0 +1,2 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+com-LiveJournal,native,qfilter_bsr,,1066920780,3,24.4180,24.4026,24.4052,24.4052,0,0,0,19.7

@@ -1,0 +1,17 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+ego-twitter,Greedy2,merge,,78495036,3,1.5646,1.6245,1.6272,1.6272,0,0,0,18.6
+ego-twitter,Greedy2,sib,,78495036,3,0.3003,0.3073,0.3086,0.3086,0,0,0,18.9
+ego-twitter,Greedy2,sib_fixed,,78495036,3,0.3019,0.2995,0.3059,0.3059,0,0,0,18.9
+ego-twitter,Greedy2,roaring,,78495036,3,0.6482,0.6493,0.6497,0.6497,0,0,0,18.9
+ego-twitter,Greedy2,qfilter,,78495036,3,1.1382,1.1432,1.1441,1.1441,0,0,0,18.9
+ego-twitter,Greedy2,qfilter_bsr,,78495036,3,0.4028,0.4010,0.4016,0.4016,0,0,0,18.9
+ego-twitter,Greedy2,prism,C,78495036,3,0.4922,0.4927,0.4928,0.4928,0,0,0,18.9
+ego-twitter,Greedy2,prism,S,78495036,3,0.4941,0.4879,0.4905,0.4905,0,0,0,18.9
+ego-twitter,Greedy2,merge,,78495036,3,1.5469,1.5959,1.5961,1.5961,0,0,0,22.3
+ego-twitter,Greedy2,sib,,78495036,3,0.2663,0.2628,0.2631,0.2631,0,0,0,22.0
+ego-twitter,Greedy2,sib_fixed,,78495036,3,0.2665,0.2630,0.2635,0.2635,0,0,0,22.0
+ego-twitter,Greedy2,roaring,,78495036,3,0.6003,0.5977,0.5979,0.5979,0,0,0,22.0
+ego-twitter,Greedy2,qfilter,,78495036,3,1.1130,1.1116,1.1141,1.1141,0,0,0,21.7
+ego-twitter,Greedy2,qfilter_bsr,,78495036,3,0.3941,0.3938,0.3939,0.3939,0,0,0,21.4
+ego-twitter,Greedy2,prism,C,78495036,3,0.4330,0.4271,0.4272,0.4272,0,0,0,21.4
+ego-twitter,Greedy2,prism,S,78495036,3,0.4340,0.4276,0.4296,0.4296,0,0,0,21.1

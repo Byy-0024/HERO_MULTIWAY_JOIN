@@ -1,0 +1,15 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+datagen-8_0-fb,native,sib_multijoin,,0,1,13.795,66447327,1706561,3310,0,0,ok,26.8,86691
+datagen-8_0-fb,native,sib_multijoin,,0,2,13.612,66447327,1706561,3310,0,0,ok,27.5,86692
+datagen-8_0-fb,native,prism_kway64_idx,S,64,1,30.225,66447327,1706561,3310,884403,0,ok,27.7,86567
+datagen-8_0-fb,native,prism_kway64_idx,S,64,2,29.848,66447327,1706561,3310,884403,0,ok,27.5,86567
+datagen-8_0-fb,native,prism_kway64_val,S,64,1,29.535,66447327,1706561,3310,884403,0,ok,26.1,86574
+datagen-8_0-fb,native,prism_kway64_val,S,64,2,29.468,66447327,1706561,3310,884403,0,ok,25.1,86574
+datagen-8_0-fb,native,prism_cascade_idx,S,0,1,134.795,66447327,1706561,3310,0,0,ok,24.7,86571
+datagen-8_0-fb,native,prism_cascade_idx,S,0,2,136.043,66447327,1706561,3310,0,0,ok,27.3,86571
+datagen-8_0-fb,native,roaring_pipeline,,0,1,13.948,66447327,1706561,3310,0,0,ok,29.8,86691
+datagen-8_0-fb,native,roaring_pipeline,,0,2,14.009,66447327,1706561,3310,0,0,ok,30.0,86691
+datagen-8_0-fb,native,qfilter_pipeline,,0,1,14.005,66447327,1706561,3310,0,0,ok,30.4,86692
+datagen-8_0-fb,native,qfilter_pipeline,,0,2,13.938,66447327,1706561,3310,0,0,ok,30.2,86692
+datagen-8_0-fb,native,sib_pipeline,,0,1,119.416,66447327,1706561,3310,0,0,ok,29.8,131789
+datagen-8_0-fb,native,merge,,0,1,92.726,66447327,1706561,3310,0,0,ok,28.8,86553

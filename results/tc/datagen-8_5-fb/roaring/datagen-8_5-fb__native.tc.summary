@@ -1,0 +1,10 @@
+graph=datagen-8_5-fb ordering=native n=4599740 adjacency_entries=664053804
+methods=roaring
+sib_build_s=0.000 rss_mb graph=19907 after_sib=19907
+prism_build_s=0.000 prism_bytes=0 rss_mb after_prism=19907
+authors_build_s roaring=131.598 qfilter=0.000 rss_mb after_authors=19907
+roaring_build_s=0.000 roaring_bytes=0 qfilter_build_s=0.000 qfilter_bytes_uint=0 qfilter_bytes_bsr=0 rss_mb after_bitmaps=19907
+prism_mode[C] set=1 read_back=3
+prism_mode[S] set=1 read_back=0
+timeout_s_per_pass=7200
+reference=roaring count=9229110582

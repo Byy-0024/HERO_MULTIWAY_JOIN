@@ -1,0 +1,21 @@
+== the reordering time of Greedy (the paper's ordering; Greedy2 of the runs) and of HBGP, per graph;
+   the SIB-tree node number before (native) and after the reordering; seconds. Greedy: the authors' logs of
+   2026-03-16; HBGP: the authors' logs of 2026-01-06/07, those of the revision of 12-07 for datagen-8_0-fb and
+   datagen-8_5-fb; sc-TSOPF: the program of the SIGMOD version fails; graph500-23, graph500-25: four-hour limit.
+graph             vertices      edges        native nodes   Greedy nodes  Greedy s     HBGP nodes   HBGP s   HBGP/Greedy
+as-skitter            1696415     22190596        26765000      16048117       9.33      19300109      534.0          57x
+com-LiveJournal       3997963     69362378       108576070      88031454      46.16      80403895      282.8           6x
+com-youtube           1134891      5975248        10498872       8773009       3.62       9177446       68.6          19x
+ego-gplus              107615     24476570         9299592       6473770       3.77       5816265      386.0         103x
+ego-twitter             81307      2684592         1343166        994230       0.39       1060504        5.4          14x
+sc-TSOPF                38120     32230648          812786        880447       1.43             -          -           -   fails (rc 139 after 28 s)
+soc-pokec             1632804     44603928        78761502      63336693      27.86      54337086      166.1           6x
+web-BerkStan           685231     13298940         6085173       5131194       2.24       4890407      585.6         262x
+web-Google             875714      8644102         9535592       5228980       2.77       6431086       26.3           9x
+datagen-7_5-fb         633432     68371494        84637510      69195572      40.95      57182209      775.4          19x
+datagen-8_0-fb        1706561    215014752       301171252     243971091     145.06     198831402     3100.0          21x
+datagen-8_5-fb        4599740    664053804       978524969     873664240     666.99     661943567    11576.0          17x
+graph500-22           2396657    128311470       160411769     128908442      70.68     130989476    17416.4         246x
+graph500-23           4610222    258667354       345876132     280824329     169.38             -          -           -   not finished in 14401 s
+graph500-25          17062473   1047205662      1597920296    1324474544    1152.10             -          -           -   not finished in 14404 s
+HBGP takes 6 to 262 times the time of Greedy on the 12 graphs where both have a number (geometric mean 28x).

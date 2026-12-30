@@ -1,0 +1,15 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+ego-gplus,native,sib_multijoin,,0,1,0.788,26680199,107614,20127,0,0,ok,24.9,27728
+ego-gplus,native,sib_multijoin,,0,2,0.788,26680199,107614,20127,0,0,ok,24.9,27676
+ego-gplus,native,prism_kway64_idx,S,64,1,1.558,26680199,107614,20127,45065,0,ok,24.9,27590
+ego-gplus,native,prism_kway64_idx,S,64,2,1.543,26680199,107614,20127,45065,0,ok,24.9,27590
+ego-gplus,native,prism_kway64_val,S,64,1,1.457,26680199,107614,20127,45065,0,ok,24.8,27596
+ego-gplus,native,prism_kway64_val,S,64,2,1.443,26680199,107614,20127,45065,0,ok,24.8,27596
+ego-gplus,native,prism_cascade_idx,S,0,1,4.160,26680199,107614,20127,0,0,ok,24.8,27591
+ego-gplus,native,prism_cascade_idx,S,0,2,4.136,26680199,107614,20127,0,0,ok,24.7,27591
+ego-gplus,native,roaring_pipeline,,0,1,0.786,26680199,107614,20127,0,0,ok,24.7,27675
+ego-gplus,native,roaring_pipeline,,0,2,0.794,26680199,107614,20127,0,0,ok,24.7,27675
+ego-gplus,native,qfilter_pipeline,,0,1,0.789,26680199,107614,20127,0,0,ok,24.6,27676
+ego-gplus,native,qfilter_pipeline,,0,2,0.786,26680199,107614,20127,0,0,ok,24.6,27676
+ego-gplus,native,sib_pipeline,,0,1,8.833,26680199,107614,20127,0,0,ok,24.6,29335
+ego-gplus,native,merge,,0,1,25.005,26680199,107614,20127,0,0,ok,24.6,27593

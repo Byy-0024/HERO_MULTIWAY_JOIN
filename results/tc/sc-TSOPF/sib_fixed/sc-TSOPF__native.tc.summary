@@ -1,0 +1,10 @@
+graph=sc-TSOPF ordering=native n=38120 adjacency_entries=32230648
+methods=sib_fixed
+sib_build_s=0.056 rss_mb graph=127 after_sib=140
+prism_build_s=0.000 prism_bytes=0 rss_mb after_prism=140
+authors_build_s roaring=0.000 qfilter=0.000 rss_mb after_authors=127
+roaring_build_s=0.000 roaring_bytes=0 qfilter_build_s=0.000 qfilter_bytes_uint=0 qfilter_bytes_bsr=0 rss_mb after_bitmaps=140
+prism_mode[C] set=1 read_back=3
+prism_mode[S] set=1 read_back=0
+timeout_s_per_pass=7200
+reference=sib_fixed count=95980032

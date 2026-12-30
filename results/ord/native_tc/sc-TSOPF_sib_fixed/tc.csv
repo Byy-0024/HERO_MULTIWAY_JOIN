@@ -1,0 +1,2 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+sc-TSOPF,native,sib_fixed,,95980032,3,0.7679,0.7667,0.7668,0.7668,0,0,0,18.6

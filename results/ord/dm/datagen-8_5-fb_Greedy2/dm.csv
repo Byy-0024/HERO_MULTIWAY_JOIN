@@ -1,0 +1,7 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+datagen-8_5-fb,Greedy2,sib_multijoin,,0,1,47.358,193183714,4599739,3848,0,0,ok,19.1,247049
+datagen-8_5-fb,Greedy2,sib_pipeline,,0,1,388.999,193183714,4599739,3848,0,0,ok,18.8,286321
+datagen-8_5-fb,Greedy2,merge,,0,1,297.596,193183714,4599739,3848,0,0,ok,19.3,246838
+datagen-8_5-fb,Greedy2,prism_kway64_idx,S,64,1,105.000,193183714,4599739,3848,2563160,0,ok,18.1,246827
+datagen-8_5-fb,Greedy2,roaring_pipeline,,0,1,47.666,193183714,4599739,3848,0,0,ok,17.1,247048
+datagen-8_5-fb,Greedy2,qfilter_pipeline,,0,1,47.734,193183714,4599739,3848,0,0,ok,17.1,247049

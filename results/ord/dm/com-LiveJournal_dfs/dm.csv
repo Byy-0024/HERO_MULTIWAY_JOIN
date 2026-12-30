@@ -1,0 +1,4 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+com-LiveJournal,dfs,sib_multijoin,,0,1,4.629,58016969,3997962,14815,0,0,ok,17.8,103760
+com-LiveJournal,dfs,sib_multijoin,,0,2,4.655,58016969,3997962,14815,0,0,ok,17.9,103760
+com-LiveJournal,dfs,sib_pipeline,,0,1,17.473,58016969,3997962,14815,0,0,ok,17.9,110271

@@ -1,0 +1,14 @@
+Has read graph! #Vertices: 875714, #Edges: 8644102.
+web-Google: n = 875714, largest degree 6332, sample 1
+dm: 722306 calls, mean d 11.75, final empty 0.000, first empty 0.000, 1.492 s
+tc: 8644102 calls, final empty 0.111, mean final 9.296, 2.027 s
+Has read graph! #Vertices: 5, #Edges: 12.
+sm q3: 10000047 matches, 692056 calls, mean d 2.00, final empty 0.000, first empty 0.000, one-set calls 1144, 0.121 s
+Has read graph! #Vertices: 6, #Edges: 18.
+sm q4: 10000145 matches, 466611 calls, mean d 2.92, final empty 0.000, first empty 0.000, one-set calls 44, 0.145 s
+Has read graph! #Vertices: 5, #Edges: 20.
+sm q5: 10000007 matches, 1057306 calls, mean d 3.90, final empty 0.010, first empty 0.000, one-set calls 45, 1.214 s
+Has read graph! #Vertices: 6, #Edges: 30.
+sm q6: 10000008 matches, 1321893 calls, mean d 4.86, final empty 0.003, first empty 0.000, one-set calls 18, 0.935 s
+degeneracy=44
+mc: 1417581 cliques, pivot counts 17910556 (mean result 5.974), branch intersections 9243138 (final empty 0.515), 3.304 s

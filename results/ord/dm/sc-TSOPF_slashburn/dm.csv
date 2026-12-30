@@ -1,0 +1,4 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+sc-TSOPF,slashburn,sib_multijoin,,0,1,0.340,38242,38120,16353,0,0,ok,20.5,585
+sc-TSOPF,slashburn,sib_multijoin,,0,2,0.343,38242,38120,16353,0,0,ok,20.5,586
+sc-TSOPF,slashburn,sib_pipeline,,0,1,6.600,38242,38120,16353,0,0,ok,20.5,549

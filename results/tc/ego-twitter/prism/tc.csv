@@ -1,0 +1,2 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+ego-twitter,native,prism,S,78495036,3,0.5919,0.5876,0.5880,0.5880,0,0,0,2.8

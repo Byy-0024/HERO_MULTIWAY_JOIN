@@ -1,0 +1,2 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+soc-pokec,native,merge,,195344748,3,26.6286,26.5933,26.6009,26.6009,0,0,0,18.1

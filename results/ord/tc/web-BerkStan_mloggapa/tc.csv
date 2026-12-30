@@ -1,0 +1,3 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+web-BerkStan,mloggapa,sib_fixed,,388145880,3,0.7901,0.7826,0.7826,0.7826,0,0,0,22.0
+web-BerkStan,mloggapa,sib,,388145889,3,0.7828,0.7768,0.7770,0.7770,0,0,1,22.0

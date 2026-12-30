@@ -1,0 +1,10 @@
+graph=com-youtube ordering=native n=1134891 adjacency_entries=5975248
+methods=merge
+sib_build_s=0.000 rss_mb graph=44 after_sib=44
+prism_build_s=0.000 prism_bytes=0 rss_mb after_prism=44
+authors_build_s roaring=0.000 qfilter=0.000 rss_mb after_authors=44
+roaring_build_s=0.000 roaring_bytes=0 qfilter_build_s=0.000 qfilter_bytes_uint=0 qfilter_bytes_bsr=0 rss_mb after_bitmaps=44
+prism_mode[C] set=1 read_back=3
+prism_mode[S] set=1 read_back=0
+timeout_s_per_pass=7200
+reference=merge count=18338316

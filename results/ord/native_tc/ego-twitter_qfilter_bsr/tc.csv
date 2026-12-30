@@ -1,0 +1,2 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+ego-twitter,native,qfilter_bsr,,78495036,3,0.4759,0.4767,0.4768,0.4768,0,0,0,22.1

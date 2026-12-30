@@ -1,0 +1,4 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+ego-twitter,HBGP,sib_multijoin,,0,1,0.048,1202992,81306,3383,0,0,ok,20.5,2203
+ego-twitter,HBGP,sib_multijoin,,0,2,0.048,1202992,81306,3383,0,0,ok,20.5,2205
+ego-twitter,HBGP,sib_pipeline,,0,1,0.162,1202992,81306,3383,0,0,ok,20.6,2379

@@ -1,0 +1,13 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+as-skitter,native,sib_multijoin,,0,1,1.293,61982457,1696415,35455,0,0,ok,2.5,80214
+as-skitter,native,sib_multijoin,,0,2,1.290,61982457,1696415,35455,0,0,ok,2.5,80108
+as-skitter,Greedy2_a0.1,sib_multijoin,,0,1,1.199,61982457,1696415,35455,0,0,ok,2.5,80152
+as-skitter,Greedy2_a0.1,sib_multijoin,,0,2,1.197,61982457,1696415,35455,0,0,ok,2.5,80154
+as-skitter,Greedy2_a0.25,sib_multijoin,,0,1,1.163,61982457,1696415,35455,0,0,ok,2.5,80152
+as-skitter,Greedy2_a0.25,sib_multijoin,,0,2,1.159,61982457,1696415,35455,0,0,ok,2.6,80154
+as-skitter,Greedy2_a0.5,sib_multijoin,,0,1,1.092,61982457,1696415,35455,0,0,ok,2.7,80154
+as-skitter,Greedy2_a0.5,sib_multijoin,,0,2,1.088,61982457,1696415,35455,0,0,ok,2.7,80155
+as-skitter,Greedy2_a1,sib_multijoin,,0,1,1.120,61982457,1696415,35455,0,0,ok,2.7,80149
+as-skitter,Greedy2_a1,sib_multijoin,,0,2,1.118,61982457,1696415,35455,0,0,ok,2.6,80150
+as-skitter,Greedy2_a2,sib_multijoin,,0,1,1.209,61982457,1696415,35455,0,0,ok,2.6,80159
+as-skitter,Greedy2_a2,sib_multijoin,,0,2,1.208,61982457,1696415,35455,0,0,ok,2.7,80160

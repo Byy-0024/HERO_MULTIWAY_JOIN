@@ -1,0 +1,3 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+datagen-7_5-fb,dfs,sib_fixed,,748392228,3,95.2300,95.2804,95.3216,95.3216,0,0,0,29.8
+datagen-7_5-fb,dfs,sib,,748392228,3,95.1459,94.8761,94.9826,94.9826,0,0,0,27.7

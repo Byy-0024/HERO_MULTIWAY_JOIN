@@ -1,0 +1,4 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+soc-pokec,slashburn,sib_multijoin,,0,1,2.778,18287791,1632803,14854,0,0,ok,16.5,38034
+soc-pokec,slashburn,sib_multijoin,,0,2,2.756,18287791,1632803,14854,0,0,ok,16.5,38035
+soc-pokec,slashburn,sib_pipeline,,0,1,15.377,18287791,1632803,14854,0,0,ok,16.4,40998

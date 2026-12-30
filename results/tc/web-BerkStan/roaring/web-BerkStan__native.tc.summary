@@ -1,0 +1,10 @@
+graph=web-BerkStan ordering=native n=685231 adjacency_entries=13298940
+methods=roaring
+sib_build_s=0.000 rss_mb graph=323 after_sib=323
+prism_build_s=0.000 prism_bytes=0 rss_mb after_prism=323
+authors_build_s roaring=2.028 qfilter=0.000 rss_mb after_authors=323
+roaring_build_s=0.000 roaring_bytes=0 qfilter_build_s=0.000 qfilter_bytes_uint=0 qfilter_bytes_bsr=0 rss_mb after_bitmaps=323
+prism_mode[C] set=1 read_back=3
+prism_mode[S] set=1 read_back=0
+timeout_s_per_pass=7200
+reference=roaring count=388145880

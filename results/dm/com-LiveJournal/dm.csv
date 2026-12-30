@@ -1,0 +1,7 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+com-LiveJournal,native,merge,,0,1,11.639,58016969,3997962,14815,0,0,ok,11.6,103691
+com-LiveJournal,native,sib_multijoin,,0,2,4.523,58016969,3997962,14815,0,0,ok,11.4,103744
+com-LiveJournal,native,qfilter_pipeline,,0,1,10.373,58016969,3997962,14815,0,3912214,ok,11.6,103893
+com-LiveJournal,native,roaring_pipeline,,0,1,29.443,58016969,3997962,14815,0,0,ok,11.6,340107
+com-LiveJournal,native,prism_kway64_idx,S,64,1,8.815,58016969,3997962,14815,208291,0,ok,26.8,103911
+com-LiveJournal,native,sib_pipeline,,0,1,15.257,58016969,3997962,14815,0,0,ok,25.1,110485

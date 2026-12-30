@@ -1,0 +1,145 @@
+== the time of the reordering in seconds: the measurement of 12-12/14 (101 of the 105 cells have a number)
+graph             vertices      edges       BFSR        DFS     Hybrid  SlashBurn   MLOGGAPA       HBGP     Greedy
+AS                   1696415    22190596       0.79       0.38       0.34       14.9        732        522       9.37
+LJ                   3997963    69362378       5.23       1.48       1.67        531       4176        284       47.1
+CY                   1134891     5975248       0.28       0.32       0.19       2.15        246       68.7       3.62
+GP                    107615    24476570       0.41       0.20       0.18       8.49        141        378       3.84
+TW                     81307     2684592      0.054      0.021      0.025       1.71       25.0       5.30       0.39
+ST                     38120    32230648       0.34       0.20       0.19       8.04       24.9        448       1.47
+SP                   1632804    44603928       2.80       0.74       0.77        163       2513        168       28.2
+WB                    685231    13298940       0.27       0.34       0.15       1.19        124        589       2.26
+WG                    875714     8644102       0.42       0.14       0.20       5.65        252       26.4       2.77
+DS                    633432    68371494       2.21       0.76       0.70       69.8       2712        763       41.6
+DM                   1706561   215014752       8.08       2.53       2.31        386         TO       3125        147
+DL                   4599740   664053804       31.8       8.75       8.42       3995         TO         TO        611
+GS                   2396657   128311470       4.67       4.95       1.60        114       4529         TO       72.1
+GM                   4610222   258667354       10.6       12.2       3.47        431         TO         TO        170
+GL                  17062473  1047205662       67.4       82.0       17.1       6123         TO         TO       1148
+   AS BFSR       window: 0 samples, load_max 0.00, others_max 0
+   AS DFS        window: 0 samples, load_max 0.00, others_max 0
+   AS Hybrid     window: 0 samples, load_max 0.00, others_max 0
+   AS SlashBurn  window: 1 samples, load_max 0.63, others_max 0
+   AS MLOGGAPA   window: 26 samples, load_max 14.12, others_max 1, high 0; same_as_file 0, 1255509 positions differ
+   AS HBGP       levels done 3; nodes 26765000 -> 19300109; the same ordering as the file on disk
+   AS Greedy     nodes 26765000 -> 16048117; the same ordering as the Greedy2 file on disk
+   LJ BFSR       window: 1 samples, load_max 0.66, others_max 0
+   LJ DFS        window: 0 samples, load_max 0.00, others_max 0
+   LJ Hybrid     window: 0 samples, load_max 0.00, others_max 0
+   LJ SlashBurn  window: 19 samples, load_max 5.02, others_max 7
+   LJ MLOGGAPA   window: 148 samples, load_max 15.75, others_max 14, high 0; same_as_file 0, 3942472 positions differ
+   LJ HBGP       levels done 3; nodes 108576070 -> 80403895; the same ordering as the file on disk
+   LJ Greedy     nodes 108576070 -> 88031660; differs from the Greedy2 file on disk in 916108 positions
+   CY BFSR       window: 0 samples, load_max 0.00, others_max 0
+   CY DFS        window: 0 samples, load_max 0.00, others_max 0
+   CY Hybrid     window: 0 samples, load_max 0.00, others_max 0
+   CY SlashBurn  window: 0 samples, load_max 0.00, others_max 0
+   CY MLOGGAPA   same_as_file 0, 1130256 positions differ
+   CY HBGP       levels done 3; nodes 10498872 -> 9177446; the same ordering as the file on disk
+   CY Greedy     nodes 10498872 -> 8773009; the same ordering as the Greedy2 file on disk
+   GP BFSR       window: 0 samples, load_max 0.00, others_max 0
+   GP DFS        window: 0 samples, load_max 0.00, others_max 0
+   GP Hybrid     window: 0 samples, load_max 0.00, others_max 0
+   GP SlashBurn  window: 0 samples, load_max 0.00, others_max 0
+   GP MLOGGAPA   same_as_file 0, 32020 positions differ
+   GP HBGP       levels done 2; nodes 9299592 -> 5816265; the same ordering as the file on disk
+   GP Greedy     nodes 9299592 -> 6473770; the same ordering as the Greedy2 file on disk
+   TW BFSR       window: 0 samples, load_max 0.00, others_max 0
+   TW DFS        window: 0 samples, load_max 0.00, others_max 0
+   TW Hybrid     window: 0 samples, load_max 0.00, others_max 0
+   TW SlashBurn  window: 0 samples, load_max 0.00, others_max 0
+   TW MLOGGAPA   same_as_file 0, 18487 positions differ
+   TW HBGP       levels done 2; nodes 1343166 -> 1060504; the same ordering as the file on disk
+   TW Greedy     nodes 1343166 -> 994230; the same ordering as the Greedy2 file on disk
+   ST BFSR       window: 1 samples, load_max 0.23, others_max 0
+   ST DFS        window: 0 samples, load_max 0.00, others_max 0
+   ST Hybrid     window: 0 samples, load_max 0.00, others_max 0
+   ST SlashBurn  window: 0 samples, load_max 0.00, others_max 0
+   ST MLOGGAPA   same_as_file 0, 33629 positions differ
+   ST HBGP       fails, rc 139; levels done 0; nodes
+   ST Greedy     nodes 812786 -> 880447; the same ordering as the Greedy2 file on disk
+   SP BFSR       window: 0 samples, load_max 0.00, others_max 0
+   SP DFS        window: 0 samples, load_max 0.00, others_max 0
+   SP Hybrid     window: 0 samples, load_max 0.00, others_max 0
+   SP SlashBurn  window: 6 samples, load_max 1.02, others_max 0
+   SP MLOGGAPA   window: 89 samples, load_max 11.69, others_max 13, high 0; same_as_file 0, 1187860 positions differ
+   SP HBGP       levels done 3; nodes 78761502 -> 54337086; the same ordering as the file on disk
+   SP Greedy     nodes 78761502 -> 63336677; differs from the Greedy2 file on disk in 1065 positions
+   WB BFSR       window: 1 samples, load_max 0.60, others_max 0
+   WB DFS        window: 0 samples, load_max 0.00, others_max 0
+   WB Hybrid     window: 0 samples, load_max 0.00, others_max 0
+   WB SlashBurn  window: 0 samples, load_max 0.00, others_max 0
+   WB MLOGGAPA   same_as_file 0, 597782 positions differ
+   WB HBGP       levels done 3; nodes 6085173 -> 4890407; the same ordering as the file on disk
+   WB Greedy     nodes 6085173 -> 5131194; the same ordering as the Greedy2 file on disk
+   WG BFSR       window: 0 samples, load_max 0.00, others_max 0
+   WG DFS        window: 0 samples, load_max 0.00, others_max 0
+   WG Hybrid     window: 0 samples, load_max 0.00, others_max 0
+   WG SlashBurn  window: 0 samples, load_max 0.00, others_max 0
+   WG MLOGGAPA   same_as_file 0, 843822 positions differ
+   WG HBGP       levels done 3; nodes 9535592 -> 6431086; the same ordering as the file on disk
+   WG Greedy     nodes 9535592 -> 5228980; the same ordering as the Greedy2 file on disk
+   DS MLOGGAPA   window: 96 samples, load_max 11.46, others_max 11, high 0; same_as_file 0, 73583 positions differ
+   DS HBGP       levels done 3; nodes 84637510 -> 57182209; the same ordering as the file on disk
+   DS Greedy     nodes 84637510 -> 69195572; the same ordering as the Greedy2 file on disk
+   DM MLOGGAPA   window: 420 samples, load_max 42.13, others_max 12, high 3; same_as_file 0, 398631 positions differ
+   DM HBGP       levels done 3; nodes 301171252 -> 198831402; no file on disk
+   DM Greedy     nodes 301171252 -> 243971091; the same ordering as the Greedy2 file on disk
+   DL MLOGGAPA   not finished within two hours: reported as TO on the decision of the author of 12-16 (a reordering that takes more than two hours is TO); the run started at 15:57:10 was stopped at 23:20 after 7 h 23 min (written 2026-12-16 23:21:27)
+   DL HBGP       levels done 3; nodes 978524969 -> 661943567; no file on disk
+   DL Greedy     nodes 978524969 -> 873664244; differs from the Greedy2 file on disk in 189 positions
+   GS MLOGGAPA   window: 160 samples, load_max 11.12, others_max 10, high 0; same_as_file 0, 1861970 positions differ
+   GS HBGP       window: 617 samples, load_max 42.13, others_max 16, high 3; levels done 3; nodes 160411769 -> 130989476; the same ordering as the file on disk
+   GS Greedy     nodes 160411769 -> 128909743; differs from the Greedy2 file on disk in 1564295 positions
+   GM MLOGGAPA   window: 399 samples, load_max 11.98, others_max 24, high 0; same_as_file 0, 3699941 positions differ
+   GM HBGP       window: 1523 samples, load_max 42.13, others_max 24, high 3; not finished in 43200 s; levels done 1; nodes 345876132
+   GM Greedy     nodes 345876132 -> 280802463; differs from the Greedy2 file on disk in 4008080 positions
+   GL SlashBurn  window: 220 samples, load_max 9.38, others_max 11
+   GL MLOGGAPA   not finished within two hours: reported as TO on the decision of the author of 12-16 (a reordering that takes more than two hours is TO); the run started at 15:42:52 was stopped at 23:20 after 7 h 37 min; the run of 12-14 (started 08:49) was cut by the reboot of the server (written 2026-12-16 23:21:27)
+   GL HBGP       not finished within twelve hours: reported as TO on the decision of the author of 12-08 (no more attempts on graph500-25), restated on 12-16 at 16:52, when the run started at 15:41 was stopped after 71 minutes (0 levels done). Earlier attempts: 12-07, 4 h limit under a load of 17-24; 12-14 08:32-19:18, 10 h 46 min, cut by the reboot of the server (0 levels done)
+   GL Greedy     nodes 1597920296 -> 1324462222; differs from the Greedy2 file on disk in 12880968 positions
+   (the four fast orderings: the result of every run is the same ordering as the file that the data set holds, 60 of 60 measured runs; MLOGGAPA is not the same: its result depends on the compiler)
+== the state of the 105 cells (a run counts unless the machine was under a high load while it ran: load above 30, or more than 64 threads of other users): no number (not finished) 4, ok (no high load while it ran) 101
+
+== the measurement against the logs: Greedy (the authors' logs of 2026-03-16), HBGP (the authors' logs of 2026-01-06/07;
+   datagen-8_0-fb and datagen-8_5-fb: 12-07, five processes at a time on a loaded machine, the time of the whole process)
+   Greedy     AS   measured       9.4   log       9.3   measured / log 1.00   [ok (no high load while it ran)]
+   Greedy     LJ   measured      47.1   log      46.2   measured / log 1.02   [ok (no high load while it ran)]
+   Greedy     CY   measured       3.6   log       3.6   measured / log 1.00   [ok (no high load while it ran)]
+   Greedy     GP   measured       3.8   log       3.8   measured / log 1.02   [ok (no high load while it ran)]
+   Greedy     TW   measured       0.4   log       0.4   measured / log 0.99   [ok (no high load while it ran)]
+   Greedy     ST   measured       1.5   log       1.4   measured / log 1.02   [ok (no high load while it ran)]
+   Greedy     SP   measured      28.2   log      27.9   measured / log 1.01   [ok (no high load while it ran)]
+   Greedy     WB   measured       2.3   log       2.2   measured / log 1.01   [ok (no high load while it ran)]
+   Greedy     WG   measured       2.8   log       2.8   measured / log 1.00   [ok (no high load while it ran)]
+   Greedy     DS   measured      41.6   log      41.0   measured / log 1.02   [ok (no high load while it ran)]
+   Greedy     DM   measured     147.4   log     145.1   measured / log 1.02   [ok (no high load while it ran)]
+   Greedy     DL   measured     611.4   log     667.0   measured / log 0.92   [ok (no high load while it ran)]
+   Greedy     GS   measured      72.1   log      70.7   measured / log 1.02   [ok (no high load while it ran)]
+   Greedy     GM   measured     169.9   log     169.4   measured / log 1.00   [ok (no high load while it ran)]
+   Greedy     GL   measured    1147.8   log    1152.1   measured / log 1.00   [ok (no high load while it ran)]
+   HBGP       AS   measured     522.5   log     534.0   measured / log 0.98   [ok (no high load while it ran)]
+   HBGP       LJ   measured     283.7   log     282.8   measured / log 1.00   [ok (no high load while it ran)]
+   HBGP       CY   measured      68.7   log      68.6   measured / log 1.00   [ok (no high load while it ran)]
+   HBGP       GP   measured     377.5   log     386.0   measured / log 0.98   [ok (no high load while it ran)]
+   HBGP       TW   measured       5.3   log       5.4   measured / log 0.98   [ok (no high load while it ran)]
+   HBGP       SP   measured     168.2   log     166.1   measured / log 1.01   [ok (no high load while it ran)]
+   HBGP       WB   measured     588.9   log     585.6   measured / log 1.01   [ok (no high load while it ran)]
+   HBGP       WG   measured      26.4   log      26.3   measured / log 1.00   [ok (no high load while it ran)]
+   HBGP       DS   measured     763.0   log     775.4   measured / log 0.98   [ok (no high load while it ran)]
+   HBGP       DM   measured    3125.1   log    3100.0   measured / log 1.01   [ok (no high load while it ran)]
+   HBGP       DL   measured   10840.5   log   11576.0   measured / log 0.94   [ok (no high load while it ran); 1 of 2 lines]
+   HBGP       GS   measured   17503.2   log   17416.4   measured / log 1.00   [ok (no high load while it ran); 3 of 617 samples under a high load; 2 of 2 lines]
+BFSR        / Greedy on 15 graphs: from 0.052 (DL) to 0.2 (ST), geometric mean 0.09
+DFS         / Greedy on 15 graphs: from 0.014 (DL) to 0.1 (WB), geometric mean 0.05
+Hybrid      / Greedy on 15 graphs: from 0.014 (DL) to 0.1 (ST), geometric mean 0.03
+SlashBurn   / Greedy on 15 graphs: from 0.526 (WB) to 11.3 (LJ), geometric mean 2.65
+MLOGGAPA    / Greedy on 13 graphs: from 16.985 (ST) to 91.0 (WG), geometric mean 61.63
+HBGP        / Greedy on 13 graphs: from 5.975 (SP) to 305.6 (ST), geometric mean 33.44
+== against Greedy, only the cells that finish within the limit of 7200 s (the numbers the text of the paper uses):
+BFSR        / Greedy on 15 graphs: from 0.052 (DL) to 0.233 (ST); at most 67 s on GL
+DFS         / Greedy on 15 graphs: from 0.0143 (DL) to 0.148 (WB); at most 82 s on GL
+Hybrid      / Greedy on 15 graphs: from 0.0138 (DL) to 0.13 (ST); at most 17 s on GL
+SlashBurn   / Greedy on 15 graphs: from 0.526 (WB) to 11.3 (LJ); at most 6123 s on GL
+MLOGGAPA    / Greedy on 11 graphs: from 17 (ST) to 91 (WG); at most 4529 s on GS
+HBGP        / Greedy on 11 graphs: from 5.97 (SP) to 306 (ST); at most 3125 s on DM
+   cells with a number above the limit (reported as TO): DM MLOGGAPA 11903 s; DL HBGP 10840 s; GS HBGP 17503 s; GM MLOGGAPA 11263 s; cells without a number (TO): DL MLOGGAPA; GM HBGP; GL MLOGGAPA; GL HBGP

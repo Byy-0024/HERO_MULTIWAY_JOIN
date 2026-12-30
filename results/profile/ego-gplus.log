@@ -1,0 +1,12 @@
+Has read graph! #Vertices: 107615, #Edges: 24476570.
+ego-gplus: n = 107615, largest degree 20127, sample 1
+dm: 102125 calls, mean d 239.62, final empty 0.000, first empty 0.000, 32.617 s
+tc: 24476570 calls, final empty 0.000, mean final 263.193, 163.027 s
+Has read graph! #Vertices: 5, #Edges: 12.
+sm q3: 10000231 matches, 26942 calls, mean d 2.00, final empty 0.000, first empty 0.000, one-set calls 2, 0.321 s
+Has read graph! #Vertices: 6, #Edges: 18.
+sm q4: 10000042 matches, 127131 calls, mean d 3.00, final empty 0.000, first empty 0.000, one-set calls 2, 1.175 s
+Has read graph! #Vertices: 5, #Edges: 20.
+sm q5: 10000092 matches, 123192 calls, mean d 3.99, final empty 0.000, first empty 0.000, one-set calls 1, 2.213 s
+Has read graph! #Vertices: 6, #Edges: 30.
+sm q6: 10000093 matches, 190690 calls, mean d 4.99, final empty 0.000, first empty 0.000, one-set calls 1, 4.987 s

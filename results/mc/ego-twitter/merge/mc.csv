@@ -1,0 +1,2 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+ego-twitter,native,merge_native_copy:qf2,,28820873,3,319.0910,318.4949,318.6742,318.6742,0,0,0,1.6

@@ -1,0 +1,4 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+as-skitter,mloggapa,sib_multijoin,,0,1,1.613,61982457,1696415,35455,0,0,ok,16.7,80262
+as-skitter,mloggapa,sib_multijoin,,0,2,1.631,61982457,1696415,35455,0,0,ok,16.7,80264
+as-skitter,mloggapa,sib_pipeline,,0,1,5.250,61982457,1696415,35455,0,0,ok,16.7,85011

@@ -1,0 +1,9 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+web-Google,Greedy2,merge,,80351418,3,1.7056,1.7023,1.7049,1.7049,0,0,0,18.1
+web-Google,Greedy2,sib,,80351452,3,0.3177,0.3174,0.3182,0.3182,0,0,1,18.3
+web-Google,Greedy2,sib_fixed,,80351418,3,0.3245,0.3282,0.3287,0.3287,0,0,0,18.7
+web-Google,Greedy2,roaring,,80351418,3,0.8129,0.8071,0.8077,0.8077,0,0,0,18.7
+web-Google,Greedy2,qfilter,,80351418,3,1.3823,1.3818,1.3827,1.3827,0,0,0,19.1
+web-Google,Greedy2,qfilter_bsr,,80351418,3,0.3558,0.3550,0.3561,0.3561,0,0,0,19.5
+web-Google,Greedy2,prism,C,80351418,3,0.4444,0.4333,0.4335,0.4335,0,0,0,19.5
+web-Google,Greedy2,prism,S,80351418,3,0.4468,0.4542,0.4549,0.4549,0,0,0,19.6

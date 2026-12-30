@@ -1,0 +1,15 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+web-BerkStan,native,sib_multijoin,,0,1,2.330,561941987,685230,84230,0,0,ok,24.6,557184
+web-BerkStan,native,sib_multijoin,,0,2,2.317,561941987,685230,84230,0,0,ok,24.6,557183
+web-BerkStan,native,prism_kway64_idx,S,64,1,2.930,561941987,685230,84230,23099,0,ok,24.6,556948
+web-BerkStan,native,prism_kway64_idx,S,64,2,2.953,561941987,685230,84230,23099,0,ok,24.6,556948
+web-BerkStan,native,prism_kway64_val,S,64,1,2.156,561941987,685230,84230,23099,0,ok,24.6,556947
+web-BerkStan,native,prism_kway64_val,S,64,2,2.139,561941987,685230,84230,23099,0,ok,24.6,556948
+web-BerkStan,native,prism_cascade_idx,S,0,1,4.443,561941987,685230,84230,0,0,ok,24.5,556959
+web-BerkStan,native,prism_cascade_idx,S,0,2,4.426,561941987,685230,84230,0,0,ok,24.6,556960
+web-BerkStan,native,roaring_pipeline,,0,1,2.304,561941987,685230,84230,0,0,ok,24.6,557184
+web-BerkStan,native,roaring_pipeline,,0,2,2.338,561941987,685230,84230,0,0,ok,24.6,557184
+web-BerkStan,native,qfilter_pipeline,,0,1,2.361,561941987,685230,84230,0,0,ok,24.6,557183
+web-BerkStan,native,qfilter_pipeline,,0,2,2.347,561941987,685230,84230,0,0,ok,24.5,557184
+web-BerkStan,native,sib_pipeline,,0,1,4.023,561941987,685230,84230,0,0,ok,24.5,557278
+web-BerkStan,native,merge,,0,1,56.314,561941987,685230,84230,0,0,ok,24.5,557011

@@ -1,0 +1,2 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+sc-TSOPF,native,qfilter_p2,,15927642,3,4.8206,4.7099,4.7142,4.7142,0,0,0,0.9

@@ -1,0 +1,2 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+com-LiveJournal,native,sib,,1066920780,3,33.3023,33.1894,33.1907,33.1907,0,0,0,22.1

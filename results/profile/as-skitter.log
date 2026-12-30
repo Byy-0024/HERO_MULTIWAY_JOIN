@@ -1,0 +1,14 @@
+Has read graph! #Vertices: 1696415, #Edges: 22190596.
+as-skitter: n = 1696415, largest degree 35455, sample 1
+dm: 1478016 calls, mean d 14.87, final empty 0.000, first empty 0.000, 27.638 s
+tc: 22190596 calls, final empty 0.209, mean final 7.779, 52.745 s
+Has read graph! #Vertices: 5, #Edges: 12.
+sm q3: 10004211 matches, 33228 calls, mean d 2.00, final empty 0.000, first empty 0.000, one-set calls 579, 0.034 s
+Has read graph! #Vertices: 6, #Edges: 18.
+sm q4: 10000001 matches, 16677870 calls, mean d 3.00, final empty 0.000, first empty 0.000, one-set calls 579, 1.904 s
+Has read graph! #Vertices: 5, #Edges: 20.
+sm q5: 10000008 matches, 446370 calls, mean d 3.96, final empty 0.013, first empty 0.001, one-set calls 32, 2.034 s
+Has read graph! #Vertices: 6, #Edges: 30.
+sm q6: 10000008 matches, 501066 calls, mean d 4.95, final empty 0.007, first empty 0.001, one-set calls 32, 2.461 s
+degeneracy=111
+mc: 37322355 cliques, pivot counts 489924526 (mean result 7.790), branch intersections 292861734 (final empty 0.487), 346.549 s

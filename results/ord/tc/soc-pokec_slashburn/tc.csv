@@ -1,0 +1,3 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+soc-pokec,slashburn,sib_fixed,,195344748,3,31.5687,31.5310,31.5537,31.5537,0,0,0,25.1
+soc-pokec,slashburn,sib,,195344760,3,31.5557,31.4538,31.5339,31.5339,0,0,1,24.5

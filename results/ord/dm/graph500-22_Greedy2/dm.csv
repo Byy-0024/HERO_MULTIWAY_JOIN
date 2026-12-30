@@ -1,0 +1,7 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+graph500-22,Greedy2,sib_multijoin,,0,1,25.970,3253217360,2396657,162768,0,0,ok,19.3,3204934
+graph500-22,Greedy2,sib_pipeline,,0,1,188.957,3253217360,2396657,162768,0,0,ok,19.5,3422808
+graph500-22,Greedy2,merge,,0,1,624.726,3253217360,2396657,162768,0,0,ok,19.8,3204500
+graph500-22,Greedy2,prism_kway64_idx,S,64,1,48.065,3253217360,2396657,162768,280585,0,ok,19.9,3204442
+graph500-22,Greedy2,roaring_pipeline,,0,1,25.951,3253217360,2396657,162768,0,0,ok,20.1,3204933
+graph500-22,Greedy2,qfilter_pipeline,,0,1,25.935,3253217360,2396657,162768,0,0,ok,20.3,3204934

@@ -1,0 +1,7 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+sc-TSOPF,bfsr,sib_fixed,,95980032,3,1.6013,1.6022,1.6132,1.6132,0,0,0,22.4
+sc-TSOPF,bfsr,sib,,95980032,3,1.5611,1.5563,1.5768,1.5768,0,0,0,21.9
+sc-TSOPF,bfsr,sib_fixed,,95980032,3,1.4070,1.4078,1.4080,1.4080,0,0,0,22.7
+sc-TSOPF,bfsr,sib,,95980032,3,1.4056,1.4036,1.4042,1.4042,0,0,0,23.1
+sc-TSOPF,bfsr,sib_fixed,,95980032,3,1.4285,1.4232,1.4232,1.4232,0,0,0,17.8
+sc-TSOPF,bfsr,sib,,95980032,3,1.4057,1.4040,1.4055,1.4055,0,0,0,17.9

@@ -1,0 +1,2 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+com-LiveJournal,native,roaring,,1066920780,3,45.3703,45.1754,45.2094,45.2094,0,0,0,23.4

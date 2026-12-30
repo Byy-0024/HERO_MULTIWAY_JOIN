@@ -1,0 +1,4 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+ego-gplus,slashburn,sib_multijoin,,0,1,0.957,26680199,107614,20127,0,0,ok,16.4,27467
+ego-gplus,slashburn,sib_multijoin,,0,2,0.959,26680199,107614,20127,0,0,ok,16.4,27467
+ego-gplus,slashburn,sib_pipeline,,0,1,10.772,26680199,107614,20127,0,0,ok,16.4,28883

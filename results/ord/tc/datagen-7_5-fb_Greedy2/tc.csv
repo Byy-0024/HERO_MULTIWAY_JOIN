@@ -1,0 +1,9 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+datagen-7_5-fb,Greedy2,merge,,748392228,3,106.2499,105.8886,105.9356,105.9356,0,0,0,29.2
+datagen-7_5-fb,Greedy2,sib,,748392228,3,72.5709,72.2909,72.3589,72.3589,0,0,0,31.1
+datagen-7_5-fb,Greedy2,sib_fixed,,748392228,3,72.2845,72.0937,72.1019,72.1019,0,0,0,24.8
+datagen-7_5-fb,Greedy2,roaring,,748392228,3,58.7022,58.6923,58.7109,58.7109,0,0,0,23.3
+datagen-7_5-fb,Greedy2,qfilter,,748392228,3,62.7135,62.8013,62.8150,62.8150,0,0,0,26.2
+datagen-7_5-fb,Greedy2,qfilter_bsr,,748392228,3,62.0229,61.9877,62.0154,62.0154,0,0,0,27.2
+datagen-7_5-fb,Greedy2,prism,C,748392228,3,88.3787,88.3261,88.3882,88.3882,0,0,0,27.5
+datagen-7_5-fb,Greedy2,prism,S,748392228,3,88.5988,88.4806,88.4877,88.4877,0,0,0,27.3

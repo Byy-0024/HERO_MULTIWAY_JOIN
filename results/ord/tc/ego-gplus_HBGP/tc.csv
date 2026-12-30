@@ -1,0 +1,3 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+ego-gplus,HBGP,sib_fixed,,6442066452,3,16.0401,16.0296,16.0327,16.0327,0,0,0,22.8
+ego-gplus,HBGP,sib,,6442066452,3,16.0275,16.0206,16.0233,16.0233,0,0,0,22.5

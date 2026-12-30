@@ -1,0 +1,201 @@
+workload	method	d	speedup_over_merge_pipeline
+global	SIB-MultiJoin	2	3.2962
+global	SIB-MultiJoin	4	8.0263
+global	SIB-MultiJoin	6	9.8295
+global	SIB-MultiJoin	8	10.6790
+global	SIB-MultiJoin	10	10.1514
+global	SIB-MultiJoin	12	9.9194
+global	SIB-MultiJoin	14	9.4873
+global	SIB-MultiJoin	16	9.1525
+global	SIB-MultiJoin	18	8.5254
+global	SIB-MultiJoin	20	8.0513
+global	SIB-Pipeline	2	3.3308
+global	SIB-Pipeline	4	3.2252
+global	SIB-Pipeline	6	3.0769
+global	SIB-Pipeline	8	2.9505
+global	SIB-Pipeline	10	2.8369
+global	SIB-Pipeline	12	2.7545
+global	SIB-Pipeline	14	2.6924
+global	SIB-Pipeline	16	2.5870
+global	SIB-Pipeline	18	2.5003
+global	SIB-Pipeline	20	2.4627
+global	PRISM	2	2.6659
+global	PRISM	4	4.2670
+global	PRISM	6	5.1561
+global	PRISM	8	5.3751
+global	PRISM	10	5.4453
+global	PRISM	12	5.2020
+global	PRISM	14	4.9053
+global	PRISM	16	4.7138
+global	PRISM	18	4.1709
+global	PRISM	20	4.0026
+global	Leapfrog Triejoin	2	1.1838
+global	Leapfrog Triejoin	4	1.8265
+global	Leapfrog Triejoin	6	1.8384
+global	Leapfrog Triejoin	8	1.8552
+global	Leapfrog Triejoin	10	1.8069
+global	Leapfrog Triejoin	12	1.7902
+global	Leapfrog Triejoin	14	1.7326
+global	Leapfrog Triejoin	16	1.7188
+global	Leapfrog Triejoin	18	1.6873
+global	Leapfrog Triejoin	20	1.6325
+global	Probing	2	0.4642
+global	Probing	4	1.5084
+global	Probing	6	2.2340
+global	Probing	8	2.8353
+global	Probing	10	3.3333
+global	Probing	12	3.7923
+global	Probing	14	4.0970
+global	Probing	16	4.4595
+global	Probing	18	4.8210
+global	Probing	20	5.0185
+global	SIMD pipeline (AVX2)	2	2.4657
+global	SIMD pipeline (AVX2)	4	2.6152
+global	SIMD pipeline (AVX2)	6	2.6619
+global	SIMD pipeline (AVX2)	8	2.6839
+global	SIMD pipeline (AVX2)	10	2.7577
+global	SIMD pipeline (AVX2)	12	2.7842
+global	SIMD pipeline (AVX2)	14	2.8135
+global	SIMD pipeline (AVX2)	16	2.7816
+global	SIMD pipeline (AVX2)	18	2.8386
+global	SIMD pipeline (AVX2)	20	2.8359
+global	SIMD pipeline (AVX-512)	2	2.1616
+global	SIMD pipeline (AVX-512)	4	2.1942
+global	SIMD pipeline (AVX-512)	6	2.1886
+global	SIMD pipeline (AVX-512)	8	2.2280
+global	SIMD pipeline (AVX-512)	10	2.2691
+global	SIMD pipeline (AVX-512)	12	2.3338
+global	SIMD pipeline (AVX-512)	14	2.3563
+global	SIMD pipeline (AVX-512)	16	2.3114
+global	SIMD pipeline (AVX-512)	18	2.3568
+global	SIMD pipeline (AVX-512)	20	2.3450
+global	SIMD pipeline (scalar)	2	1.4734
+global	SIMD pipeline (scalar)	4	1.5354
+global	SIMD pipeline (scalar)	6	1.5592
+global	SIMD pipeline (scalar)	8	1.5710
+global	SIMD pipeline (scalar)	10	1.6201
+global	SIMD pipeline (scalar)	12	1.6337
+global	SIMD pipeline (scalar)	14	1.6356
+global	SIMD pipeline (scalar)	16	1.6440
+global	SIMD pipeline (scalar)	18	1.6414
+global	SIMD pipeline (scalar)	20	1.6644
+global	Reduction tree (1 thread)	2	1.1957
+global	Reduction tree (1 thread)	4	0.8197
+global	Reduction tree (1 thread)	6	0.5842
+global	Reduction tree (1 thread)	8	0.5153
+global	Reduction tree (1 thread)	10	0.4108
+global	Reduction tree (1 thread)	12	0.3682
+global	Reduction tree (1 thread)	14	0.3353
+global	Reduction tree (1 thread)	16	0.3095
+global	Reduction tree (1 thread)	18	0.2719
+global	Reduction tree (1 thread)	20	0.2527
+global	Reduction tree (16 threads)	2	0.3793
+global	Reduction tree (16 threads)	4	0.2484
+global	Reduction tree (16 threads)	6	0.1790
+global	Reduction tree (16 threads)	8	0.1803
+global	Reduction tree (16 threads)	10	0.1404
+global	Reduction tree (16 threads)	12	0.1413
+global	Reduction tree (16 threads)	14	0.1389
+global	Reduction tree (16 threads)	16	0.1395
+global	Reduction tree (16 threads)	18	0.1156
+global	Reduction tree (16 threads)	20	0.1147
+local	SIB-MultiJoin	2	1.9908
+local	SIB-MultiJoin	4	4.0025
+local	SIB-MultiJoin	6	5.5254
+local	SIB-MultiJoin	8	6.7433
+local	SIB-MultiJoin	10	7.3747
+local	SIB-MultiJoin	12	7.8294
+local	SIB-MultiJoin	14	8.2402
+local	SIB-MultiJoin	16	8.6507
+local	SIB-MultiJoin	18	8.6446
+local	SIB-MultiJoin	20	8.9773
+local	SIB-Pipeline	2	1.9641
+local	SIB-Pipeline	4	1.7193
+local	SIB-Pipeline	6	1.6871
+local	SIB-Pipeline	8	1.6515
+local	SIB-Pipeline	10	1.6150
+local	SIB-Pipeline	12	1.5945
+local	SIB-Pipeline	14	1.5697
+local	SIB-Pipeline	16	1.5531
+local	SIB-Pipeline	18	1.5349
+local	SIB-Pipeline	20	1.5218
+local	PRISM	2	1.3502
+local	PRISM	4	2.5565
+local	PRISM	6	3.6699
+local	PRISM	8	4.4529
+local	PRISM	10	4.9907
+local	PRISM	12	5.3816
+local	PRISM	14	5.4551
+local	PRISM	16	5.6565
+local	PRISM	18	4.8488
+local	PRISM	20	5.0368
+local	Leapfrog Triejoin	2	0.8148
+local	Leapfrog Triejoin	4	1.1941
+local	Leapfrog Triejoin	6	1.4067
+local	Leapfrog Triejoin	8	1.5499
+local	Leapfrog Triejoin	10	1.6727
+local	Leapfrog Triejoin	12	1.7562
+local	Leapfrog Triejoin	14	1.8022
+local	Leapfrog Triejoin	16	1.8376
+local	Leapfrog Triejoin	18	1.8943
+local	Leapfrog Triejoin	20	1.9280
+local	Probing	2	0.3176
+local	Probing	4	0.6175
+local	Probing	6	0.8934
+local	Probing	8	1.1262
+local	Probing	10	1.3369
+local	Probing	12	1.5534
+local	Probing	14	1.6961
+local	Probing	16	1.8386
+local	Probing	18	1.9799
+local	Probing	20	2.0908
+local	SIMD pipeline (AVX2)	2	1.8850
+local	SIMD pipeline (AVX2)	4	2.0202
+local	SIMD pipeline (AVX2)	6	2.0890
+local	SIMD pipeline (AVX2)	8	2.1417
+local	SIMD pipeline (AVX2)	10	2.1906
+local	SIMD pipeline (AVX2)	12	2.2934
+local	SIMD pipeline (AVX2)	14	2.3317
+local	SIMD pipeline (AVX2)	16	2.3764
+local	SIMD pipeline (AVX2)	18	2.4082
+local	SIMD pipeline (AVX2)	20	2.4352
+local	SIMD pipeline (AVX-512)	2	1.1775
+local	SIMD pipeline (AVX-512)	4	1.1543
+local	SIMD pipeline (AVX-512)	6	1.1852
+local	SIMD pipeline (AVX-512)	8	1.2272
+local	SIMD pipeline (AVX-512)	10	1.2568
+local	SIMD pipeline (AVX-512)	12	1.3230
+local	SIMD pipeline (AVX-512)	14	1.3602
+local	SIMD pipeline (AVX-512)	16	1.3850
+local	SIMD pipeline (AVX-512)	18	1.4086
+local	SIMD pipeline (AVX-512)	20	1.4352
+local	SIMD pipeline (scalar)	2	1.2933
+local	SIMD pipeline (scalar)	4	1.3997
+local	SIMD pipeline (scalar)	6	1.4720
+local	SIMD pipeline (scalar)	8	1.5276
+local	SIMD pipeline (scalar)	10	1.5662
+local	SIMD pipeline (scalar)	12	1.6382
+local	SIMD pipeline (scalar)	14	1.6748
+local	SIMD pipeline (scalar)	16	1.7105
+local	SIMD pipeline (scalar)	18	1.7384
+local	SIMD pipeline (scalar)	20	1.7730
+local	Reduction tree (1 thread)	2	0.8688
+local	Reduction tree (1 thread)	4	0.7478
+local	Reduction tree (1 thread)	6	0.6708
+local	Reduction tree (1 thread)	8	0.6413
+local	Reduction tree (1 thread)	10	0.5946
+local	Reduction tree (1 thread)	12	0.5878
+local	Reduction tree (1 thread)	14	0.5899
+local	Reduction tree (1 thread)	16	0.5767
+local	Reduction tree (1 thread)	18	0.5513
+local	Reduction tree (1 thread)	20	0.5417
+local	Reduction tree (16 threads)	2	0.3863
+local	Reduction tree (16 threads)	4	0.3540
+local	Reduction tree (16 threads)	6	0.3305
+local	Reduction tree (16 threads)	8	0.3791
+local	Reduction tree (16 threads)	10	0.3449
+local	Reduction tree (16 threads)	12	0.3850
+local	Reduction tree (16 threads)	14	0.4192
+local	Reduction tree (16 threads)	16	0.4486
+local	Reduction tree (16 threads)	18	0.4037
+local	Reduction tree (16 threads)	20	0.4287

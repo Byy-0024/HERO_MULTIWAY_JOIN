@@ -1,0 +1,12 @@
+Has read graph! #Vertices: 1706561, #Edges: 215014752.
+datagen-8_0-fb: n = 1706561, largest degree 3310, sample 1
+dm: 1671510 calls, mean d 128.61, final empty 0.000, first empty 0.000, 91.523 s
+tc: 215014752 calls, final empty 0.069, mean final 12.401, 407.105 s
+Has read graph! #Vertices: 5, #Edges: 12.
+sm q3: 10000013 matches, 567681 calls, mean d 2.00, final empty 0.000, first empty 0.000, one-set calls 378, 0.941 s
+Has read graph! #Vertices: 6, #Edges: 18.
+sm q4: 10000002 matches, 8911735 calls, mean d 2.95, final empty 0.000, first empty 0.000, one-set calls 265, 8.428 s
+Has read graph! #Vertices: 5, #Edges: 20.
+sm q5: 10000001 matches, 19882114 calls, mean d 3.71, final empty 0.421, first empty 0.001, one-set calls 771, 48.804 s
+Has read graph! #Vertices: 6, #Edges: 30.
+sm q6: 10000001 matches, 122370968 calls, mean d 4.14, final empty 0.550, first empty 0.001, one-set calls 3604, 310.622 s

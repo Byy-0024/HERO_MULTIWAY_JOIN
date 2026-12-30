@@ -1,0 +1,3 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+ego-twitter,Greedy,sib_fixed,,78495036,3,0.3023,0.3052,0.3066,0.3066,0,0,0,19.3
+ego-twitter,Greedy,sib,,78495047,3,0.2968,0.3044,0.3045,0.3045,0,0,1,19.3

@@ -1,0 +1,2 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+graph500-25,slashburn,sib_multijoin,,0,1,395.064,55185036390,17062472,639143,0,0,ok,14.0,54091649

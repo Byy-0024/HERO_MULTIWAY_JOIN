@@ -1,0 +1,7 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+graph500-25,native,merge,,0,1,5729.628,55185036390,17062472,639143,0,0,ok,2.4,54085559
+graph500-25,native,sib_multijoin,,0,1,420.043,55185036390,17062472,639143,0,0,ok,2.5,54090101
+graph500-25,native,qfilter_pipeline,,0,1,3257.579,55185036390,17062472,639143,0,16764866,ok,9.0,54086786
+graph500-25,native,roaring_pipeline,,0,1,1659.838,55185036390,17062472,639143,0,0,ok,9.2,38668797
+graph500-25,native,prism_kway64_idx,S,64,1,742.679,55185036390,17062472,639143,1807784,0,ok,29.1,54085933
+graph500-25,native,sib_pipeline,,0,1,4017.828,55185036390,17062472,639143,0,0,ok,3.4,56706305

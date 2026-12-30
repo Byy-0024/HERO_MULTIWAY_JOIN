@@ -1,0 +1,7 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+ego-twitter,native,merge,,0,1,0.487,1202992,81306,3383,0,0,ok,10.3,2161
+ego-twitter,native,sib_multijoin,,0,1,0.054,1202992,81306,3383,0,0,ok,10.3,2170
+ego-twitter,native,qfilter_pipeline,,0,1,0.190,1202992,81306,3383,0,79473,ok,10.3,2161
+ego-twitter,native,roaring_pipeline,,0,1,0.391,1202992,81306,3383,0,0,ok,10.3,3571
+ego-twitter,native,prism_kway64_idx,S,64,1,0.123,1202992,81306,3383,10359,0,ok,25.2,2275
+ego-twitter,native,sib_pipeline,,0,1,0.233,1202992,81306,3383,0,0,ok,25.0,2456

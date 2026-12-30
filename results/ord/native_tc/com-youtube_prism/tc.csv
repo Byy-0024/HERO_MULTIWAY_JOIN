@@ -1,0 +1,3 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+com-youtube,native,prism,C,18338316,3,1.7438,1.7422,1.7457,1.7457,0,0,0,23.6
+com-youtube,native,prism,S,18338316,3,1.7174,1.7111,1.7264,1.7264,0,0,0,23.7

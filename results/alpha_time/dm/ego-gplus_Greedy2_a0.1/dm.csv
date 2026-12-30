@@ -1,0 +1,13 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+ego-gplus,native,sib_multijoin,,0,1,0.793,26680199,107614,20127,0,0,ok,2.6,27506
+ego-gplus,native,sib_multijoin,,0,2,0.795,26680199,107614,20127,0,0,ok,2.6,27452
+ego-gplus,Greedy2_a0.1,sib_multijoin,,0,1,0.893,26680199,107614,20127,0,0,ok,2.8,27443
+ego-gplus,Greedy2_a0.1,sib_multijoin,,0,2,0.892,26680199,107614,20127,0,0,ok,2.8,27444
+ego-gplus,Greedy2_a0.25,sib_multijoin,,0,1,0.838,26680199,107614,20127,0,0,ok,3.1,27453
+ego-gplus,Greedy2_a0.25,sib_multijoin,,0,2,0.839,26680199,107614,20127,0,0,ok,3.1,27454
+ego-gplus,Greedy2_a0.5,sib_multijoin,,0,1,0.762,26680199,107614,20127,0,0,ok,3.2,27452
+ego-gplus,Greedy2_a0.5,sib_multijoin,,0,2,0.757,26680199,107614,20127,0,0,ok,3.2,27452
+ego-gplus,Greedy2_a1,sib_multijoin,,0,1,0.642,26680199,107614,20127,0,0,ok,3.1,27464
+ego-gplus,Greedy2_a1,sib_multijoin,,0,2,0.646,26680199,107614,20127,0,0,ok,3.1,27465
+ego-gplus,Greedy2_a2,sib_multijoin,,0,1,0.705,26680199,107614,20127,0,0,ok,2.9,27457
+ego-gplus,Greedy2_a2,sib_multijoin,,0,2,0.705,26680199,107614,20127,0,0,ok,2.8,27458

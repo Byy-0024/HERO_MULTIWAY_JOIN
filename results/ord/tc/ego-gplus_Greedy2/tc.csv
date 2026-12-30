@@ -1,0 +1,9 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+ego-gplus,Greedy2,merge,,6442066452,3,167.1746,167.0580,167.0803,167.0803,0,0,0,23.7
+ego-gplus,Greedy2,sib,,6442066452,3,22.4903,22.5078,22.5285,22.5285,0,0,0,23.8
+ego-gplus,Greedy2,sib_fixed,,6442066452,3,22.7041,22.6640,22.7739,22.7739,0,0,0,22.8
+ego-gplus,Greedy2,roaring,,6442066452,3,29.3392,29.1406,29.1727,29.1727,0,0,0,22.9
+ego-gplus,Greedy2,qfilter,,6442066452,3,102.3232,102.3079,102.3328,102.3328,0,0,0,24.4
+ego-gplus,Greedy2,qfilter_bsr,,6442066452,3,25.3874,25.3760,25.3851,25.3851,0,0,0,24.6
+ego-gplus,Greedy2,prism,C,6442066452,3,33.2482,32.6747,33.0304,33.0304,0,0,0,26.3
+ego-gplus,Greedy2,prism,S,6442066452,3,32.7666,33.3531,33.4083,33.4083,0,0,0,29.7

@@ -1,0 +1,4 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+sc-TSOPF,bfsr,sib_multijoin,,0,1,0.336,38242,38120,16353,0,0,ok,13.6,585
+sc-TSOPF,bfsr,sib_multijoin,,0,2,0.335,38242,38120,16353,0,0,ok,13.6,583
+sc-TSOPF,bfsr,sib_pipeline,,0,1,7.204,38242,38120,16353,0,0,ok,13.6,547

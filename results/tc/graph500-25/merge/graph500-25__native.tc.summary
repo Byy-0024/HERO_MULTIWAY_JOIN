@@ -1,0 +1,10 @@
+graph=graph500-25 ordering=native n=17062473 adjacency_entries=1047205662
+methods=merge
+sib_build_s=0.000 rss_mb graph=4259 after_sib=4259
+prism_build_s=0.000 prism_bytes=0 rss_mb after_prism=4259
+authors_build_s roaring=0.000 qfilter=0.000 rss_mb after_authors=4259
+roaring_build_s=0.000 roaring_bytes=0 qfilter_build_s=0.000 qfilter_bytes_uint=0 qfilter_bytes_bsr=0 rss_mb after_bitmaps=4259
+prism_mode[C] set=1 read_back=3
+prism_mode[S] set=1 read_back=0
+timeout_s_per_pass=43200
+reference=merge count=135165169836

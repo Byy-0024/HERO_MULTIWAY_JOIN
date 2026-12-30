@@ -1,0 +1,161 @@
+graph	order	seconds	note
+ego-twitter	bfsr	0.054	same_as_file 1, 0 positions differ
+ego-twitter	dfs	0.021	same_as_file 1, 0 positions differ
+ego-twitter	hybrid	0.025	same_as_file 1, 0 positions differ
+ego-twitter	slashburn	1.709	same_as_file 1, 0 positions differ
+sc-TSOPF	bfsr	0.344	same_as_file 1, 0 positions differ
+sc-TSOPF	dfs	0.200	same_as_file 1, 0 positions differ
+sc-TSOPF	hybrid	0.192	same_as_file 1, 0 positions differ
+sc-TSOPF	slashburn	8.038	same_as_file 1, 0 positions differ
+web-BerkStan	bfsr	0.268	same_as_file 1, 0 positions differ
+web-BerkStan	dfs	0.334	same_as_file 1, 0 positions differ
+web-BerkStan	hybrid	0.148	same_as_file 1, 0 positions differ
+web-BerkStan	slashburn	1.184	same_as_file 1, 0 positions differ
+web-Google	bfsr	0.429	same_as_file 1, 0 positions differ
+web-Google	dfs	0.140	same_as_file 1, 0 positions differ
+web-Google	hybrid	0.200	same_as_file 1, 0 positions differ
+web-Google	slashburn	5.690	same_as_file 1, 0 positions differ
+ego-gplus	bfsr	0.412	same_as_file 1, 0 positions differ
+ego-gplus	dfs	0.197	same_as_file 1, 0 positions differ
+ego-gplus	hybrid	0.177	same_as_file 1, 0 positions differ
+ego-gplus	slashburn	8.524	same_as_file 1, 0 positions differ
+com-youtube	bfsr	0.285	same_as_file 1, 0 positions differ
+com-youtube	dfs	0.325	same_as_file 1, 0 positions differ
+com-youtube	hybrid	0.190	same_as_file 1, 0 positions differ
+com-youtube	slashburn	2.147	same_as_file 1, 0 positions differ
+soc-pokec	bfsr	2.751	same_as_file 1, 0 positions differ
+soc-pokec	dfs	0.787	same_as_file 1, 0 positions differ
+soc-pokec	hybrid	0.776	same_as_file 1, 0 positions differ
+soc-pokec	slashburn	163.308	same_as_file 1, 0 positions differ
+as-skitter	bfsr	0.796	same_as_file 1, 0 positions differ
+as-skitter	dfs	0.384	same_as_file 1, 0 positions differ
+as-skitter	hybrid	0.341	same_as_file 1, 0 positions differ
+as-skitter	slashburn	14.976	same_as_file 1, 0 positions differ
+com-LiveJournal	bfsr	5.297	same_as_file 1, 0 positions differ
+com-LiveJournal	dfs	1.489	same_as_file 1, 0 positions differ
+com-LiveJournal	hybrid	1.658	same_as_file 1, 0 positions differ
+com-LiveJournal	slashburn	531.575	same_as_file 1, 0 positions differ
+datagen-7_5-fb	bfsr	2.205	same_as_file 1, 0 positions differ
+datagen-7_5-fb	dfs	0.761	same_as_file 1, 0 positions differ
+datagen-7_5-fb	hybrid	0.696	same_as_file 1, 0 positions differ
+datagen-7_5-fb	slashburn	69.787	same_as_file 1, 0 positions differ
+datagen-8_0-fb	bfsr	8.083	same_as_file 1, 0 positions differ
+datagen-8_0-fb	dfs	2.532	same_as_file 1, 0 positions differ
+datagen-8_0-fb	hybrid	2.310	same_as_file 1, 0 positions differ
+datagen-8_0-fb	slashburn	385.742	same_as_file 1, 0 positions differ
+graph500-22	bfsr	4.675	same_as_file 1, 0 positions differ
+graph500-22	dfs	4.951	same_as_file 1, 0 positions differ
+graph500-22	hybrid	1.598	same_as_file 1, 0 positions differ
+graph500-22	slashburn	114.187	same_as_file 1, 0 positions differ
+datagen-8_5-fb	bfsr	31.765	same_as_file 1, 0 positions differ
+datagen-8_5-fb	dfs	8.746	same_as_file 1, 0 positions differ
+datagen-8_5-fb	hybrid	8.416	same_as_file 1, 0 positions differ
+datagen-8_5-fb	slashburn	3995.426	same_as_file 1, 0 positions differ
+graph500-23	bfsr	10.643	same_as_file 1, 0 positions differ
+graph500-23	dfs	12.184	same_as_file 1, 0 positions differ
+graph500-23	hybrid	3.466	same_as_file 1, 0 positions differ
+graph500-23	slashburn	431.165	same_as_file 1, 0 positions differ
+graph500-25	bfsr	67.391	same_as_file 1, 0 positions differ
+graph500-25	dfs	81.983	same_as_file 1, 0 positions differ
+graph500-25	hybrid	17.053	same_as_file 1, 0 positions differ
+graph500-25	slashburn	6170.582	same_as_file 1, 0 positions differ
+ego-twitter	greedy	0.386	nodes 1343166 -> 994230; the same ordering as the Greedy2 file on disk
+sc-TSOPF	greedy	1.465	nodes 812786 -> 880447; the same ordering as the Greedy2 file on disk
+web-BerkStan	greedy	2.264	nodes 6085173 -> 5131194; the same ordering as the Greedy2 file on disk
+web-Google	greedy	2.773	nodes 9535592 -> 5228980; the same ordering as the Greedy2 file on disk
+ego-gplus	greedy	3.837	nodes 9299592 -> 6473770; the same ordering as the Greedy2 file on disk
+com-youtube	greedy	3.615	nodes 10498872 -> 8773009; the same ordering as the Greedy2 file on disk
+soc-pokec	greedy	28.151	nodes 78761502 -> 63336677; differs from the Greedy2 file on disk in 1065 positions
+as-skitter	greedy	9.369	nodes 26765000 -> 16048117; the same ordering as the Greedy2 file on disk
+com-LiveJournal	greedy	47.130	nodes 108576070 -> 88031660; differs from the Greedy2 file on disk in 916108 positions
+datagen-7_5-fb	greedy	41.580	nodes 84637510 -> 69195572; the same ordering as the Greedy2 file on disk
+datagen-8_0-fb	greedy	147.448	nodes 301171252 -> 243971091; the same ordering as the Greedy2 file on disk
+graph500-22	greedy	72.067	nodes 160411769 -> 128909743; differs from the Greedy2 file on disk in 1564295 positions
+datagen-8_5-fb	greedy	611.403	nodes 978524969 -> 873664244; differs from the Greedy2 file on disk in 189 positions
+graph500-23	greedy	169.924	nodes 345876132 -> 280802463; differs from the Greedy2 file on disk in 4008080 positions
+graph500-25	greedy	1147.773	nodes 1597920296 -> 1324462222; differs from the Greedy2 file on disk in 12880968 positions
+ego-twitter	hbgp	5.3	levels done 2; nodes 1343166 -> 1060504; the same ordering as the file on disk
+sc-TSOPF	hbgp	-	fails, rc 139; levels done 0; nodes 
+web-BerkStan	hbgp	588.9	levels done 3; nodes 6085173 -> 4890407; the same ordering as the file on disk
+web-Google	hbgp	26.4	levels done 3; nodes 9535592 -> 6431086; the same ordering as the file on disk
+ego-gplus	hbgp	377.5	levels done 2; nodes 9299592 -> 5816265; the same ordering as the file on disk
+com-youtube	hbgp	68.7	levels done 3; nodes 10498872 -> 9177446; the same ordering as the file on disk
+soc-pokec	hbgp	168.2	levels done 3; nodes 78761502 -> 54337086; the same ordering as the file on disk
+as-skitter	hbgp	522.5	levels done 3; nodes 26765000 -> 19300109; the same ordering as the file on disk
+com-LiveJournal	hbgp	283.7	levels done 3; nodes 108576070 -> 80403895; the same ordering as the file on disk
+datagen-7_5-fb	hbgp	763.0	levels done 3; nodes 84637510 -> 57182209; the same ordering as the file on disk
+datagen-8_0-fb	hbgp	3125.1	levels done 3; nodes 301171252 -> 198831402; no file on disk
+graph500-22	hbgp	17427.9	levels done 3; nodes 160411769 -> 130989476; the same ordering as the file on disk
+datagen-8_5-fb	hbgp	11195.8	levels done 3; nodes 978524969 -> 661943567; no file on disk
+ego-twitter	mloggapa	23.602	same_as_file 0, 18487 positions differ
+sc-TSOPF	mloggapa	24.870	same_as_file 0, 33629 positions differ
+web-BerkStan	mloggapa	122.759	same_as_file 0, 597782 positions differ
+web-Google	mloggapa	241.692	same_as_file 0, 843822 positions differ
+ego-gplus	mloggapa	139.657	same_as_file 0, 32020 positions differ
+com-youtube	mloggapa	233.901	same_as_file 0, 1130256 positions differ
+ego-twitter	mloggapa	-	measured 17:46-18:01 on 12-13 while other users had up to 192 threads on the machine (load up to 76): not used
+sc-TSOPF	mloggapa	-	measured 17:46-18:01 on 12-13 while other users had up to 192 threads on the machine (load up to 76): not used
+web-BerkStan	mloggapa	-	measured 17:46-18:01 on 12-13 while other users had up to 192 threads on the machine (load up to 76): not used
+web-Google	mloggapa	-	measured 17:46-18:01 on 12-13 while other users had up to 192 threads on the machine (load up to 76): not used
+ego-gplus	mloggapa	-	measured 17:46-18:01 on 12-13 while other users had up to 192 threads on the machine (load up to 76): not used
+com-youtube	mloggapa	-	measured 17:46-18:01 on 12-13 while other users had up to 192 threads on the machine (load up to 76): not used
+ego-twitter	bfsr	0.054	window: 0 samples, load_max 0.00, others_max 0; same_as_file 1, 0 positions differ
+ego-twitter	dfs	0.021	window: 0 samples, load_max 0.00, others_max 0; same_as_file 1, 0 positions differ
+ego-twitter	hybrid	0.025	window: 0 samples, load_max 0.00, others_max 0; same_as_file 1, 0 positions differ
+ego-twitter	slashburn	1.710	window: 0 samples, load_max 0.00, others_max 0; same_as_file 1, 0 positions differ
+sc-TSOPF	bfsr	0.341	window: 1 samples, load_max 0.23, others_max 0; same_as_file 1, 0 positions differ
+sc-TSOPF	dfs	0.198	window: 0 samples, load_max 0.00, others_max 0; same_as_file 1, 0 positions differ
+sc-TSOPF	hybrid	0.191	window: 0 samples, load_max 0.00, others_max 0; same_as_file 1, 0 positions differ
+sc-TSOPF	slashburn	8.040	window: 0 samples, load_max 0.00, others_max 0; same_as_file 1, 0 positions differ
+web-BerkStan	bfsr	0.268	window: 1 samples, load_max 0.60, others_max 0; same_as_file 1, 0 positions differ
+web-BerkStan	dfs	0.335	window: 0 samples, load_max 0.00, others_max 0; same_as_file 1, 0 positions differ
+web-BerkStan	hybrid	0.148	window: 0 samples, load_max 0.00, others_max 0; same_as_file 1, 0 positions differ
+web-BerkStan	slashburn	1.190	window: 0 samples, load_max 0.00, others_max 0; same_as_file 1, 0 positions differ
+web-Google	bfsr	0.424	window: 0 samples, load_max 0.00, others_max 0; same_as_file 1, 0 positions differ
+web-Google	dfs	0.139	window: 0 samples, load_max 0.00, others_max 0; same_as_file 1, 0 positions differ
+web-Google	hybrid	0.200	window: 0 samples, load_max 0.00, others_max 0; same_as_file 1, 0 positions differ
+web-Google	slashburn	5.648	window: 0 samples, load_max 0.00, others_max 0; same_as_file 1, 0 positions differ
+ego-gplus	bfsr	0.411	window: 0 samples, load_max 0.00, others_max 0; same_as_file 1, 0 positions differ
+ego-gplus	dfs	0.196	window: 0 samples, load_max 0.00, others_max 0; same_as_file 1, 0 positions differ
+ego-gplus	hybrid	0.176	window: 0 samples, load_max 0.00, others_max 0; same_as_file 1, 0 positions differ
+ego-gplus	slashburn	8.493	window: 0 samples, load_max 0.00, others_max 0; same_as_file 1, 0 positions differ
+com-youtube	bfsr	0.284	window: 0 samples, load_max 0.00, others_max 0; same_as_file 1, 0 positions differ
+com-youtube	dfs	0.323	window: 0 samples, load_max 0.00, others_max 0; same_as_file 1, 0 positions differ
+com-youtube	hybrid	0.189	window: 0 samples, load_max 0.00, others_max 0; same_as_file 1, 0 positions differ
+com-youtube	slashburn	2.152	window: 0 samples, load_max 0.00, others_max 0; same_as_file 1, 0 positions differ
+soc-pokec	bfsr	2.797	window: 0 samples, load_max 0.00, others_max 0; same_as_file 1, 0 positions differ
+soc-pokec	dfs	0.739	window: 0 samples, load_max 0.00, others_max 0; same_as_file 1, 0 positions differ
+soc-pokec	hybrid	0.772	window: 0 samples, load_max 0.00, others_max 0; same_as_file 1, 0 positions differ
+soc-pokec	slashburn	163.367	window: 6 samples, load_max 1.02, others_max 0; same_as_file 1, 0 positions differ
+as-skitter	bfsr	0.791	window: 0 samples, load_max 0.00, others_max 0; same_as_file 1, 0 positions differ
+as-skitter	dfs	0.383	window: 0 samples, load_max 0.00, others_max 0; same_as_file 1, 0 positions differ
+as-skitter	hybrid	0.343	window: 0 samples, load_max 0.00, others_max 0; same_as_file 1, 0 positions differ
+as-skitter	slashburn	14.902	window: 1 samples, load_max 0.63, others_max 0; same_as_file 1, 0 positions differ
+com-LiveJournal	bfsr	5.234	window: 1 samples, load_max 0.66, others_max 0; same_as_file 1, 0 positions differ
+com-LiveJournal	dfs	1.481	window: 0 samples, load_max 0.00, others_max 0; same_as_file 1, 0 positions differ
+com-LiveJournal	hybrid	1.670	window: 0 samples, load_max 0.00, others_max 0; same_as_file 1, 0 positions differ
+com-LiveJournal	slashburn	530.870	window: 19 samples, load_max 5.02, others_max 7; same_as_file 1, 0 positions differ
+graph500-25	slashburn	6122.673	window: 220 samples, load_max 9.38, others_max 11; same_as_file 1, 0 positions differ
+ego-twitter	mloggapa	25.009	window: 1 samples, load_max 1.90, others_max 0, high 0; same_as_file 0, 18487 positions differ
+sc-TSOPF	mloggapa	24.883	window: 1 samples, load_max 2.50, others_max 0, high 0; same_as_file 0, 33629 positions differ
+com-youtube	mloggapa	245.761	window: 9 samples, load_max 3.17, others_max 1, high 0; same_as_file 0, 1130256 positions differ
+ego-gplus	mloggapa	140.946	window: 5 samples, load_max 4.45, others_max 0, high 0; same_as_file 0, 32020 positions differ
+web-Google	mloggapa	252.312	window: 9 samples, load_max 7.09, others_max 0, high 0; same_as_file 0, 843822 positions differ
+web-BerkStan	mloggapa	123.760	window: 4 samples, load_max 5.04, others_max 0, high 0; same_as_file 0, 597782 positions differ
+as-skitter	mloggapa	731.577	window: 26 samples, load_max 14.12, others_max 1, high 0; same_as_file 0, 1255509 positions differ
+com-LiveJournal	mloggapa	4175.865	window: 148 samples, load_max 15.75, others_max 14, high 0; same_as_file 0, 3942472 positions differ
+soc-pokec	mloggapa	2513.349	window: 89 samples, load_max 11.69, others_max 13, high 0; same_as_file 0, 1187860 positions differ
+datagen-8_5-fb	hbgp	10840.5	window: 383 samples, load_max 15.75, others_max 14, high 0; levels done 3; nodes 978524969 -> 661943567
+datagen-7_5-fb	mloggapa	2712.250	window: 96 samples, load_max 11.46, others_max 11, high 0; same_as_file 0, 73583 positions differ
+datagen-8_0-fb	mloggapa	11903.474	window: 420 samples, load_max 42.13, others_max 12, high 3; same_as_file 0, 398631 positions differ
+graph500-22	hbgp	17503.2	window: 617 samples, load_max 42.13, others_max 16, high 3; levels done 3; nodes 160411769 -> 130989476; the same ordering as the file on disk
+graph500-22	mloggapa	4528.989	window: 160 samples, load_max 11.12, others_max 10, high 0; same_as_file 0, 1861970 positions differ
+graph500-23	hbgp	-	window: 1523 samples, load_max 42.13, others_max 24, high 3; not finished in 43200 s; levels done 1; nodes 345876132
+graph500-23	mloggapa	11262.627	window: 399 samples, load_max 11.98, others_max 24, high 0; same_as_file 0, 3699941 positions differ
+graph500-25	hbgp	-	window: 150 samples, load_max 12.81, others_max 16, high 0; fails, rc 143; levels done 0; nodes 
+graph500-25	hbgp	-	not finished within twelve hours: reported as TO on the decision of the author of 12-08 (no more attempts on graph500-25), restated on 12-16 at 16:52, when the run started at 15:41 was stopped after 71 minutes (0 levels done). Earlier attempts: 12-07, 4 h limit under a load of 17-24; 12-14 08:32-19:18, 10 h 46 min, cut by the reboot of the server (0 levels done)
+datagen-8_5-fb	mloggapa	-	window: 941 samples, load_max 12.81, others_max 16, high 0; fails, rc 143; 
+graph500-25	mloggapa	-	window: 971 samples, load_max 12.81, others_max 16, high 0; fails, rc 143; 
+datagen-8_5-fb	mloggapa	-	not finished within two hours: reported as TO on the decision of the author of 12-16 (a reordering that takes more than two hours is TO); the run started at 15:57:10 was stopped at 23:20 after 7 h 23 min (written 2026-12-16 23:21:27)
+graph500-25	mloggapa	-	not finished within two hours: reported as TO on the decision of the author of 12-16 (a reordering that takes more than two hours is TO); the run started at 15:42:52 was stopped at 23:20 after 7 h 37 min; the run of 12-14 (started 08:49) was cut by the reboot of the server (written 2026-12-16 23:21:27)
+sc-TSOPF	hbgp	447.7	window: 16 samples, load_max 12.15, others_max 11, high 0; levels done 2; nodes 812786 -> 843607

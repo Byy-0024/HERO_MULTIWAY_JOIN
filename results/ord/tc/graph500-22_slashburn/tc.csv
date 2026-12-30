@@ -1,0 +1,3 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+graph500-22,slashburn,sib_fixed,,12675079038,1,370.5678,370.5678,370.5678,370.5678,0,0,0,22.5
+graph500-22,slashburn,sib,,12675079040,1,373.0511,373.0511,373.0511,373.0511,0,0,1,27.2

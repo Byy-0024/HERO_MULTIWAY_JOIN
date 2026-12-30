@@ -1,0 +1,2 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+soc-pokec,native,qfilter_bsr,,195344748,3,18.8269,18.8256,18.8383,18.8383,0,0,0,23.8

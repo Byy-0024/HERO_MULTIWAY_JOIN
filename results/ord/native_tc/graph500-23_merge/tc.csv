@@ -1,0 +1,2 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+graph500-23,native,merge,,28021395084,1,3689.6167,3689.6167,3689.6167,3689.6167,0,0,0,9.6

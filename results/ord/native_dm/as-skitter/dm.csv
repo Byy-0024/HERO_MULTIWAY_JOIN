@@ -1,0 +1,15 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+as-skitter,native,sib_multijoin,,0,1,1.310,61982457,1696415,35455,0,0,ok,27.8,80431
+as-skitter,native,sib_multijoin,,0,2,1.322,61982457,1696415,35455,0,0,ok,28.0,80324
+as-skitter,native,prism_kway64_idx,S,64,1,2.421,61982457,1696415,35455,36508,0,ok,28.0,80223
+as-skitter,native,prism_kway64_idx,S,64,2,2.435,61982457,1696415,35455,36508,0,ok,28.2,80223
+as-skitter,native,prism_kway64_val,S,64,1,2.398,61982457,1696415,35455,36508,0,ok,28.5,80218
+as-skitter,native,prism_kway64_val,S,64,2,2.402,61982457,1696415,35455,36508,0,ok,28.7,80218
+as-skitter,native,prism_cascade_idx,S,0,1,6.561,61982457,1696415,35455,0,0,ok,28.7,80239
+as-skitter,native,prism_cascade_idx,S,0,2,6.612,61982457,1696415,35455,0,0,ok,28.9,80239
+as-skitter,native,roaring_pipeline,,0,1,1.317,61982457,1696415,35455,0,0,ok,29.1,80323
+as-skitter,native,roaring_pipeline,,0,2,1.308,61982457,1696415,35455,0,0,ok,29.5,80323
+as-skitter,native,qfilter_pipeline,,0,1,1.326,61982457,1696415,35455,0,0,ok,29.7,80324
+as-skitter,native,qfilter_pipeline,,0,2,1.327,61982457,1696415,35455,0,0,ok,29.7,80324
+as-skitter,native,sib_pipeline,,0,1,4.588,61982457,1696415,35455,0,0,ok,29.5,85259
+as-skitter,native,merge,,0,1,30.139,61982457,1696415,35455,0,0,ok,29.6,80242

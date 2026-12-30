@@ -1,0 +1,3 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+datagen-8_5-fb,HBGP,sib_fixed,,9229110582,1,684.9175,684.9175,684.9175,684.9175,0,0,0,13.5
+datagen-8_5-fb,HBGP,sib,,9229110582,1,680.5004,680.5004,680.5004,680.5004,0,0,0,13.8

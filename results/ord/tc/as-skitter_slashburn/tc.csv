@@ -1,0 +1,3 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+as-skitter,slashburn,sib_fixed,,172619208,3,6.0607,6.0302,6.0442,6.0442,0,0,0,20.6
+as-skitter,slashburn,sib,,172619542,3,6.0880,6.0376,6.0517,6.0517,0,0,1,21.5

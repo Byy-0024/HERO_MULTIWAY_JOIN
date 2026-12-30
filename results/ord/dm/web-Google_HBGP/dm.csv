@@ -1,0 +1,4 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+web-Google,HBGP,sib_multijoin,,0,1,0.331,25262319,875713,6332,0,0,ok,20.9,34601
+web-Google,HBGP,sib_multijoin,,0,2,0.342,25262319,875713,6332,0,0,ok,20.9,34603
+web-Google,HBGP,sib_pipeline,,0,1,0.490,25262319,875713,6332,0,0,ok,20.9,35151

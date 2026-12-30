@@ -1,0 +1,11 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+ego-twitter,Greedy2,sib_multijoin,,0,1,0.048,1202992,81306,3383,0,0,ok,20.5,2283
+ego-twitter,Greedy2,sib_multijoin,,0,2,0.048,1202992,81306,3383,0,0,ok,20.5,2285
+ego-twitter,Greedy2,sib_pipeline,,0,1,0.187,1202992,81306,3383,0,0,ok,20.5,2467
+ego-twitter,Greedy2,merge,,0,1,0.521,1202992,81306,3383,0,0,ok,20.5,2281
+ego-twitter,Greedy2,prism_kway64_idx,S,64,1,0.110,1202992,81306,3383,10359,0,ok,20.5,2284
+ego-twitter,Greedy2,prism_kway64_idx,S,64,2,0.110,1202992,81306,3383,10359,0,ok,20.6,2284
+ego-twitter,Greedy2,roaring_pipeline,,0,1,0.048,1202992,81306,3383,0,0,ok,20.6,2284
+ego-twitter,Greedy2,roaring_pipeline,,0,2,0.048,1202992,81306,3383,0,0,ok,20.6,2284
+ego-twitter,Greedy2,qfilter_pipeline,,0,1,0.048,1202992,81306,3383,0,0,ok,20.6,2285
+ego-twitter,Greedy2,qfilter_pipeline,,0,2,0.048,1202992,81306,3383,0,0,ok,20.6,2285

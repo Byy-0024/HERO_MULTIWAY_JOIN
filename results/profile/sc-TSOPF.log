@@ -1,0 +1,14 @@
+Has read graph! #Vertices: 38120, #Edges: 32230648.
+sc-TSOPF: n = 38120, largest degree 16353, sample 1
+dm: 38120 calls, mean d 845.50, final empty 0.000, first empty 0.000, 60.401 s
+tc: 32230648 calls, final empty 0.000, mean final 2.978, 111.049 s
+Has read graph! #Vertices: 5, #Edges: 12.
+sm q3: 10000048 matches, 837042 calls, mean d 2.00, final empty 0.000, first empty 0.000, one-set calls 935, 0.415 s
+Has read graph! #Vertices: 6, #Edges: 18.
+sm q4: 10009339 matches, 156622890 calls, mean d 2.92, final empty 0.000, first empty 0.000, one-set calls 57966, 179.748 s
+Has read graph! #Vertices: 5, #Edges: 20.
+sm q5: 96240 matches, 128904196 calls, mean d 2.76, final empty 0.745, first empty 0.000, one-set calls 38082, 505.620 s
+Has read graph! #Vertices: 6, #Edges: 30.
+sm q6: 19440 matches, 128997224 calls, mean d 2.76, final empty 0.745, first empty 0.000, one-set calls 38002, 472.130 s
+degeneracy=655
+mc: 15927642 cliques, pivot counts 32113888 (mean result 0.998), branch intersections 37791964 (final empty 0.850), 71.259 s

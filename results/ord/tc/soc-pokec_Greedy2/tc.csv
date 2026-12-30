@@ -1,0 +1,9 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+soc-pokec,Greedy2,merge,,195344748,3,24.6515,24.5158,24.5409,24.5409,0,0,0,22.6
+soc-pokec,Greedy2,sib,,195344748,3,20.4170,20.3685,20.3789,20.3789,0,0,0,24.0
+soc-pokec,Greedy2,sib_fixed,,195344748,3,20.4595,20.3943,20.4040,20.4040,0,0,0,24.4
+soc-pokec,Greedy2,roaring,,195344748,3,31.6010,31.5586,31.5735,31.5735,0,0,0,24.4
+soc-pokec,Greedy2,qfilter,,195344748,3,15.7752,15.7733,15.7756,15.7756,0,0,0,27.6
+soc-pokec,Greedy2,qfilter_bsr,,195344748,3,16.6566,16.6496,16.6527,16.6527,0,0,0,25.5
+soc-pokec,Greedy2,prism,C,195344748,3,31.7901,31.6286,31.6395,31.6395,0,0,0,24.7
+soc-pokec,Greedy2,prism,S,195344748,3,31.6496,31.6301,31.6442,31.6442,0,0,0,25.6

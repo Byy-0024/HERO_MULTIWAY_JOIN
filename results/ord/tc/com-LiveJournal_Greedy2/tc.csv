@@ -1,0 +1,9 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+com-LiveJournal,Greedy2,merge,,1066920780,3,41.2486,41.5203,41.5352,41.5352,0,0,0,29.1
+com-LiveJournal,Greedy2,sib,,1066920850,3,31.1564,31.1344,31.1972,31.1972,0,0,1,29.1
+com-LiveJournal,Greedy2,sib_fixed,,1066920780,3,31.1703,31.1508,31.1834,31.1834,0,0,0,29.3
+com-LiveJournal,Greedy2,roaring,,1066920780,3,43.1291,43.3509,43.5181,43.5181,0,0,0,28.0
+com-LiveJournal,Greedy2,qfilter,,1066920780,3,28.7602,28.5588,28.6391,28.6391,0,0,0,27.2
+com-LiveJournal,Greedy2,qfilter_bsr,,1066920780,3,25.4575,25.3521,25.3706,25.3706,0,0,0,29.4
+com-LiveJournal,Greedy2,prism,C,1066920780,3,44.9817,44.2126,44.5249,44.5249,0,0,0,29.4
+com-LiveJournal,Greedy2,prism,S,1066920780,3,44.1228,44.1076,44.3237,44.3237,0,0,0,29.1

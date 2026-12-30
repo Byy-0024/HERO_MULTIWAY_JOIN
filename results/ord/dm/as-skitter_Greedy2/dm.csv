@@ -1,0 +1,11 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+as-skitter,Greedy2,sib_multijoin,,0,1,1.114,61982457,1696415,35455,0,0,ok,16.8,80326
+as-skitter,Greedy2,sib_multijoin,,0,2,1.106,61982457,1696415,35455,0,0,ok,16.8,80327
+as-skitter,Greedy2,sib_pipeline,,0,1,5.593,61982457,1696415,35455,0,0,ok,16.8,85187
+as-skitter,Greedy2,merge,,0,1,62.777,61982457,1696415,35455,0,0,ok,16.9,80247
+as-skitter,Greedy2,prism_kway64_idx,S,64,1,1.929,61982457,1696415,35455,36508,0,ok,17.4,80223
+as-skitter,Greedy2,prism_kway64_idx,S,64,2,1.910,61982457,1696415,35455,36508,0,ok,17.4,80223
+as-skitter,Greedy2,roaring_pipeline,,0,1,1.104,61982457,1696415,35455,0,0,ok,17.4,80326
+as-skitter,Greedy2,roaring_pipeline,,0,2,1.106,61982457,1696415,35455,0,0,ok,17.4,80326
+as-skitter,Greedy2,qfilter_pipeline,,0,1,1.104,61982457,1696415,35455,0,0,ok,17.4,80327
+as-skitter,Greedy2,qfilter_pipeline,,0,2,1.107,61982457,1696415,35455,0,0,ok,17.3,80327

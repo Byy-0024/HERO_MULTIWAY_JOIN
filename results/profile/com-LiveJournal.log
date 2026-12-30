@@ -1,0 +1,12 @@
+Has read graph! #Vertices: 3997963, #Edges: 69362378.
+com-LiveJournal: n = 3997963, largest degree 14815, sample 1
+dm: 3212032 calls, mean d 21.35, final empty 0.000, first empty 0.000, 11.311 s
+tc: 69362378 calls, final empty 0.168, mean final 15.382, 41.195 s
+Has read graph! #Vertices: 5, #Edges: 12.
+sm q3: 10000014 matches, 854196 calls, mean d 2.00, final empty 0.000, first empty 0.000, one-set calls 1463, 0.718 s
+Has read graph! #Vertices: 6, #Edges: 18.
+sm q4: 10000001 matches, 2991931 calls, mean d 2.93, final empty 0.000, first empty 0.000, one-set calls 239, 2.081 s
+Has read graph! #Vertices: 5, #Edges: 20.
+sm q5: 10000005 matches, 1369688 calls, mean d 3.83, final empty 0.083, first empty 0.004, one-set calls 131, 1.502 s
+Has read graph! #Vertices: 6, #Edges: 30.
+sm q6: 10000003 matches, 1282269 calls, mean d 4.86, final empty 0.031, first empty 0.000, one-set calls 18, 1.172 s

@@ -1,0 +1,4 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+com-LiveJournal,Greedy,sib_multijoin,,0,1,4.276,58016969,3997962,14815,0,0,ok,18.1,103783
+com-LiveJournal,Greedy,sib_multijoin,,0,2,4.250,58016969,3997962,14815,0,0,ok,18.1,103783
+com-LiveJournal,Greedy,sib_pipeline,,0,1,12.972,58016969,3997962,14815,0,0,ok,18.0,110297

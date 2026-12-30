@@ -1,0 +1,15 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+com-LiveJournal,native,sib_multijoin,,0,1,4.721,58016969,3997962,14815,0,0,ok,25.6,103990
+com-LiveJournal,native,sib_multijoin,,0,2,4.677,58016969,3997962,14815,0,0,ok,26.1,103952
+com-LiveJournal,native,prism_kway64_idx,S,64,1,8.815,58016969,3997962,14815,208291,0,ok,26.8,103911
+com-LiveJournal,native,prism_kway64_idx,S,64,2,8.837,58016969,3997962,14815,208291,0,ok,27.3,103911
+com-LiveJournal,native,prism_kway64_val,S,64,1,8.878,58016969,3997962,14815,208291,0,ok,27.4,103900
+com-LiveJournal,native,prism_kway64_val,S,64,2,8.837,58016969,3997962,14815,208291,0,ok,27.7,103901
+com-LiveJournal,native,prism_cascade_idx,S,0,1,29.686,58016969,3997962,14815,0,0,ok,27.8,103936
+com-LiveJournal,native,prism_cascade_idx,S,0,2,29.652,58016969,3997962,14815,0,0,ok,27.1,103937
+com-LiveJournal,native,roaring_pipeline,,0,1,4.566,58016969,3997962,14815,0,0,ok,25.7,103953
+com-LiveJournal,native,roaring_pipeline,,0,2,4.579,58016969,3997962,14815,0,0,ok,25.3,103953
+com-LiveJournal,native,qfilter_pipeline,,0,1,4.586,58016969,3997962,14815,0,0,ok,25.1,103952
+com-LiveJournal,native,qfilter_pipeline,,0,2,4.577,58016969,3997962,14815,0,0,ok,25.2,103953
+com-LiveJournal,native,sib_pipeline,,0,1,15.257,58016969,3997962,14815,0,0,ok,25.1,110485
+com-LiveJournal,native,merge,,0,1,11.751,58016969,3997962,14815,0,0,ok,24.8,103898

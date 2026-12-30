@@ -1,0 +1,3 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+datagen-8_0-fb,Greedy,sib_fixed,,2666342982,1,302.7468,302.7468,302.7468,302.7468,0,0,0,25.8
+datagen-8_0-fb,Greedy,sib,,2666342982,1,302.0811,302.0811,302.0811,302.0811,0,0,0,27.9

@@ -1,0 +1,2 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+ego-gplus,native,prism,S,6442066452,3,42.5365,42.5072,42.5075,42.5075,0,0,0,2.3

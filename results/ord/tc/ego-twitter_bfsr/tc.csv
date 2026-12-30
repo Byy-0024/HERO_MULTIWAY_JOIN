@@ -1,0 +1,5 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+ego-twitter,bfsr,sib_fixed,,78495036,3,0.5049,0.5087,0.5100,0.5100,0,0,0,18.9
+ego-twitter,bfsr,sib,,78495036,3,0.5025,0.4911,0.4983,0.4983,0,0,0,18.9
+ego-twitter,bfsr,sib_fixed,,78495036,3,0.5054,0.4918,0.4967,0.4967,0,0,0,23.7
+ego-twitter,bfsr,sib,,78495036,3,0.4971,0.4842,0.4866,0.4866,0,0,0,23.7

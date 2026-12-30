@@ -1,0 +1,2 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+sc-TSOPF,native,merge,,95980032,3,110.8232,110.7098,110.7505,110.7505,0,0,0,2.7

@@ -1,0 +1,4 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+web-BerkStan,dfs,sib_multijoin,,0,1,2.330,561941987,685230,84230,0,0,ok,18.5,556939
+web-BerkStan,dfs,sib_multijoin,,0,2,2.358,561941987,685230,84230,0,0,ok,18.6,556941
+web-BerkStan,dfs,sib_pipeline,,0,1,4.190,561941987,685230,84230,0,0,ok,18.6,557030

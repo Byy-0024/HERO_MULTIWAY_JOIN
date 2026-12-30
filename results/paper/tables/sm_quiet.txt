@@ -1,0 +1,22 @@
+== SM, native: geometric mean over the queries of the speedup over Merge-Pipeline (best repetition);
+   Roar-P(auth) and QFilt-P(auth) are the classes of the authors' baseline (their own searches); Roar-P(scr),
+   QFilt-P(scr), SIB-Pipeline, PRISM-k and Merge-Pipeline go through the same search as SIB-MultiJoin, the first two
+   as this harness has them (Roaring built with add only). All from results_sm_quiet, a row that the pass does not have
+   from results_sm3; * = did not finish on at least one query.
+graph            SIB-MultiJoin  Roar-P(auth) QFilt-P(auth)   Roar-P(scr)  QFilt-P(scr)  SIB-Pipeline       PRISM-k wave 1 SIB-M   SIB-M s per query   shared
+sc-TSOPF                 11.78          2.22          8.78          2.53          9.27          8.81          7.34       10.18x   0.080 16.662 13.597 13.626      0/6504
+ego-twitter               4.59          3.20          4.47          2.59          4.45          3.41          2.27        4.72x   0.021 0.104 0.094 0.103        0/92
+ego-gplus                 4.45          4.58          3.16          4.33          3.39          2.79          4.54        4.47x   0.103 0.268 0.373 0.594       0/137
+web-BerkStan             49.83          9.62         18.35         11.35         19.90         25.88         23.04       38.45x   0.049 0.024 0.114 0.084       0/140
+web-Google                2.37          0.51          2.01          0.74          2.16          1.53          1.11        2.38x   0.100 0.119 0.197 0.267        0/92
+com-youtube               6.13          2.39          5.02          2.32          5.25          3.91          4.24        6.08x   0.028 0.582 0.453 0.372       0/183
+soc-pokec                 1.70          0.73          1.69          0.95          1.66          1.20          1.06        1.71x   0.679 1.394 0.818 0.865       0/229
+as-skitter                4.29          1.76          3.98          1.44          4.21          2.88          2.51        4.41x   0.019 1.934 0.133 0.151       0/171
+com-LiveJournal           2.73          1.05          2.52          1.38          2.56          1.94          1.91        2.73x   0.314 0.792 0.441 0.304       0/144
+datagen-7_5-fb            2.58          1.28          1.80          1.57          2.05          1.72          1.47        2.51x   0.495 3.217 15.275 91.170      0/5787
+datagen-8_0-fb            2.22          0.66          1.82          0.89          2.00          1.42          1.16        2.10x   0.449 3.964 14.358 85.864      0/6910
+datagen-8_5-fb            2.49          0.47          1.89          0.70          2.11          1.56          1.29        2.46x   0.300 3.526 13.032 73.683      0/6912
+graph500-22               9.10          6.95          2.57          7.47          2.55          2.90          6.58        9.07x   0.126 3.371 0.818 1.012      0/1073
+graph500-23               4.75          4.32          2.02          5.31          2.02          2.21          3.52        4.33x   0.111 4.058 1.046 1.065      0/1178
+graph500-25               2.38          2.10          1.38          3.35          1.91          1.66          2.04        2.29x   0.264 1.249 1.225 1.423       0/757
+did not finish on at least one query: none

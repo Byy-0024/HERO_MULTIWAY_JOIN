@@ -1,0 +1,3 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+datagen-8_5-fb,slashburn,sib_fixed,,9229110582,1,1336.1411,1336.1411,1336.1411,1336.1411,0,0,0,24.2
+datagen-8_5-fb,slashburn,sib,,9229110582,1,1331.0968,1331.0968,1331.0968,1331.0968,0,0,0,19.3

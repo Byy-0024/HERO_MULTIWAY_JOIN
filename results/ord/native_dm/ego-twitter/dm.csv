@@ -1,0 +1,15 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+ego-twitter,native,sib_multijoin,,0,1,0.053,1202992,81306,3383,0,0,ok,25.1,2280
+ego-twitter,native,sib_multijoin,,0,2,0.053,1202992,81306,3383,0,0,ok,25.2,2280
+ego-twitter,native,prism_kway64_idx,S,64,1,0.123,1202992,81306,3383,10359,0,ok,25.2,2275
+ego-twitter,native,prism_kway64_idx,S,64,2,0.124,1202992,81306,3383,10359,0,ok,25.2,2275
+ego-twitter,native,prism_kway64_val,S,64,1,0.122,1202992,81306,3383,10359,0,ok,25.2,2274
+ego-twitter,native,prism_kway64_val,S,64,2,0.123,1202992,81306,3383,10359,0,ok,25.1,2274
+ego-twitter,native,prism_cascade_idx,S,0,1,0.282,1202992,81306,3383,0,0,ok,25.1,2274
+ego-twitter,native,prism_cascade_idx,S,0,2,0.282,1202992,81306,3383,0,0,ok,25.1,2274
+ego-twitter,native,roaring_pipeline,,0,1,0.053,1202992,81306,3383,0,0,ok,25.1,2279
+ego-twitter,native,roaring_pipeline,,0,2,0.053,1202992,81306,3383,0,0,ok,25.0,2279
+ego-twitter,native,qfilter_pipeline,,0,1,0.053,1202992,81306,3383,0,0,ok,25.0,2280
+ego-twitter,native,qfilter_pipeline,,0,2,0.053,1202992,81306,3383,0,0,ok,25.0,2280
+ego-twitter,native,sib_pipeline,,0,1,0.233,1202992,81306,3383,0,0,ok,25.0,2456
+ego-twitter,native,merge,,0,1,0.496,1202992,81306,3383,0,0,ok,25.0,2270

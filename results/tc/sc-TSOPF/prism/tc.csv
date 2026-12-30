@@ -1,0 +1,2 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+sc-TSOPF,native,prism,S,95980032,3,0.8748,0.8519,0.8520,0.8520,0,0,0,3.1

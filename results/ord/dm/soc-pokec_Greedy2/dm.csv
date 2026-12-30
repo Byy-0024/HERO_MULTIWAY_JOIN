@@ -1,0 +1,11 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+soc-pokec,Greedy2,sib_multijoin,,0,1,2.485,18287791,1632803,14854,0,0,ok,16.6,38015
+soc-pokec,Greedy2,sib_multijoin,,0,2,2.487,18287791,1632803,14854,0,0,ok,16.7,38016
+soc-pokec,Greedy2,sib_pipeline,,0,1,9.607,18287791,1632803,14854,0,0,ok,16.7,40968
+soc-pokec,Greedy2,merge,,0,1,6.238,18287791,1632803,14854,0,0,ok,16.8,37982
+soc-pokec,Greedy2,prism_kway64_idx,S,64,1,5.599,18287791,1632803,14854,186943,0,ok,16.8,37982
+soc-pokec,Greedy2,prism_kway64_idx,S,64,2,5.560,18287791,1632803,14854,186943,0,ok,17.0,37982
+soc-pokec,Greedy2,roaring_pipeline,,0,1,2.499,18287791,1632803,14854,0,0,ok,17.1,38015
+soc-pokec,Greedy2,roaring_pipeline,,0,2,2.531,18287791,1632803,14854,0,0,ok,17.2,38015
+soc-pokec,Greedy2,qfilter_pipeline,,0,1,2.502,18287791,1632803,14854,0,0,ok,17.2,38016
+soc-pokec,Greedy2,qfilter_pipeline,,0,2,2.507,18287791,1632803,14854,0,0,ok,17.2,38016

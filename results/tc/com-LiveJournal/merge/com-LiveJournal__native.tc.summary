@@ -1,0 +1,10 @@
+graph=com-LiveJournal ordering=native n=3997963 adjacency_entries=69362378
+methods=merge
+sib_build_s=0.000 rss_mb graph=329 after_sib=329
+prism_build_s=0.000 prism_bytes=0 rss_mb after_prism=329
+authors_build_s roaring=0.000 qfilter=0.000 rss_mb after_authors=329
+roaring_build_s=0.000 roaring_bytes=0 qfilter_build_s=0.000 qfilter_bytes_uint=0 qfilter_bytes_bsr=0 rss_mb after_bitmaps=329
+prism_mode[C] set=1 read_back=3
+prism_mode[S] set=1 read_back=0
+timeout_s_per_pass=7200
+reference=merge count=1066920780

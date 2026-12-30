@@ -1,0 +1,4 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+datagen-7_5-fb,hybrid,sib_multijoin,,0,1,4.510,21560735,633432,2772,0,0,ok,20.3,29113
+datagen-7_5-fb,hybrid,sib_multijoin,,0,2,4.544,21560735,633432,2772,0,0,ok,20.3,29114
+datagen-7_5-fb,hybrid,sib_pipeline,,0,1,40.884,21560735,633432,2772,0,0,ok,20.4,34380

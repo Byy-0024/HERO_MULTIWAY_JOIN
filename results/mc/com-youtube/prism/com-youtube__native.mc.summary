@@ -1,0 +1,9 @@
+graph=com-youtube ordering=native n=1134891 adjacency_entries=5975248 pivot=qf2
+methods=prism:qf2
+sib_build_s=0.000 sib_nodes=0 rss_mb graph_and_classes=44 after_sib=44
+prism_build_s=0.313 prism_bytes=258500576 rss_mb after_prism=365
+pivot_copies_build_s qfilter_p1=0.000 p2=0.000 p3=0.000 roaring_p1=0.000 p2=0.000 p3=0.000
+roaring_build_s=0.000 roaring_bytes=0 qfilter_build_s=0.000 qfilter_bytes_uint=0 qfilter_bytes_bsr=0 rss_mb after_bitmaps=365
+prism_mode[S] set=1 read_back=0
+timeout_s_per_pass=7200
+reference=prism:qf2[S] count=3265957

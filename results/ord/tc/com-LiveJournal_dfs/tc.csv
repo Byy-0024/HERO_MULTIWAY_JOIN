@@ -1,0 +1,3 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+com-LiveJournal,dfs,sib_fixed,,1066920780,3,42.5190,42.2613,42.3316,42.3316,0,0,0,29.1
+com-LiveJournal,dfs,sib,,1066920780,3,41.9923,41.7315,41.7818,41.7818,0,0,0,28.0

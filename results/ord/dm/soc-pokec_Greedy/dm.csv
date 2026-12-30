@@ -1,0 +1,4 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+soc-pokec,Greedy,sib_multijoin,,0,1,2.597,18287791,1632803,14854,0,0,ok,16.6,38041
+soc-pokec,Greedy,sib_multijoin,,0,2,2.593,18287791,1632803,14854,0,0,ok,16.6,38042
+soc-pokec,Greedy,sib_pipeline,,0,1,9.632,18287791,1632803,14854,0,0,ok,16.6,40988

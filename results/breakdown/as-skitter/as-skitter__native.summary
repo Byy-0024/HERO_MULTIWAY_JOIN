@@ -1,0 +1,65 @@
+graph=as-skitter ordering=native n=1696415 adjacency_entries=22190596
+hero_build_s=0.496 hero_nodes=26765000 hero_node_bytes=428240000 rss_mb graph=114 after_hero=535
+prism_build_s=0.847 prism_bytes=726448032 rss_mb after_prism=1382
+prism_mode[S] set=1 read_back=0
+mode codes: 0=Scalar 1=SSE 2=AVX2 3=AVX512 4=Dynamic512 5=Dynamic256
+steps queries=global d=2 flat_us_per_query=0.208 first_pair=0.0 merges=0.0 decode=0.0 keep_us_per_query=0.207 first_pair=0.0 rebuild=0.0 tree=0.0 decode=0.0
+nodes queries=global d=2 read_multijoin=22 read_flat=22 read_keep=22 intermediate_flat=0 intermediate_keep=0
+queries=global d=2 avg_set_size=1451.8 total_result=226364 empty=9207 first_pair=226364 sizes=9207/628/110/26/29 load=9.7
+steps queries=global d=4 flat_us_per_query=0.290 first_pair=67.7 merges=20.4 decode=0.0 keep_us_per_query=0.238 first_pair=63.5 rebuild=4.4 tree=3.3 decode=0.0
+nodes queries=global d=4 read_multijoin=11 read_flat=27 read_keep=23 intermediate_flat=23774 intermediate_keep=23777
+queries=global d=4 avg_set_size=1449.4 total_result=7 empty=9996 first_pair=287896 sizes=9996/4/0/0/0 load=9.7
+steps queries=global d=6 flat_us_per_query=0.290 first_pair=65.4 merges=22.8 decode=0.0 keep_us_per_query=0.237 first_pair=62.1 rebuild=4.6 tree=3.0 decode=0.0
+nodes queries=global d=6 read_multijoin=12 read_flat=27 read_keep=23 intermediate_flat=25293 intermediate_keep=25296
+queries=global d=6 avg_set_size=1456.7 total_result=0 empty=10000 first_pair=282645 sizes=10000/0/0/0/0 load=9.6
+steps queries=global d=8 flat_us_per_query=0.301 first_pair=63.9 merges=24.7 decode=0.0 keep_us_per_query=0.245 first_pair=61.3 rebuild=4.4 tree=3.1 decode=0.0
+nodes queries=global d=8 read_multijoin=13 read_flat=27 read_keep=23 intermediate_flat=25162 intermediate_keep=25165
+queries=global d=8 avg_set_size=1456.5 total_result=0 empty=10000 first_pair=266935 sizes=10000/0/0/0/0 load=9.6
+steps queries=global d=10 flat_us_per_query=0.307 first_pair=61.9 merges=26.9 decode=0.0 keep_us_per_query=0.244 first_pair=60.2 rebuild=3.9 tree=2.9 decode=0.0
+nodes queries=global d=10 read_multijoin=15 read_flat=25 read_keep=22 intermediate_flat=23936 intermediate_keep=23938
+queries=global d=10 avg_set_size=1463.6 total_result=0 empty=10000 first_pair=228822 sizes=10000/0/0/0/0 load=9.6
+steps queries=global d=12 flat_us_per_query=0.322 first_pair=60.5 merges=28.9 decode=0.0 keep_us_per_query=0.248 first_pair=59.6 rebuild=3.8 tree=3.0 decode=0.0
+nodes queries=global d=12 read_multijoin=16 read_flat=25 read_keep=21 intermediate_flat=22884 intermediate_keep=22886
+queries=global d=12 avg_set_size=1456.8 total_result=0 empty=10000 first_pair=227158 sizes=10000/0/0/0/0 load=9.6
+steps queries=global d=14 flat_us_per_query=0.323 first_pair=57.9 merges=31.4 decode=0.0 keep_us_per_query=0.251 first_pair=58.1 rebuild=3.4 tree=2.7 decode=0.0
+nodes queries=global d=14 read_multijoin=18 read_flat=23 read_keep=20 intermediate_flat=14042 intermediate_keep=14044
+queries=global d=14 avg_set_size=1447.9 total_result=0 empty=10000 first_pair=135560 sizes=10000/0/0/0/0 load=9.8
+steps queries=global d=16 flat_us_per_query=0.336 first_pair=57.3 merges=32.5 decode=0.0 keep_us_per_query=0.262 first_pair=58.1 rebuild=3.8 tree=2.8 decode=0.0
+nodes queries=global d=16 read_multijoin=19 read_flat=26 read_keep=22 intermediate_flat=24812 intermediate_keep=24815
+queries=global d=16 avg_set_size=1453.4 total_result=0 empty=10000 first_pair=299898 sizes=10000/0/0/0/0 load=9.8
+steps queries=global d=18 flat_us_per_query=0.351 first_pair=56.1 merges=34.0 decode=0.0 keep_us_per_query=0.277 first_pair=56.2 rebuild=3.5 tree=2.9 decode=0.0
+nodes queries=global d=18 read_multijoin=21 read_flat=25 read_keep=22 intermediate_flat=15839 intermediate_keep=15841
+queries=global d=18 avg_set_size=1452.9 total_result=0 empty=10000 first_pair=133290 sizes=10000/0/0/0/0 load=9.8
+steps queries=global d=20 flat_us_per_query=0.359 first_pair=55.5 merges=34.9 decode=0.0 keep_us_per_query=0.275 first_pair=56.0 rebuild=3.5 tree=2.9 decode=0.0
+nodes queries=global d=20 read_multijoin=23 read_flat=25 read_keep=22 intermediate_flat=23370 intermediate_keep=23372
+queries=global d=20 avg_set_size=1455.2 total_result=0 empty=10000 first_pair=231706 sizes=10000/0/0/0/0 load=9.7
+steps queries=local d=2 flat_us_per_query=1.193 first_pair=0.0 merges=0.0 decode=0.0 keep_us_per_query=1.212 first_pair=0.0 rebuild=0.0 tree=0.0 decode=0.0
+nodes queries=local d=2 read_multijoin=102 read_flat=102 read_keep=102 intermediate_flat=0 intermediate_keep=0
+queries=local d=2 avg_set_size=1467.3 total_result=4170768 empty=0 first_pair=4170768 sizes=0/6151/2497/747/605 load=9.7
+steps queries=local d=4 flat_us_per_query=1.783 first_pair=40.6 merges=45.2 decode=11.5 keep_us_per_query=1.859 first_pair=34.1 rebuild=14.2 tree=32.3 decode=12.2
+nodes queries=local d=4 read_multijoin=99 read_flat=280 read_keep=194 intermediate_flat=647230 intermediate_keep=647304
+queries=local d=4 avg_set_size=1488.5 total_result=1059285 empty=0 first_pair=3935922 sizes=0/8193/1185/363/259 load=9.7
+steps queries=local d=6 flat_us_per_query=2.452 first_pair=32.4 merges=59.3 decode=6.2 keep_us_per_query=2.653 first_pair=25.7 rebuild=17.9 tree=43.7 decode=6.5
+nodes queries=local d=6 read_multijoin=110 read_flat=427 read_keep=261 intermediate_flat=933161 intermediate_keep=933267
+queries=local d=6 avg_set_size=1505.0 total_result=513841 empty=0 first_pair=4526771 sizes=0/8851/727/284/138 load=9.8
+steps queries=local d=8 flat_us_per_query=3.012 first_pair=27.7 merges=66.2 decode=4.3 keep_us_per_query=3.301 first_pair=20.5 rebuild=19.8 tree=50.0 decode=4.7
+nodes queries=local d=8 read_multijoin=117 read_flat=558 read_keep=303 intermediate_flat=1063092 intermediate_keep=1063217
+queries=local d=8 avg_set_size=1526.7 total_result=302672 empty=0 first_pair=4519401 sizes=0/9246/474/199/81 load=9.7
+steps queries=local d=10 flat_us_per_query=3.331 first_pair=24.3 merges=70.6 decode=3.4 keep_us_per_query=4.047 first_pair=16.9 rebuild=20.3 tree=54.9 decode=3.0
+nodes queries=local d=10 read_multijoin=118 read_flat=645 read_keep=322 intermediate_flat=1123928 intermediate_keep=1124064
+queries=local d=10 avg_set_size=1468.9 total_result=155530 empty=0 first_pair=4126622 sizes=0/9439/378/152/31 load=9.7
+steps queries=local d=12 flat_us_per_query=4.027 first_pair=22.4 merges=73.3 decode=2.8 keep_us_per_query=4.873 first_pair=14.7 rebuild=20.6 tree=57.3 decode=2.6
+nodes queries=local d=12 read_multijoin=130 read_flat=774 read_keep=367 intermediate_flat=1306990 intermediate_keep=1307146
+queries=local d=12 avg_set_size=1540.4 total_result=102567 empty=0 first_pair=4646876 sizes=0/9569/287/128/16 load=9.6
+steps queries=local d=14 flat_us_per_query=4.161 first_pair=20.1 merges=76.1 decode=2.4 keep_us_per_query=5.594 first_pair=13.0 rebuild=20.9 tree=59.9 decode=2.1
+nodes queries=local d=14 read_multijoin=125 read_flat=846 read_keep=374 intermediate_flat=1338905 intermediate_keep=1339066
+queries=local d=14 avg_set_size=1511.9 total_result=41341 empty=0 first_pair=4636373 sizes=0/9740/196/63/1 load=9.7
+steps queries=local d=16 flat_us_per_query=4.618 first_pair=18.4 merges=78.2 decode=2.1 keep_us_per_query=6.386 first_pair=11.5 rebuild=21.0 tree=61.6 decode=1.8
+nodes queries=local d=16 read_multijoin=130 read_flat=971 read_keep=403 intermediate_flat=1404741 intermediate_keep=1404914
+queries=local d=16 avg_set_size=1541.3 total_result=32190 empty=0 first_pair=4710794 sizes=0/9823/138/37/2 load=9.7
+steps queries=local d=18 flat_us_per_query=5.060 first_pair=17.8 merges=79.2 decode=1.9 keep_us_per_query=7.119 first_pair=10.4 rebuild=21.2 tree=63.3 decode=1.6
+nodes queries=local d=18 read_multijoin=131 read_flat=1028 read_keep=419 intermediate_flat=1484095 intermediate_keep=1484277
+queries=local d=18 avg_set_size=1472.4 total_result=20906 empty=0 first_pair=4749656 sizes=0/9903/77/20/0 load=9.8
+steps queries=local d=20 flat_us_per_query=5.183 first_pair=16.4 merges=80.8 decode=1.8 keep_us_per_query=8.159 first_pair=9.3 rebuild=20.4 tree=65.5 decode=1.4
+nodes queries=local d=20 read_multijoin=136 read_flat=1094 read_keep=430 intermediate_flat=1514979 intermediate_keep=1515167
+queries=local d=20 avg_set_size=1462.2 total_result=16697 empty=0 first_pair=4356907 sizes=0/9929/63/8/0 load=9.7

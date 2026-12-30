@@ -1,0 +1,2 @@
+graph,ordering,method,mode,count,passes,s_cold,s_min,s_med,s_mean,timed_out,failed,mismatch,load1
+soc-pokec,native,prism:qf2,S,19376874,3,69.5564,69.5668,69.5765,69.5765,0,0,0,2.7

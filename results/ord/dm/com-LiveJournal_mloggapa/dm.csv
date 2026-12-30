@@ -1,0 +1,4 @@
+graph,ordering,method,mode,chunk,rep,seconds,edges,nonempty_vertices,max_d,over_chunk,bad_vertices,status,load1,min_faults
+com-LiveJournal,mloggapa,sib_multijoin,,0,1,5.135,58016969,3997962,14815,0,0,ok,17.9,103792
+com-LiveJournal,mloggapa,sib_multijoin,,0,2,5.181,58016969,3997962,14815,0,0,ok,17.9,103789
+com-LiveJournal,mloggapa,sib_pipeline,,0,1,17.341,58016969,3997962,14815,0,0,ok,18.0,110294
